@@ -1,0 +1,148 @@
+{
+  "page_id": "0007",
+  "url": "https://onlineservices.mayoclinic.org/NewAppointments/?v=int",
+  "model_key": "ollama-text",
+  "modality": "dom",
+  "overall_score": 3.9,
+  "overall_confidence": 0.95,
+  "heuristics": [
+    {
+      "id": "H1",
+      "name": "System Status",
+      "score": 3,
+      "confidence": 0.95,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.95,
+          "evidence_source": "dom_structure",
+          "element": "form",
+          "evidence": "No error messages or loading indicators are present in the form submission process.",
+          "recommendation": "Add real-time validation and error messages for form fields to provide immediate feedback."
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "Match Between System and Real World",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H3",
+      "name": "User Control and Freedom",
+      "score": 3,
+      "confidence": 1.0,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 1.0,
+          "evidence_source": "dom_structure",
+          "element": "form",
+          "evidence": "No 'Back' navigation button is present in the multi-step form process.",
+          "recommendation": "Add a 'Back' button to allow users to navigate between steps."
+        }
+      ]
+    },
+    {
+      "id": "H4",
+      "name": "Consistency and Standards",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H5",
+      "name": "Error Prevention",
+      "score": 3,
+      "confidence": 1.0,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 1.0,
+          "evidence_source": "dom_structure",
+          "element": "form",
+          "evidence": "No visual indicators or validation messages are provided for required fields.",
+          "recommendation": "Add clear visual cues (e.g., asterisks, labels) to indicate required fields."
+        }
+      ]
+    },
+    {
+      "id": "H6",
+      "name": "Recognition Over Recall",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H7",
+      "name": "Flexibility and Efficiency",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H8",
+      "name": "Aesthetic and Minimalist Design",
+      "score": 4,
+      "confidence": 0.95,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.95,
+          "evidence_source": "dom_structure",
+          "element": "reCAPTCHA",
+          "evidence": "The reCAPTCHA widget is present but may distract from the main form functionality.",
+          "recommendation": "Consider integrating reCAPTCHA more seamlessly or placing it in a less prominent location."
+        }
+      ]
+    },
+    {
+      "id": "H9",
+      "name": "Help and Documentation",
+      "score": 3,
+      "confidence": 1.0,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 1.0,
+          "evidence_source": "dom_structure",
+          "element": "help_button",
+          "evidence": "The 'Help' button is present but does not provide any actionable content or documentation.",
+          "recommendation": "Implement a functional 'Help' section with relevant information and support resources."
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "name": "Documentation",
+      "score": 3,
+      "confidence": 1.0,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 1.0,
+          "evidence_source": "dom_structure",
+          "element": "help_button",
+          "evidence": "No documentation or explanatory text is provided for the form or process.",
+          "recommendation": "Add clear instructions or tooltips to guide users through the form completion process."
+        }
+      ]
+    }
+  ],
+  "summary": "The form provides a clear structure for user input but lacks essential error prevention, navigation controls, and documentation. The reCAPTCHA widget is present but may disrupt the user experience. Overall, the design is functional but could be improved with additional feedback mechanisms and guidance.",
+  "runtime_metrics": {
+    "model_id": "qwen3-text-usability",
+    "provider": "ollama",
+    "latency_sec": 174.487,
+    "usage": {
+      "prompt_tokens": 2599,
+      "completion_tokens": 2055,
+      "total_tokens": 4654
+    },
+    "dom_chars_original": 6945,
+    "dom_chars_sent": 6945,
+    "dom_truncated": false
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "page_id": "0008",
+  "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/#intcid=58824beb-a4fa-4fa4-9dfb-dd742e16b4c2",
+  "model_key": "ollama-image",
+  "modality": "vision",
+  "overall_score": 3.7,
+  "overall_confidence": 0.9,
+  "heuristics": [
+    {
+      "id": "H1",
+      "name": "Visibility of system status",
+      "score": 3,
+      "confidence": 0.9,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 1.0,
+          "evidence_source": "visible_ui",
+          "element": "Privacy Consent Modal",
+          "evidence": "The modal blocks the view of the underlying article content, preventing the user from knowing the status of the page load or reading progress until consent is given.",
+          "recommendation": "Ensure that the modal provides a clear, non-blocking way to dismiss or defer the consent request if the user is not ready to make a decision, allowing them to see the page structure."
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "Match between system and the real world",
+      "score": 4,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H3",
+      "name": "User control and freedom",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": []
+    },
+    {
+      "id": "H4",
+      "name": "Consistency and standards",
+      "score": 4,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H5",
+      "name": "Error prevention",
+      "score": 3,
+      "confidence": 0.8,
+      "issues": []
+    },
+    {
+      "id": "H6",
+      "name": "Recognition rather than recall",
+      "score": 4,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H7",
+      "name": "Flexibility and efficiency of use",
+      "score": 3,
+      "confidence": 0.8,
+      "issues": []
+    },
+    {
+      "id": "H8",
+      "name": "Aesthetic and minimalist design",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": []
+    },
+    {
+      "id": "H9",
+      "name": "Help users recognize, diagnose, and recover from errors",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H10",
+      "name": "Help and documentation",
+      "score": 3,
+      "confidence": 0.8,
+      "issues": []
+    }
+  ],
+  "summary": "The page adheres to standard web design patterns, but the intrusive privacy modal significantly impacts the immediate usability and visibility of the content. The design is generally clean, but the blocking nature of the consent request lowers the score for system status visibility.",
+  "runtime_metrics": {
+    "model_id": "gemma4:e4b",
+    "provider": "ollama",
+    "latency_sec": 18.073,
+    "usage": {
+      "prompt_tokens": 643,
+      "completion_tokens": 1871,
+      "total_tokens": 2514
+    },
+    "orig_width": 1905,
+    "orig_height": 5684,
+    "sent_width": 1280,
+    "sent_height": 2000,
+    "image_cropped": true
+  }
+}

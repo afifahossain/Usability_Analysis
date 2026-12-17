@@ -1,0 +1,777 @@
+<html lang="en-US" class="js"><head>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<!-- This site is optimized with the Yoast SEO Premium plugin v26.9 (Yoast SEO v26.9) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->
+		<title>Why Restaurant Discounts Are Backfiring With Gen Z</title>
+		<meta name="description" content="Boomers love themselves a good deal, but younger customers see a low price as a red flag, according to new Technomic research.">
+		<meta property="og:title" content="Restaurant Discounts Are Backfiring With Gen Z — Here's Why">
+		<meta property="og:description" content="Boomers love themselves a good deal, but younger customers see a low price as a red flag, according to new Technomic research.">
+		<!-- / Yoast SEO Premium plugin. -->
+		<!-- DO NOT COPY THIS SNIPPET! Start of Page Analytics Tracking for HubSpot WordPress plugin v11.3.85-->
+		<!-- DO NOT COPY THIS SNIPPET! End of Page Analytics Tracking for HubSpot WordPress plugin -->
+	</head>
+	<body class="wp-singular post-template-default single single-post postid-473618 single-format-standard wp-theme-entrepreneur">
+		<div id="hs-web-interactives-top-push-anchor" class="go3670563033"></div>
+		<div id="ent-react-recaptcha-portal">
+			<div class="hidden">
+				<div></div>
+			</div>
+			<div class="hidden">
+				<div></div>
+			</div>
+			<div class="hidden">
+				<div></div>
+			</div>
+		</div>
+		<ent-portal id="ent-react-portals"></ent-portal>
+		<div data-nosnippet="" class="osano-cm-window" dir="ltr">
+			<!----> 
+			<!--?lit$880158075$-->
+			<div hidden="" class="osano-visually-hidden">
+				<span id="osano-cm-aria.newWindow">
+					<!--?lit$880158075$-->Opens in a new window</span>
+				<span id="osano-cm-aria.external">
+					<!--?lit$880158075$-->Opens an external website</span>
+				<span id="osano-cm-aria.externalNewWindow">
+					<!--?lit$880158075$-->Opens an external website in a new window</span>
+			</div>
+			<!--?lit$880158075$-->
+			<div role="dialog" aria-modal="false" id="8970a762-9fb1-4ea6-b8ef-c2a8049b47dc" aria-label="Cookie Consent Banner" aria-describedby="8970a762-9fb1-4ea6-b8ef-c2a8049b47dc__label" class="osano-cm-window__dialog osano-cm-dialog osano-cm-dialog--position_bottom-right osano-cm-dialog--type_box osano-cm-dialog--wide">
+				<div class=" osano-cm-dialog__content osano-cm-content ">
+					<!--?lit$880158075$--> 
+					<!--?lit$880158075$-->
+					<span id="8970a762-9fb1-4ea6-b8ef-c2a8049b47dc__label" class=" osano-cm-content__message osano-cm-message ">
+						<!--?lit$880158075$-->
+						<!---->
+						<!--?lit$880158075$-->
+						<!--?lit$880158075$-->We and our 6 IAB TCF partners store and access information on your device for the following purposes: store and/or access information on a device, advertising and content measurement, audience research, and services development, personalised advertising, and personalised content. 
+						<!--?-->
+						<!---->
+						<!---->
+						<!--?lit$880158075$-->
+						<br>
+						<br>
+						<!--?lit$880158075$--> Personal data may be processed to do the following: use precise geolocation data and identify devices based on information actively requested. 
+						<!--?-->
+						<!---->
+						<!---->
+						<!--?lit$880158075$-->
+						<br>
+						<br>
+						<!--?lit$880158075$--> Our third party IAB TCF partners may store and access information on your device such as IP address and device characteristics. Our IAB TCF Partners may process this personal data on the basis of legitimate interest, or with your consent. You may change or withdraw your preferences for this website at any time by clicking on the cookie icon or link; however, as a consequence, you may not see relevant ads or personalized content.
+						<!--?-->
+						<!----> 
+						<!--?lit$880158075$-->You may change your settings at any time or accept the default settings. 
+						<!--?lit$880158075$-->You may close this banner to continue with only essential cookies.
+					</span>
+					<!--?lit$880158075$--> 
+					<!--?lit$880158075$--> 
+					<!--?lit$880158075$-->
+					<!--?lit$880158075$-->
+					<!--?lit$880158075$-->
+					<a rel="noopener" tabindex="0" href="https://www.entrepreneur.com/privacy-policy" target="_blank" class=" osano-cm-storage-policy osano-cm-content__link osano-cm-link " aria-describedby="osano-cm-aria.newWindow">
+						<!--?lit$880158075$-->Privacy Policy</a>
+					<!--?-->
+					<!--?lit$880158075$--> 
+					<!--?lit$880158075$-->
+					<p class=" osano-cm-content__drawer-links osano-cm-drawer-links ">
+						<!--?lit$880158075$-->
+						<a rel="noopener" tabindex="0" href="#86b1b096-dd07-4ec9-9c8d-96349e958d0a" class=" osano-cm-drawer-links__link osano-cm-link osano-cm-link--type_manage ">
+							<!--?lit$880158075$-->Storage Preferences</a>
+						<!--?lit$880158075$-->
+						<a rel="noopener" tabindex="0" href="#86b1b096-dd07-4ec9-9c8d-96349e958d0a" class=" osano-cm-drawer-links__link osano-cm-link osano-cm-link--type_vendor-list ">
+							<!--?lit$880158075$-->Third Parties</a>
+					</p>
+					<!--?--> 
+					<!--?lit$880158075$--> 
+					<!--?lit$880158075$-->
+					<div role="group" aria-labelledby="osano-cm-dialog-toggle-group">
+						<!--?lit$880158075$-->
+						<ul id="osano-cm-dialog-toggle-group" class="osano-cm-dialog__list osano-cm-list" aria-label="Storage Preferences">
+							<!--?lit$880158075$-->
+							<!---->
+							<li class=" osano-cm-list__list-item osano-cm-list-item ">
+								<!--?lit$880158075$-->
+								<label class=" osano-cm-list-item__toggle osano-cm-toggle " for="osano-cm-dialog-toggle--category_STORAGE">
+									<input type="checkbox" role="switch" class=" osano-cm-toggle__input osano-cm-input " id="osano-cm-dialog-toggle--category_STORAGE" data-category="STORAGE" tabindex="0">
+									<span class=" osano-cm-toggle__switch osano-cm-switch "></span>
+									<!--?lit$880158075$-->
+									<span class=" osano-cm-toggle__label osano-cm-label ">
+										<!--?lit$880158075$-->Storage</span>
+								</label>
+							</li>
+							<!---->
+							<!---->
+							<li class=" osano-cm-list__list-item osano-cm-list-item ">
+								<!--?lit$880158075$-->
+								<label class=" osano-cm-list-item__toggle osano-cm-toggle " for="osano-cm-dialog-toggle--category_MARKETING">
+									<input type="checkbox" role="switch" class=" osano-cm-toggle__input osano-cm-input " id="osano-cm-dialog-toggle--category_MARKETING" data-category="MARKETING" tabindex="0">
+									<span class=" osano-cm-toggle__switch osano-cm-switch "></span>
+									<!--?lit$880158075$-->
+									<span class=" osano-cm-toggle__label osano-cm-label ">
+										<!--?lit$880158075$-->Targeted Advertising</span>
+								</label>
+							</li>
+							<!---->
+							<!---->
+							<li class=" osano-cm-list__list-item osano-cm-list-item ">
+								<!--?lit$880158075$-->
+								<label class=" osano-cm-list-item__toggle osano-cm-toggle " for="osano-cm-dialog-toggle--category_PERSONALIZATION">
+									<input type="checkbox" role="switch" class=" osano-cm-toggle__input osano-cm-input " id="osano-cm-dialog-toggle--category_PERSONALIZATION" data-category="PERSONALIZATION" tabindex="0">
+									<span class=" osano-cm-toggle__switch osano-cm-switch "></span>
+									<!--?lit$880158075$-->
+									<span class=" osano-cm-toggle__label osano-cm-label ">
+										<!--?lit$880158075$-->Personalization</span>
+								</label>
+							</li>
+							<!---->
+							<!---->
+							<li class=" osano-cm-list__list-item osano-cm-list-item ">
+								<!--?lit$880158075$-->
+								<label class=" osano-cm-list-item__toggle osano-cm-toggle " for="osano-cm-dialog-toggle--category_ANALYTICS">
+									<input type="checkbox" role="switch" class=" osano-cm-toggle__input osano-cm-input " id="osano-cm-dialog-toggle--category_ANALYTICS" data-category="ANALYTICS" tabindex="0">
+									<span class=" osano-cm-toggle__switch osano-cm-switch "></span>
+									<!--?lit$880158075$-->
+									<span class=" osano-cm-toggle__label osano-cm-label ">
+										<!--?lit$880158075$-->Analytics</span>
+								</label>
+							</li>
+							<!---->
+						</ul>
+					</div>
+					<!--?lit$880158075$-->
+				</div>
+				<!--?lit$880158075$-->
+				<div class="osano-cm-dialog__buttons osano-cm-buttons">
+					<!--?lit$880158075$-->
+					<!--?lit$880158075$-->
+					<!--?lit$880158075$-->
+					<button class=" osano-cm-save osano-cm-buttons__button osano-cm-button osano-cm-button--type_save " tabindex="0">
+						<!--?lit$880158075$-->Save
+					</button>
+					<!--?-->
+					<!--?--> 
+					<!--?lit$880158075$-->
+					<!--?lit$880158075$-->
+					<button class=" osano-cm-accept-all osano-cm-buttons__button osano-cm-button osano-cm-button--type_accept " tabindex="0">
+						<!--?lit$880158075$-->Accept All
+					</button>
+					<!--?--> 
+					<!--?lit$880158075$-->
+					<!--?lit$880158075$-->
+					<!--?lit$880158075$-->
+					<button class=" osano-cm-denyAll osano-cm-buttons__button osano-cm-button osano-cm-button--type_denyAll " tabindex="0">
+						<!--?lit$880158075$-->Reject Non-Essential
+					</button>
+					<!--?-->
+					<!--?-->
+				</div>
+				<!--?lit$880158075$--> 
+				<!--?lit$880158075$-->
+				<button class=" osano-cm-dialog__close osano-cm-close " aria-label="Close this consent banner">
+					<!--?lit$880158075$-->
+					<svg width="20px" height="20px" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+						<title>
+							<!---->Close this consent banner
+							<!---->
+						</title>
+						<line role="presentation" x1="2" y1="2" x2="18" y2="18"></line>
+						<line role="presentation" x1="2" y1="18" x2="18" y2="2"></line>
+					</svg>
+				</button>
+			</div>
+			<!--?lit$880158075$--> 
+			<!--?lit$880158075$-->
+			<button tabindex="0" id="bbdb61ae-33c6-4cb5-b3b5-dccb84c30373" class=" osano-cm-window__widget osano-cm-widget osano-cm-widget--hidden osano-cm-widget--position_right " title="Cookie Preferences" aria-label="Cookie Preferences">
+				<svg width="40" height="40" viewBox="0 0 71.85 72.23" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+					<g class=" osano-cm-widget__dot osano-cm-dot ">
+					</g>
+				</svg>
+			</button>
+			<!--?lit$880158075$--> 
+			<!--?lit$880158075$-->
+			<div role="dialog" aria-modal="true" id="86b1b096-dd07-4ec9-9c8d-96349e958d0a" aria-labelledby="86b1b096-dd07-4ec9-9c8d-96349e958d0a__label" inert="" class=" osano-cm-window__info-dialog osano-cm-info-dialog osano-cm-info-dialog--hidden ">
+				<!--?lit$880158075$-->
+				<!--?lit$880158075$-->
+				<span tabindex="0" aria-hidden="true" data-focus="first"></span>
+				<!--?-->
+				<div role="presentation" class=" osano-cm-info-dialog__info osano-cm-info osano-cm-info--position_right ">
+					<!--?lit$880158075$-->
+					<div role="presentation" class=" osano-cm-info__info-dialog-header osano-cm-info-dialog-header ">
+						<p role="heading" aria-level="1" aria-hidden="true" id="86b1b096-dd07-4ec9-9c8d-96349e958d0a__label" class=" osano-cm-info-dialog-header__header osano-cm-header ">
+							<!--?lit$880158075$-->Storage Preferences
+						</p>
+						<!--?lit$880158075$--> 
+						<!--?lit$880158075$-->
+						<button class=" osano-cm-info-dialog-header__close osano-cm-close " aria-label="Close Cookie Preferences">
+							<!--?lit$880158075$-->
+							<svg width="20px" height="20px" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+								<title>
+									<!---->
+									<!---->
+								</title>
+								<line role="presentation" x1="2" y1="2" x2="18" y2="18"></line>
+								<line role="presentation" x1="2" y1="18" x2="18" y2="2"></line>
+							</svg>
+						</button>
+					</div>
+					<div role="presentation" class=" osano-cm-info__info-views osano-cm-info-views osano-cm-info-views--hidden osano-cm-info-views--position_0 ">
+						<!--?lit$880158075$-->
+					</div>
+				</div>
+				<!--?lit$880158075$-->
+				<!--?lit$880158075$-->
+				<span tabindex="0" aria-hidden="true" data-focus="last"></span>
+				<!--?-->
+			</div>
+		</div>
+		<div id="g_id_onload" data-client_id="37983543639-ecsmcjk0q7fepjv9bj6gnuguqk1jhi1p.apps.googleusercontent.com" data-context="signin" data-callback="EntPianoLoginOnetapCallback" data-close_on_tap_outside="false">
+		</div>
+		<a href="#main" class="skip-to-content-link visually-hidden-focusable">
+			Skip to main content</a>
+		<div class="site--header site--menus tw:z-50 tw:bg-white" id="site--menus">
+			<!-- Banner. -->
+			<div class="tw:bg-slate-50 tw:border-b-1 tw:border-slate-200 tw:px-2">
+				<div data-nosnippet="" class="ad__wrapper not-prose top_leaderboard" id="top_leaderboard">
+					<div class="ad" id="div-gpt-ad-top-leaderboard">
+					</div>
+				</div>
+			</div>
+			<div class="tw:h-16 tw:flex tw:items-center tw:px-4 tw:lg:px-10 tw:border-b-2 tw:border-slate-200">
+				<div class="tw:w-full">
+					<div class="tw:flex tw:justify-between tw:items-center">
+						<div class="tw:flex tw:items-center tw:gap-8">
+							<!-- Logo. -->
+							<div class="site-header__logo tw:pl-3">
+								<a href="https://www.entrepreneur.com" title="Return to Entrepreneur home page" aria-label="Entrepreneur home page">
+									<svg width="0" height="0" aria-hidden="true" focusable="false">
+										<symbol id="svg-entrepreneur-logos-ent-us" viewBox="0 0 963.6 223">
+										</symbol>
+									</svg>
+									<svg fill="#020000" viewBox="0 0 963.6 223" aria-hidden="true" focusable="false" class="tw:block tw:h-auto tw:w-[160px]">
+										<use href="#svg-entrepreneur-logos-ent-us"></use>
+									</svg>
+								</a>
+							</div>
+							<!-- Franchise nav links. -->
+							<nav class="tw:hidden tw:md:flex tw:items-center tw:gap-6 tw:text-sm tw:font-sans">
+								<a href="/franchises" class="tw:text-[13px] tw:text-slate-600 tw:hover:text-slate-900 tw:transition-colors">
+									Franchise Hub
+								</a>
+								<a href="/franchise500" class="tw:text-[13px] tw:text-slate-600 tw:hover:text-slate-900 tw:transition-colors">
+									Franchise 500
+								</a>
+								<a href="/franchises/directory/top-low-under100k-ranking" class="tw:text-[13px] tw:text-slate-600 tw:hover:text-slate-900 tw:transition-colors">
+									Under $100k
+								</a>
+							</nav>
+						</div>
+						<!-- Franchise quiz button. -->
+						<div>
+							<button type="button" class="open-header-franchise-quiz-modal tw:text-white tw:text-[13px] tw:font-sans tw:font-semibold tw:px-5 tw:py-3 tw:rounded-[5px] tw:hover:opacity-90 tw:transition-opacity tw:whitespace-nowrap tw:border-0 tw:bg-blue-800 tw:cursor-pointer">
+								Get my franchise match
+							</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<dialog id="header-franchise-quiz-modal" class="tw:w-full tw:p-0 tw:border-0 tw:bg-transparent tw:backdrop:bg-black/70 tw:sm:w-[500px] tw:justify-center">
+			<div class="modal__inner ">
+				<button type="button" id="close-header-franchise-quiz-modal" class="tw:absolute tw:right-4 tw:text-3xl tw:bg-transparent tw:border-0 tw:cursor-pointer tw:text-white" aria-label="Close modal">
+					×
+				</button>
+				<div class="">
+					<ent-franchise-quiz id="franchiseQuiz" class="ent-component" is-embed="true" scroll-to-top-on-render="false" quiz-complete-action="sendToResultsPage" version="6"></ent-franchise-quiz>
+				</div>
+			</div>
+		</dialog>
+		<main class="" id="main" role="main" tabindex="-1">
+			<nav aria-label="Breadcrumb" class="tw:px-7 tw:lg:px-13 tw:border-b tw:border-slate-200 tw:text-sm tw:px-4 tw:py-3 tw:font-semibold">
+				<div class="tw:w-full tw:py-1 tw:overflow-x-auto">
+					<div class="tw:flex tw:items-center tw:mx-auto tw:whitespace-nowrap">
+						<a class="tw:text-black tw:flex tw:items-center tw:focus-visible:outline-offset-[-2px]" href="/" aria-label="Entrepreneur Home" tracking-page="restaurant-discounts-are-backfiring-with-gen-z-heres-why" tracking-section="header" tracking-element="breadcrumb-home" tracking-action="open">
+							<span class="tw:text-black tw:font-sans tw:hover:underline">
+								Home
+							</span>
+						</a>
+						<span class="tw:mx-3 tw:flex tw:items-center tw:font-bold">/</span>
+						<span class="tw:font-sans tw:text-blue-800 tw:tracking-normal tw:normal-case">
+							<a class="tw:text-blue-800 tw:hover:underline" tracking-page="restaurant-discounts-are-backfiring-with-gen-z-heres-why" tracking-section="header" tracking-element="breadcrumb-buying-a-franchise" tracking-action="open" href="https://www.entrepreneur.com/buying-a-franchise" aria-current="page">
+								Buying a Franchise
+							</a>
+						</span>
+					</div>
+				</div>
+			</nav>
+			<div class="page-container">
+				<div class="tw:flex tw:flex-col tw:lg:flex-row">
+					<!-- Left Col. -->
+					<div class="tw:sm:mb-8 tw:w-full tw:lg:w-2/3 tw:sm:mr-12.5">
+						<article id="post-473618" class="entry post-473618 post type-post status-publish format-standard has-post-thumbnail hentry category-business-news category-buying-a-franchise tag-food-franchises tag-franchises tag-gen-z-2 tag-news-and-trends tag-sweet-green tag-value ep_author-jonathan-small paywall-open workflow_status-approved">
+							<header class="">
+								<h1 class="tw:text-slate-900 tw:text-4xl tw:sm:text-5xl tw:font-bold tw:mb-6">
+									Restaurant Discounts Are Backfiring With Gen Z — Here’s Why
+								</h1>
+								<div class="dek tw:text-lg">
+									<p>Boomers love themselves a good deal, but younger customers see a low price as a red flag, according to new Technomic research.</p>
+								</div>
+								<div class="tw:text-sm tw:uppercase tw:mb-6 tw:font-sans tw:border-y tw:border-slate-200 tw:py-4 tw:flex tw:items-center">
+									<address class="tw:not-italic tw:flex tw:items-center">
+										By
+										<span class="tw:ml-1">
+											<a tracking-page="restaurant-discounts-are-backfiring-with-gen-z-heres-why" tracking-section="body" tracking-element="jonathan-small-hyperlink-toa" tracking-action="navigation" href="https://www.entrepreneur.com/author/jonathan-small" class="tw:font-semibold tw:hover:underline">
+												Jonathan Small
+											</a>
+										</span>
+									</address>
+									<span class="tw:px-2" role="separator">
+										|
+									</span>
+									<span class="tw:ml-1">
+										edited by
+										<a tracking-page="restaurant-discounts-are-backfiring-with-gen-z-heres-why" tracking-section="body" tracking-element="dan-bova-hyperlink-toa-editor" tracking-action="navigation" href="https://www.entrepreneur.com/author/dan-bova" class="tw:font-semibold tw:hover:underline">
+											Dan Bova
+										</a>
+									</span>
+									<span class="tw:px-2" role="separator">
+										|
+									</span>
+									<time datetime="2026-12-11T10:00:00-05:00">
+										Dec 11, 2026
+									</time>
+								</div>
+								<div class="tw:text-sm tw:sm:flex tw:items-center tw:mb-8 tw:justify-between">
+									<a href="#ep-comments" tracking-page="restaurant-discounts-are-backfiring-with-gen-z-heres-why" tracking-section="body" tracking-element="comment button" tracking-action="click" class="tw:inline-flex tw:items-center tw:font-sans tw:uppercase tw:text-slate-700 tw:hover:underline tw:sm:pl-4 tw:mt-4 tw:sm:mt-0" aria-label="
+		0 comments	">
+										<div class="icon tw:w-5 tw:h-5 tw:p-0 tw:mr-1">
+											<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+											</svg>
+										</div>
+										<span>
+											Comment
+										</span>
+									</a>
+								</div>
+							</header>
+							<div class="is-layout-flow tw:prose tw:prose-lg tw:prose-a:text-blue-800 tw:font-serif tw:max-w-[728px] tw:mb-12 tw:mx-auto tw:lg:mx-0">
+								<!-- Article Notes. --> 						      						
+								<!-- Content -->
+								<div>
+									<div>
+										<div class="classifai-listen-to-post-wrapper">
+											<div class="class-post-audio-controls" tabindex="0" role="button" aria-label="Play audio" data-aria-pause-audio="Pause audio" tracking-page="https://www.entrepreneur.com/buying-a-franchise/restaurant-discounts-are-backfiring-with-gen-z-heres-why" tracking-section="body" tracking-element="play button" tracking-action="click">
+												<span class="dashicons dashicons-controls-play"></span>
+												<span class="dashicons dashicons-controls-pause"></span>
+											</div>
+											<div class="classifai-post-audio-heading">
+												Listen to this post
+											</div>
+										</div>
+										<audio id="classifai-post-audio-player" src="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/post-as-audio-473618.mp3?ver=1797000655"></audio>
+									</div>
+									<p>Restaurant chains have spent more than two years cutting prices to win back cost-conscious customers. But that strategy may not work on
+										<a href="https://www.entrepreneur.com/buying-a-franchise/gen-z-is-in-permanent-snack-mode-heres-how-fast-food-chains-are-cashing-in" id="https://www.entrepreneur.com/buying-a-franchise/gen-z-is-in-permanent-snack-mode-heres-how-fast-food-chains-are-cashing-in">Gen Z diners</a>, according to new Technomic research highlighted by
+										<a href="https://www.restaurantbusinessonline.com/consumer-trends/gen-z-consumers-wont-be-won-over-low-prices-alone">Restaurant Business</a>.</p>
+									<p>The study finds that
+										<a href="https://www.entrepreneur.com/business-news/how-does-your-fun-spending-compare-to-your-generations-baby-boomers-splurge-more-on-hobbies-than-gen-z-and-young-millennials" id="https://www.entrepreneur.com/business-news/how-does-your-fun-spending-compare-to-your-generations-baby-boomers-splurge-more-on-hobbies-than-gen-z-and-young-millennials">Baby Boomers</a>
+										care the most about value of any generation, with about 90% calling it very important. Gen Z, born between 1997 and 2012, scores lowest on every value measure. They care more about brand identity, the experience, convenience and social values.</p>
+									<p>“With this generation, you really have to be careful because a lower price point to them also leads them to think it’s cheaper in quality, in preparation, and they’ll question whether it’s worth it just because it has a lower cost of entry,” Robert Byrne, Technomic’s senior director of consumer research, told Restaurant Business. He adds that limited-time offers that wander away from a brand’s core menu often fall flat with Gen Z because they don’t feel authentic.</p>
+									<p>Some chains are adjusting.
+										<a href="https://www.entrepreneur.com/growing-a-business/a-sweetgreen-co-founder-talks-about-where-the-brand-is-going/492147" id="https://www.entrepreneur.com/growing-a-business/a-sweetgreen-co-founder-talks-about-where-the-brand-is-going/492147">Sweetgreen</a>
+										says its Gen Z customer base is growing twice as fast as any other generation’s, helped by $11 wraps promoted by social media influencers.
+										<a href="https://www.entrepreneur.com/franchises/directory/jersey-mikes-subs/282476">Jersey Mike’s</a>
+										is spending more on digital marketing to go with its $7.99 bundle meals. Younger diners will spend money, Byrne says, but “they want it to count.”</p>
+									<p></p>
+									<ent-results id="results" class="ent-component" is-article-embed="true" should-update-url="false" lead-source-type="article" lead-source-id="473618"></ent-results>
+								</div>
+							</div>
+							<!-- Author. -->
+							<div class="tw:mb-16">
+								<div class="tw:text-center tw:lg:text-left tw:flex tw:flex-col tw:w-full tw:pt-6 tw:mb-12 tw:lg:flex-row tw:lg:justify-start tw:border-t tw:border-t-slate-200">
+									<div class="tw:flex tw:mx-auto tw:lg:mx-0 tw:lg:pr-6">
+										<a tracking-page="restaurant-discounts-are-backfiring-with-gen-z-heres-why" tracking-section="body" tracking-element="jonathan-small-hyperlink-boa-image" tracking-action="navigation" href="https://www.entrepreneur.com/author/jonathan-small" aria-label="Author Jonathan Small">
+											<img width="75" height="75" src="https://www.entrepreneur.com/wp-content/uploads/sites/2/2025/04/1705098355-Thumbnail.jpeg?resize=75,75" class="tw:rounded-full tw:shadow tw:prerender tw:object-contain tw:w-[75px] tw:h-[75px]" alt="" loading="lazy">
+										</a>
+									</div>
+									<div class="tw:flex tw:flex-col">
+										<div class="tw:mb-2">
+											<h2 class="tw:text-slate-900 tw:tracking-tight tw:font-extrabold tw:text-2xl tw:tracking-0">
+												<a tracking-page="restaurant-discounts-are-backfiring-with-gen-z-heres-why" tracking-section="body" tracking-element="jonathan-small-hyperlink-boa" tracking-action="navigation" href="https://www.entrepreneur.com/author/jonathan-small">
+													Jonathan Small
+												</a>
+												<span class="tw:font-medium tw:text-lg tw:pl-1 tw:tracking-normal">
+													<span class="tw:text-slate-600">•</span>
+													Founder, Strike Fire Productions
+												</span>
+											</h2>
+											<div class="tw:text-slate-600 tw:text-base tw:font-bold tw:flex tw:items-center tw:justify-center tw:lg:justify-normal tw:mt-1">
+												<span class="tw:mr-1 tw:flex">
+													<svg fill="currentColor" class="tw:text-green-700" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+													</svg>
+												</span>
+												<span class="tw:flex">Entrepreneur Staff</span>
+											</div>
+										</div>
+										<div class="tw:prose-lg tw:prose-a:text-blue-800 tw:font-serif tw:max-w-prose  tw:text-center tw:mx-auto tw:lg:mx-0 tw:lg:text-left tw:prose prose-a:hover:underline">
+											Jonathan Small is a bestselling author, journalist, producer, and podcast host. For 25 years, he...
+											<a tracking-page="restaurant-discounts-are-backfiring-with-gen-z-heres-why" tracking-section="body" tracking-element="jonathan-small-hyperlink-boa-read-more" href="https://www.entrepreneur.com/author/jonathan-small">Read more</a>
+										</div>
+										<div class="tw:mt-3">
+											<ul role="list" class="platforms tw:justify-center tw:lg:justify-normal tw:mb-6">
+												<li class="">
+													<a class="" href="https://www.facebook.com/jonathansmall" target="_blank" title="" data-type="facebook" aria-label="Stay connected with Facebook">
+														<div class="icon tw:bg-slate-200 tw:hover:bg-slate-300 tw:text-black tw:rounded-full tw:shadow tw:hover:shadow-md">
+															<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24">
+															</svg>
+														</div>
+													</a>
+												</li>
+												<li class="">
+													<a class="" href="https://x.com/kidfinesse" target="_blank" title="" data-type="x" aria-label="Stay connected with Twitter">
+														<div class="icon tw:bg-slate-200 tw:hover:bg-slate-300 tw:text-black tw:rounded-full tw:shadow tw:hover:shadow-md">
+															<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24">
+															</svg>
+														</div>
+													</a>
+												</li>
+												<li class="">
+													<a class="" href="https://www.linkedin.com/in/jonathanjsmall/" target="_blank" title="" data-type="linkedin" aria-label="Stay connected with LinkedIn">
+														<div class="icon tw:bg-slate-200 tw:hover:bg-slate-300 tw:text-black tw:rounded-full tw:shadow tw:hover:shadow-md">
+															<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24">
+															</svg>
+														</div>
+													</a>
+												</li>
+												<li class="">
+													<a class="" href="https://www.jonsmalltalk.substack.com" target="_blank" title="" data-type="globe" aria-label="Stay connected with Website">
+														<div class="icon tw:bg-slate-200 tw:hover:bg-slate-300 tw:text-black tw:rounded-full tw:shadow tw:hover:shadow-md">
+															<svg fill="currentColor" aria-hidden="true" class="h-5 w-5" viewBox="0 0 20 20">
+															</svg>
+														</div>
+													</a>
+												</li>
+												<li class="">
+													<a class="" href="mailto:mailto:jsmall@entrepreneur.com" target="_blank" title="" data-type="email" aria-label="Stay connected with Email">
+														<div class="icon tw:bg-slate-200 tw:hover:bg-slate-300 tw:text-black tw:rounded-full tw:shadow tw:hover:shadow-md">
+															<svg fill="currentColor" aria-hidden="true" class="h-5 w-5" viewBox="0 0 20 20">
+															</svg>
+														</div>
+													</a>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+					</div>
+					<!-- Right Col. -->
+					<div id="stickyQuizSidebar" class="tw:mb-12 tw:lg:mb-3 tw:sticky tw:lg:self-start tw:lg:top-4 tw:lg:block tw:lg:w-1/3">
+						<div class="">
+							<ent-franchise-quiz id="franchiseQuiz" class="ent-component" is-embed="true" scroll-to-top-on-render="false" quiz-complete-action="sendToResultsPage" version="6"></ent-franchise-quiz>
+						</div>
+					</div>
+				</div>
+				<!-- Franchise results. -->
+				<div class="tw:mb-12 tw:lg:mb-16">
+					<div class="tw:font-sans tw:font-semibold tw:text-slate-500 tw:text-[15px] tw:uppercase tw:mb-2 tw:tracking-[1px]">
+						Recommended Franchises
+					</div>
+					<div class="tw:font-heading tw:font-extrabold tw:text-slate-900 tw:text-[27px] tw:mb-0 tw:lg:mb-6">
+						Franchises for you
+					</div>
+					<ent-results class="ent-component" id="results" exclude-requested-franchises="true" should-update-url="false" show-featured-opportunities="false" show-filters="false" show-header="false" show-bottom-buttons="false" default-to-custom-url-params="true" custom-url-params="?type=multisearch&amp;data1=advertising:true,randomize:true&amp;sort=f500&amp;sortMethod=group&amp;globalLimit=3" card-layout-columns-medium-breakpoint="2">
+					</ent-results>
+				</div>
+				<!-- Floating quiz CTA. -->
+				<div id="floatingQuizCta" class="tw:hidden tw:fixed tw:bottom-8 tw:left-1/2 tw:-translate-x-1/2 tw:z-50 tw:items-center tw:gap-4 tw:text-white tw:px-5 tw:py-3 tw:rounded-full tw:shadow-2xl tw:border tw:border-slate-700 tw:bg-slate-900">
+					<div class="tw:h-5 tw:w-5 tw:rounded-sm tw:shrink-0 tw:-mt-[3px]">
+						<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+							<rect width="23.5643" height="23.5643" rx="3" fill="#DBEAFE"></rect>
+						</svg>
+					</div>
+					<span class="tw:text-[13px] tw:font-sans tw:font-semibold tw:hidden tw:sm:block tw:whitespace-nowrap">
+						Find your perfect franchise match
+					</span>
+					<button type="button" class="open-franchise-quiz-modal tw:bg-blue-800 tw:text-white tw:text-[13px] tw:font-bold tw:px-4 tw:py-1.5 tw:rounded-full tw:transition-opacity tw:hover:opacity-90 tw:whitespace-nowrap tw:border-0 tw:cursor-pointer tw:font-sans">
+						Find your franchise →
+					</button>
+				</div>
+				<!-- Quiz modal. -->
+				<dialog id="franchise-quiz-modal" class="tw:w-full tw:p-0 tw:border-0 tw:bg-transparent tw:backdrop:bg-black/70 tw:sm:w-[500px] tw:justify-center">
+					<div class="modal__inner ">
+						<button type="button" id="close-franchise-quiz-modal" class="tw:absolute tw:right-4 tw:text-3xl tw:bg-transparent tw:border-0 tw:cursor-pointer tw:text-white" aria-label="Close modal">
+							×
+						</button>
+						<div class="">
+							<ent-franchise-quiz id="franchiseQuiz" class="ent-component" is-embed="true" scroll-to-top-on-render="false" quiz-complete-action="sendToResultsPage" version="6"></ent-franchise-quiz>
+						</div>
+					</div>
+				</dialog>
+				<div id="ep-comments" class="tw:mb-6">
+					<!-- Form Header -->
+					<div class="tw:flex tw:flex-row tw:justify-between tw:md:justify-start tw:items-end tw:border-b tw:border-slate-200 tw:pb-3 tw:pt-2">
+						<div class="tw:flex tw:flex-row tw:text-2xl tw:font-bold tw:text-slate-950 tw:font-heading">
+							Join the Conversation
+						</div>
+						<!-- # Comments -->
+						<div id="comment-count" class="tw:ml-0 tw:md:ml-8 tw:font-sans tw:font-bold tw:text-base tw:text-zinc-700"></div>
+					</div>
+					<!-- Disclaimer -->
+					<div class="tw:mt-4 tw:text-lg tw:font-serif">
+						Leave a comment. Be kind. Critique ideas, not people.
+					</div>
+					<!-- Community Guidelines -->
+					<div class="tw:text-lg tw:font-serif">
+						Read our
+						<a href="/community-guidelines-comments" target="_blank" class="tw:underline tw:text-blue-800">
+							community guidelines
+						</a>
+					</div>
+					<!-- Form -->
+					<div class="tw:mt-10">
+						<!-- Errors -->
+						<div id="comment-error" class="tw:hidden tw:text-red-500 tw:mb-4"></div>
+						<div>
+							<div class="tw:flex tw:flex-row">
+								<!-- Comment Field -->
+								<div class="tw:w-full">
+									<textarea id="comment-input" placeholder="What do you think?" class="tw:w-full tw:box-border tw:whitespace-pre-wrap tw:break-words tw:h-[100px] tw:p-2 tw:text-base
+							tw:border-neutral-300 tw:bg-neutral-100 tw:text-slate-700 tw:font-sans tw:rounded-md
+							tw:focus:outline-blue-800
+							"></textarea>
+									<!-- Submit Button -->
+									<div class="tw:flex tw:flex-row tw:w-full tw:justify-end tw:mt-1">
+										<button id="comment-submit" type="button" class="tw:bg-blue-800 tw:border-0 tw:text-white tw:text-sm tw:font-sans tw:font-bold tw:rounded-md tw:py-2 tw:px-6 tw:hover:cursor-pointer tw:w-full tw:md:w-fit tw:min-w-[133px] tw:min-h-[40px]">
+											<div id="comment-button-text">
+												Sign in to post
+											</div>
+											<div id="comment-button-loader" class="tw:hidden">
+												<div id="" class="tw:flex tw:w-full tw:mx-auto tw:items-center tw:justify-center">
+													<div class="tw:animate-spin tw:rounded-full tw:border-t-transparent tw:border-white tw:w-5 tw:h-5 tw:border-4 tw:border-t-4"></div>
+												</div>
+											</div>
+										</button>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<!-- Sort Controls -->
+					<div id="comment-sort-controls" class="tw:hidden tw:ml-auto tw:mt-4 tw:items-center tw:gap-2 tw:font-sans tw:text-sm tw:text-slate-500">
+						<span>Sort:</span>
+						<button id="comment-sort-newest" type="button" class="tw:bg-transparent tw:border-0 tw:font-sans tw:text-sm tw:font-bold tw:text-blue-800 tw:p-0 tw:hover:cursor-pointer tw:hover:underline">
+							Newest
+						</button>
+						<span class="tw:text-slate-300">|</span>
+						<button id="comment-sort-oldest" type="button" class="tw:bg-transparent tw:border-0 tw:font-sans tw:text-sm tw:font-normal tw:text-slate-500 tw:p-0 tw:hover:cursor-pointer tw:hover:underline">
+							Oldest
+						</button>
+					</div>
+				</div>
+				<div id="comment-list" class="tw:mb-12"></div>
+			</div>
+		</main>
+		<footer id="footer" class="site-footer tw:pt-12 page-container tw:pb-24 tw:lg:pb-40" role="contentinfo">
+			<div class="footer-newsletter" id="hsNewletterFooterSub-container">
+				<div class="footer-newsletter__content">
+					<h3>Sign up for our free daily newsletter</h3>
+					<p></p>
+					<div>
+						<div>We'll be in your inbox every morning Monday-Saturday with all the day’s top business news, inspiring stories, best advice and exclusive reporting from Entrepreneur.</div>
+					</div>
+					<p></p>
+				</div>
+				<div class="tw:w-full tw:min-w-0">
+					<div class="daily-newsletter">
+						<div class="tp-container-inner">
+							<iframe id="offer_643c0f0b01ee1ede47f6-0" name="qxNKXLQ1DsaDVWSC" scrolling="no" allowtransparency="true" allow="payment" allowfullscreen="true" src="https://buy.tinypass.com/checkout/template/cacheableShow.html?aid=3CgcRbFCpu&amp;templateId=OT5GPSLOOHU5&amp;offerId=fakeOfferId&amp;experienceId=EXI8QO2B5DDT&amp;iframeId=offer_643c0f0b01ee1ede47f6-0&amp;displayMode=inline&amp;pianoIdUrl=https%3A%2F%2Fauth.entrepreneur.com%2Fid%2F&amp;widget=template&amp;isConsentManagerEnabled=false&amp;url=https%3A%2F%2Fwww.entrepreneur.com" frameborder="0" title="Newsletter sign-up"></iframe>
+						</div>
+					</div>
+				</div>
+			</div>
+			<hr class="tw:border-slate-50 tw:border-dashed tw:mb-12">
+			<div class="site-footer__navigation-legal-container">
+				<nav class="footer-navigation tw:font-sans" role="navigation" aria-label="Footer">
+					<ul id="menu-footer-navigation-1" class="footer-navigation__menu">
+						<li id="menu-item-406630" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-406630">
+							<a href="https://www.entrepreneur.com/newsletters?utm_campaign=Entrepreneur-Newsletters&amp;utm_source=Footer&amp;utm_medium=Website&amp;utm_content=Text-Link">Newsletters</a>
+						</li>
+						<li id="menu-item-8800" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8800">
+							<a href="https://www.entrepreneur.com/free-guides">White Papers</a>
+						</li>
+						<li id="menu-item-8803" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8803">
+							<a href="https://www.entrepreneur.com/events?utm_campaign=ent-event-awareness&amp;utm_source=footer&amp;utm_medium=website">Events</a>
+						</li>
+						<li id="menu-item-8802" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8802">
+							<a href="/video">Videos</a>
+						</li>
+						<li id="menu-item-8804" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8804">
+							<a href="/podcasts">Podcasts</a>
+						</li>
+						<li id="menu-item-382457" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-382457">
+							<a href="https://www.entrepreneur.com/magazine">Magazine</a>
+						</li>
+						<li id="menu-item-8805" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8805">
+							<a href="/spotlight">Spotlight</a>
+						</li>
+					</ul>
+					<ul id="menu-footer-navigation-2" class="footer-navigation__menu">
+						<li id="menu-item-8807" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8807">
+							<a href="/leadership-network?utm_campaign=eln-2026&amp;utm_source=footer&amp;utm_medium=website&amp;utm_content=text-link">Join the Leadership Network</a>
+						</li>
+						<li id="menu-item-430588" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-430588">
+							<a href="/press-release/about?utm_campaign=entrepreneur-wire-launch&amp;utm_source=Footer&amp;utm_medium=Website&amp;utm_content=text-link">Publish Your Press Release</a>
+						</li>
+						<li id="menu-item-387544" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-387544">
+							<a href="https://info.entrepreneur.com/subscribe?utm_campaign=Entrepreneur+&amp;utm_source=Website&amp;utm_medium=Footer&amp;utm_content=Text-Link">Get Unlimited Access on Entrepreneur.com</a>
+						</li>
+						<li id="menu-item-430921" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-430921">
+							<a href="https://www.awin1.com/cread.php?awinmid=88819&amp;awinaffid=1413573&amp;campaign=entrepreneur&amp;clickref=Site-Footer&amp;ued=https%3A%2F%2Fbizee.com%2Fbusiness-formation%2Ffree-llc">Start Your LLC</a>
+						</li>
+						<li id="menu-item-21073" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-21073">
+							<a href="https://www.entrepreneur.com/shopline?utm_campaign=shopline-launch&amp;utm_source=Site-Footer&amp;utm_medium=Website&amp;utm_content=text-link">Build Your E-Commerce Website</a>
+						</li>
+						<li id="menu-item-443190" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-443190">
+							<a href="https://subscription.entrepreneur.com/pubs/EN/ENT/ENT-Self_US-CAN-INT_New2025.jsp?cds_page_id=282945&amp;cds_mag_code=ENT&amp;id=1784899517484&amp;lsid=62050754477015278&amp;vid=8">Purchase Your Magazine Subscription</a>
+						</li>
+						<li id="menu-item-21075" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-21075">
+							<a href="https://subscription.entrepreneur.com/pubs/EN/ENT/Entrepreneur.jsp?cds_page_id=240204&amp;cds_m%5B%E2%80%A6%5D58128&amp;utm_source=Entrepreneur&amp;utm_campaign=MainSubPage">Manage Magazine Subscription</a>
+						</li>
+						<li id="menu-item-21072" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-21072">
+							<a href="https://info.entrepreneur.com/media-kit">Advertise with Entrepreneur</a>
+						</li>
+					</ul>
+					<ul id="menu-footer-navigation-3" class="footer-navigation__menu">
+						<li id="menu-item-8812" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8812">
+							<a href="https://authorities.entrepreneur.com">Entrepreneur Authorities</a>
+						</li>
+						<li id="menu-item-8814" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8814">
+							<a href="https://books.entrepreneur.com">Entrepreneur Books Group</a>
+						</li>
+						<li id="menu-item-383467" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-383467">
+							<a href="https://press.entrepreneur.com">Entrepreneur Press</a>
+						</li>
+						<li id="menu-item-20789" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-20789">
+							<a href="https://intro.co/entrepreneur">Ask an Expert</a>
+						</li>
+						<li id="menu-item-20788" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-20788">
+							<a href="https://store.entrepreneur.com/best-sellers">Daily Deals</a>
+						</li>
+						<li id="menu-item-423178" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-423178">
+							<a href="https://www.entrepreneur.com/partner-studio?utm_campaign=P-Studio-2026&amp;utm_source=Website-Visitors&amp;utm_medium=Footer">Let’s Tell Your Story</a>
+						</li>
+						<li id="menu-item-462844" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-462844">
+							<a href="/staff">About Us</a>
+						</li>
+					</ul>
+					<ul id="menu-footer-navigation-4" class="footer-navigation__menu">
+						<li id="menu-item-8818" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8818">
+							<a href="/terms-of-service">Terms of Use</a>
+						</li>
+						<li id="menu-item-8819" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8819">
+							<a href="/privacy-policy">Privacy Policy</a>
+						</li>
+						<li id="menu-item-8997" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8997">
+							<a href="/cookie-policy">Cookies Policy</a>
+						</li>
+						<li id="menu-item-20790" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-20790">
+							<a href="/accessibility-statement">Accessibility Statement</a>
+						</li>
+						<li id="menu-item-20791" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-20791">
+							<a href="https://www.entrepreneur.com/sitemap">Site Map</a>
+						</li>
+						<li id="menu-item-20793" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-20793">
+							<a href="https://help.entrepreneur.com/en/knowledge?__hstc=229039816.4700c1d96c7373fec6e6eacb84939cec.1720648676714.1739922918240.1740158937639.71&amp;__hssc=229039816.1.1740158937639&amp;__hsfp=2867118559">Contact Support</a>
+						</li>
+						<li id="menu-item-378757" class="osano-custom-cookie-link menu-item menu-item-type-custom menu-item-object-custom menu-item-378757">
+							<a href="/#!">Cookie Management</a>
+						</li>
+						<li id="menu-item-414698" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-414698">
+							<a href="https://www.parsintl.com/publications/entrepreneur">Reprints, Plaques &amp; Badge Licensing</a>
+						</li>
+					</ul>
+				</nav>
+			</div>
+			<hr class="tw:border-slate-50 tw:border-dashed tw:mb-12">
+			<div class="tw:flex tw:flex-col tw:lg:flex-row tw:items-center tw:gap-4 tw:py-4 tw:mb-8">
+				<nav class="footer-social tw:flex-1" role="navigation" aria-label="Social media">
+					<ul id="menu-social-links" class="footer-social__menu">
+						<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-facebook">
+							<a href="https://www.facebook.com/entrepreneur">Facebook</a>
+						</li>
+						<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-x">
+							<a href="https://x.com/entrepreneur">X</a>
+						</li>
+						<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-linkedin">
+							<a href="https://www.linkedin.com/company/entrepreneur-media">LinkedIn</a>
+						</li>
+						<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-youtube">
+							<a href="https://www.youtube.com/user/EntrepreneurOnline">YouTube</a>
+						</li>
+						<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-instagram">
+							<a href="https://www.instagram.com/entrepreneur">Instagram</a>
+						</li>
+						<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-tiktok">
+							<a href="https://www.tiktok.com/@entrepreneur">TikTok</a>
+						</li>
+						<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-rss">
+							<a href="https://www.entrepreneur.com/latest.rss">RSS</a>
+						</li>
+					</ul>
+				</nav>
+				<div class="tw:text-sm tw:flex-1 ">
+					Copyright © 	2026	Entrepreneur Media, LLC All rights reserved. Entrepreneur® and its 		related marks are registered trademarks of Entrepreneur Media, LLC.</div>
+			</div>
+			<div class="tw:text-sm tw:flex-1 tw:mb-12 tw:lg:text-center">
+				We are a proud American independent media company that has never taken a dime of USAID taxpayer money 🇺🇸</div>
+			<hr class="tw:border-slate-50 tw:border-dashed tw:mb-12">
+			<nav class="footer-subfooter tw:font-sans" role="navigation" aria-label="Editions">
+				<ul id="menu-editions" class="footer-subfooter__menu">
+					<li id="menu-item-8830" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-8830">
+						<a href="https://www.entrepreneur.com">United States</a>
+					</li>
+					<li id="menu-item-8831" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8831">
+						<a href="https://spanish.entrepreneur.com">Spanish</a>
+					</li>
+					<li id="menu-item-8832" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8832">
+						<a href="/ka">Georgia</a>
+					</li>
+					<li id="menu-item-8833" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8833">
+						<a href="https://india.entrepreneur.com">India</a>
+					</li>
+					<li id="menu-item-8835" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8835">
+						<a href="https://apac.entrepreneur.com">Asia Pacific</a>
+					</li>
+					<li id="menu-item-8836" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8836">
+						<a href="https://mena.entrepreneur.com">Middle East</a>
+					</li>
+					<li id="menu-item-8837" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8837">
+						<a href="https://uk.entrepreneur.com">United Kingdom</a>
+					</li>
+					<li id="menu-item-8838" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8838 hide-separator">
+						<a href="https://eu.entrepreneur.com">Europe</a>
+					</li>
+				</ul>
+			</nav>
+		</footer>
+		<iframe name="__gppLocator"></iframe>
+		<iframe name="__tcfapiLocator"></iframe>
+		<iframe name="__uspapiLocator"></iframe>
+		<img src="https://pixel.wp.com/g.gif?v=ext&amp;blog=237775865&amp;post=473618&amp;tz=-5&amp;srv=us.entrepreneur.com&amp;hp=vip&amp;j=1%3A16.1.3&amp;host=www.entrepreneur.com&amp;ref=&amp;fcp=952&amp;rand=0.7418281323080004" alt="" width="6" height="5" id="wpstats">
+		<iframe owner="archetype" title="archetype"></iframe>
+		<div class="go2933276541 go2369186930" id="hs-web-interactives-top-anchor">
+			<div id="hs-interactives-modal-overlay" class="go1632949049"></div>
+		</div>
+		<div class="go2933276541 go1348078617" id="hs-web-interactives-bottom-anchor"></div>
+		<div id="hs-web-interactives-floating-container">
+			<div id="hs-web-interactives-floating-top-left-anchor" class="go2417249464 go613305155">
+			</div>
+			<div id="hs-web-interactives-floating-top-right-anchor" class="go2417249464 go471583506">
+			</div>
+			<div id="hs-web-interactives-floating-bottom-left-anchor" class="go2417249464 go3921366393">
+			</div>
+			<div id="hs-web-interactives-floating-bottom-right-anchor" class="go2417249464 go3967842156">
+			</div>
+		</div>
+</body></html>

@@ -1,0 +1,132 @@
+{
+  "page_id": "0006",
+  "url": "https://www.entrepreneur.com/buying-a-franchise/restaurant-discounts-are-backfiring-with-gen-z-heres-why",
+  "model_key": "ollama-image",
+  "modality": "vision",
+  "overall_score": 4.1,
+  "overall_confidence": 0.85,
+  "heuristics": [
+    {
+      "id": "H1",
+      "name": "Visibility of system status",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.9,
+          "evidence_source": "visible_ui",
+          "element": "Article reading experience",
+          "evidence": "No explicit progress bar or loading indicator is visible, though the content loads smoothly.",
+          "recommendation": "Ensure that if the article is very long, a scroll indicator or estimated reading time is provided to manage user expectations."
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "Match between system and the real world",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H3",
+      "name": "User control and freedom",
+      "score": 3,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.7,
+          "evidence_source": "inferred",
+          "element": "Navigation/Interaction",
+          "evidence": "No explicit 'undo' or 'exit' controls are visible, which is typical for a reading page, but control over navigation is assumed.",
+          "recommendation": "Ensure that standard browser back/forward functionality is intuitive and clearly supported by the site's structure."
+        }
+      ]
+    },
+    {
+      "id": "H4",
+      "name": "Consistency and standards",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": []
+    },
+    {
+      "id": "H5",
+      "name": "Error prevention",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H6",
+      "name": "Recognition rather than recall",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.9,
+          "evidence_source": "visible_ui",
+          "element": "Related Content",
+          "evidence": "The 'Recommended Franchises' section provides visible options, reducing the need for the user to recall related topics.",
+          "recommendation": "Ensure that the categories or tags associated with the recommended franchises are clearly labeled to aid recognition."
+        }
+      ]
+    },
+    {
+      "id": "H7",
+      "name": "Flexibility and efficiency of use",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": []
+    },
+    {
+      "id": "H8",
+      "name": "Aesthetic and minimalist design",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": []
+    },
+    {
+      "id": "H9",
+      "name": "Help users recognize, diagnose, and recover from errors",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H10",
+      "name": "Help and documentation",
+      "score": 3,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.7,
+          "evidence_source": "visible_ui",
+          "element": "Support Links",
+          "evidence": "General site help or support documentation links are not visible in the provided cropped view.",
+          "recommendation": "Ensure that a clearly labeled 'Help' or 'FAQ' link is accessible in the main navigation or footer."
+        }
+      ]
+    }
+  ],
+  "summary": "The page functions well as a content consumption experience, adhering to standard journalistic design conventions. The primary areas for improvement relate to ensuring comprehensive help documentation is accessible and providing clearer status indicators for very long content.",
+  "runtime_metrics": {
+    "model_id": "gemma4:e4b",
+    "provider": "ollama",
+    "latency_sec": 17.138,
+    "usage": {
+      "prompt_tokens": 611,
+      "completion_tokens": 1943,
+      "total_tokens": 2554
+    },
+    "orig_width": 1905,
+    "orig_height": 3951,
+    "sent_width": 1280,
+    "sent_height": 2000,
+    "image_cropped": true
+  }
+}

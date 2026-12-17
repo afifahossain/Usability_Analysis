@@ -1,0 +1,166 @@
+<html dir="ltr" lang="en" data-duo-theme="light"><head>
+		<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+		<noscript>
+		</noscript>
+		<meta property="og:title" content="Learn a language for free">
+		<title data-react-helmet="true">Duolingo - The world’s most popular way to learn</title>
+		<meta content="Free, fun, and effective courses in languages and more. Learn with quick, science-based lessons personalized to you." id="meta-description" name="description" data-rh="true">
+	</head>
+	<body>
+		<div class="fs-unmask _15v93" id="root" onclick="">
+			<div class="kPqwA _2kkzG"></div>
+			<div class="_1ATOC _1Fnem" data-test="drawer-backdrop"></div>
+		</div>
+		<div class="fs-unmask" id="overlays" onclick="">
+			<div class="_1ATOC _2zxQ8"></div>
+			<div data-focus-guard="true" tabindex="0"></div>
+			<div data-focus-lock-disabled="false">
+				<div class="_3Mzt6">
+					<div class="H-DGD _3fFQQ FohH5 _3shDK">
+						<div data-test="close-button" class="_1sSQy">
+							<img src="https://d35aaqx5ub95lt.cloudfront.net/images/ed25a8cf69261b0c1e25b147f369f74a.svg">
+						</div>
+						<div class="_3MPka">
+							<button class="_3xDVI _2V6ug _1ursp _7jW2t" data-test="sign-up-button">
+								<span class="_9lHjd">Sign up</span>
+							</button>
+						</div>
+						<form class="_2zDup" method="POST" novalidate="">
+							<div>
+								<h1 class="_3U467">Log in</h1>
+								<div class="_2dCRU">
+									<div class="_3zSI5 _-_ei fs-exclude">
+										<div class="_1Um2j">
+											<input data-test="email-input" autocomplete="email" placeholder="Email or username" class="_298F2" id="web-ui1" type="text" value="">
+											<button class="ypJiL _1gEmM _7jW2t _3as_M rQJD2" tabindex="-1" type="button">
+												<svg height="24" preserveAspectRatio="xMidYMin slice" width="24" class="_9lHjd" viewBox="0 0 24 24">
+												</svg>
+											</button>
+										</div>
+										<div class="_3c2kP">
+											<span class="_6uMOe"></span>
+										</div>
+									</div>
+									<div class="_3zSI5 _-_ei fs-exclude">
+										<div class="_1Um2j">
+											<input data-test="password-input" autocomplete="current-password" placeholder="Password" class="_298F2" id="web-ui2" type="password" value="">
+											<a data-test="forgot-password" tabindex="-1" class="u8laA" href="/forgot_password">Forgot?</a>
+										</div>
+										<div class="_3c2kP">
+											<span class="_6uMOe"></span>
+										</div>
+									</div>
+								</div>
+								<button class="_1rcV8 _1VYyp _1ursp _7jW2t _1QN-w" data-test="register-button" type="submit">
+									<span class="_9lHjd">LOG IN</span>
+								</button>
+								<div class="_2Iy6P">
+									<div class="_2GfD7"></div>
+									<div class="_3-wlz _2Rt1l">or</div>
+									<div class="_2GfD7"></div>
+								</div>
+								<p class="_2eFEB _7Cej2">
+									<button class="_3fmUm _2V6ug _1ursp _7jW2t _1bbxJ _3xNUg" type="button" data-test="login-with-google">
+										<img class="_1f5DO _9lHjd" src="https://d35aaqx5ub95lt.cloudfront.net/images/7da752378a3b1b8bbcd94a4d4f10561e.svg">
+										<span class="_9lHjd">Sign in with Google</span>
+										<div class="_1tOsv">
+											<div class="S9gUrf-YoZ4jf">
+												<div>
+													<div tabindex="0" role="button" aria-labelledby="button-label" class="nsm7Bb-HzV7m-LgbsSe  TzA9Ye-LgbsSe hJDwNd-SxQuSe i5vt6e-Ia7Qfc uaxL4e-RbRzK">
+														<div class="nsm7Bb-HzV7m-LgbsSe-MJoBVe"></div>
+														<div class="nsm7Bb-HzV7m-LgbsSe-bN97Pc-sM5MNb ">
+															<div class="nsm7Bb-HzV7m-LgbsSe-Bz112c">
+																<svg class="LgbsSe-Bz112c" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48">
+																	<g>
+																		<image width="48" height="48" class="QCZ2Re-l4eHX-n5VRYe" xlink:href="data:image/png;base64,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"></image>
+																	</g>
+																</svg>
+															</div>
+															<span class="nsm7Bb-HzV7m-LgbsSe-BPrWId">Sign in with Google</span>
+															<span class="L6cTce" id="button-label">Sign in with Google. Opens in new tab</span>
+														</div>
+													</div>
+												</div>
+												<iframe src="https://accounts.google.com/gsi/button?click_listener=async()%3D%3E%7Bvar%20e%2Ct%3Bconst%7Bdispatch%3Aa%2CmodalOptions%3A%7BallowLanguagelessUser%3As%2CisSignIn%3An%2ClimitRedirect%3Ar%2CredirectPath%3Ai%3DP.B6%2CtrackingProps%3Ao%2Cvia%3Al%7D%2Chistory%3Ac%7D%3Dthis.props%3Bthis.setState(%7Berrors%3A%7B%7D%2Csubmitting%3A!1%7D)%3Btry%7B(0%2Cd.track)(n%3F%22sign_in_tap%22%3A%22registration_tap%22%2C%7Btarget%3A%22google%22%2Cvia%3Al%2C...o%7D)%3Bconst%20e%3Dawait(0%2Crt.F)(%7Bage%3Athis.getParsedAge()%2CallowLanguagelessUser%3As%2CdisallowAutomaticRegister%3An%26%26this.isCoppaRequired()%2Cdispatch%3Aa%2Chistory%3Ac%2ConLoginSuccess%3Athis.handleLoginSuccess%2CredirectPath%3Ai%2CsetSubmitting%3A()%3D%3Ethis.setState(%7Bsubmitting%3A%22google%22%7D)%2Cvia%3Al%7D)%3Bthis.handleGeneralSuccess(e%2Cr)%7Dcatch(a)%7Bthis.setState(%7Berrors%3A%7Bsocial%3A!(0%2CQ.Hx)(a)%7C%7C401!%3D%3D(null%3D%3D%3D(e%3Da.response)%7C%7Cvoid%200%3D%3D%3De%3Fvoid%200%3Ae.status)%26%26403!%3D%3D(null%3D%3D%3D(t%3Da.response)%7C%7Cvoid%200%3D%3D%3Dt%3Fvoid%200%3At.status)%3F(0%2CX.H8)(19737)%3A(0%2CX.H8)(24701)%7D%2Csubmitting%3A!1%2CuseImprovedErrorMessages%3A!0%7D)%2Cn%7C%7Cthis.handleRegisterFailure(%22google%22)%7D%7D&amp;width=371&amp;is_fedcm_supported=true&amp;ux_mode=popup&amp;fedcm_button=false&amp;client_id=450298686065.apps.googleusercontent.com&amp;iframe_id=gsi_605231_660298&amp;cas=IhmhdDwvCqOBnCUAJvCQcFBH%2B52LXAhBlrPEPD0gCYo" class="L5Fo6c-PQbLGe" allow="identity-credentials-get" id="gsi_605231_660298" title="Sign in with Google Button"></iframe>
+											</div>
+										</div>
+									</button>
+									<button class="_3fmUm _2V6ug _1ursp _7jW2t _2RcAK _3yIBb" type="button" data-test="login-with-facebook">
+										<img class="_1f5DO _9lHjd" src="https://d35aaqx5ub95lt.cloudfront.net/images/ded9ca9461387f30221b67f627227388.svg">
+										<span class="_9lHjd">Sign in with Facebook</span>
+									</button>
+									<button class="_3fmUm _2V6ug _1ursp _7jW2t _1Iv5I _3m09t" type="button" data-test="login-with-apple">
+										<img class="_1f5DO _9lHjd" src="https://d35aaqx5ub95lt.cloudfront.net/images/icons/509f19690e1a2bfbc07a6b92c12745d1.svg">
+										<span class="_9lHjd">Sign in with Apple</span>
+									</button>
+								</p>
+							</div>
+							<div class="_1zS0t">
+								<div class="_8Lfek">
+									<span>By signing in to Duolingo, you agree to our
+										<a href="https://www.duolingo.com/terms?wantsPlainInfo=1">
+											<b>Terms</b>
+										</a>
+										and
+										<a href="https://www.duolingo.com/privacy?wantsPlainInfo=1">
+											<b>Privacy Policy</b>
+										</a>.</span>
+								</div>
+								<div class="_8Lfek">
+									<span>This site is protected by reCAPTCHA Enterprise and the Google
+										<a href="https://policies.google.com/privacy">Privacy Policy</a>
+										and
+										<a href="https://policies.google.com/terms">Terms of Service</a>
+										apply.</span>
+								</div>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+			<div data-focus-guard="true" tabindex="0"></div>
+		</div>
+		<div>
+			<div class="grecaptcha-badge" data-style="bottomright">
+				<div class="grecaptcha-logo">
+					<iframe title="reCAPTCHA" width="256" height="60" role="presentation" name="a-hdnixikoofx0" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="https://www.recaptcha.net/recaptcha/enterprise/anchor?ar=1&amp;k=6LcLOdsjAAAAAFfwGusLLnnn492SOGhsCh-uEAvI&amp;co=aHR0cHM6Ly93d3cuZHVvbGluZ28uY29tOjQ0Mw..&amp;hl=en&amp;v=iIMlVqyIGPIhVKfa-y7tyNNN&amp;size=invisible&amp;anchor-ms=20000&amp;execute-ms=30000&amp;ovv=CADq00gF&amp;cb=exxdhset6i13"></iframe>
+				</div>
+				<div class="grecaptcha-error"></div>
+				<textarea id="g-recaptcha-response-100000" name="g-recaptcha-response" class="g-recaptcha-response"></textarea>
+			</div>
+			<iframe></iframe>
+		</div>
+		<div id="onetrust-consent-sdk">
+			<div class="onetrust-pc-dark-filter ot-hide ot-fade-in"></div>
+			<div id="onetrust-banner-sdk" class="otFlat bottom vertical-align-content" tabindex="0" role="region" aria-label="Cookie banner">
+				<div role="alertdialog" aria-describedby="onetrust-policy-text" aria-label="Duo loves cookies">
+					<div class="ot-sdk-container">
+						<div class="ot-sdk-row">
+							<div id="onetrust-group-container" class="ot-sdk-eight ot-sdk-columns">
+								<div class="banner_logo"></div>
+								<div id="onetrust-policy">
+									<h2 id="onetrust-policy-title">Duo loves cookies</h2>
+									<div id="onetrust-policy-text">We and third parties, such as our advertising partners and service providers, use cookies and similar technologies to provide our services, help personalise content, and measure ads. By clicking “accept cookies,” you agree to this as outlined in our<a class="ot-cookie-policy-link" href="/cookies" aria-label="More information about your privacy, opens in a new tab" rel="noopener" target="_blank">Cookie Policy</a>
+									</div>
+								</div>
+							</div>
+							<div id="onetrust-button-group-parent" class="ot-sdk-three ot-sdk-columns has-reject-all-button">
+								<div id="onetrust-button-group">
+									<button id="onetrust-reject-all-handler">REJECT ALL</button>
+									<button id="onetrust-accept-btn-handler">ACCEPT COOKIES</button>
+								</div>
+							</div>
+						</div>
+					</div>
+					<!-- Close Button -->
+					<div id="onetrust-close-btn-container"></div>
+					<!-- Close Button END-->
+				</div>
+			</div>
+		</div>
+		<div id="fb-root" class=" fb_reset">
+			<div>
+				<div></div>
+			</div>
+		</div>
+</body></html>

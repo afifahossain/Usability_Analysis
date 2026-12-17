@@ -1,0 +1,184 @@
+{
+  "page_id": "0008",
+  "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/#intcid=58824beb-a4fa-4fa4-9dfb-dd742e16b4c2",
+  "model_key": "ollama-text",
+  "modality": "dom",
+  "overall_score": 2.0,
+  "overall_confidence": 0.7,
+  "heuristics": [
+    {
+      "id": "H1",
+      "name": "System Status",
+      "score": 2,
+      "confidence": 0.8,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.8,
+          "evidence_source": "dom_structure",
+          "element": "fides-modal-content",
+          "evidence": "Modal content is composed of skeleton placeholders (fides-skeleton__text and fides-skeleton__switch) with no visible content or progress indicators",
+          "recommendation": "Display actual content or loading indicators in the modal to inform users about the state of the privacy consent dialog"
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "Match Between System and Real World",
+      "score": 2,
+      "confidence": 0.8,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.8,
+          "evidence_source": "dom_structure",
+          "element": "fides-modal-title",
+          "evidence": "Modal title 'About Your Privacy' is present but no actual content is visible in the modal body",
+          "recommendation": "Display clear, concrete information about data processing practices in the modal content"
+        }
+      ]
+    },
+    {
+      "id": "H3",
+      "name": "User Control and Freedom",
+      "score": 2,
+      "confidence": 0.8,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.8,
+          "evidence_source": "dom_structure",
+          "element": "fides-modal-content",
+          "evidence": "Modal content is not functional due to skeleton placeholders (fides-skeleton__text and fides-skeleton__switch) with no interactive elements",
+          "recommendation": "Implement functional toggle switches and clear labels for data processing preferences"
+        }
+      ]
+    },
+    {
+      "id": "H4",
+      "name": "Consistency and Standards",
+      "score": 3,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.7,
+          "evidence_source": "dom_structure",
+          "element": "fides-close-button",
+          "evidence": "Close button uses standard SVG icon but lacks accessible text description",
+          "recommendation": "Add aria-label or text description for the close button"
+        }
+      ]
+    },
+    {
+      "id": "H5",
+      "name": "Error Prevention",
+      "score": 2,
+      "confidence": 0.8,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.8,
+          "evidence_source": "dom_structure",
+          "element": "fides-modal-content",
+          "evidence": "No clear opt-out options or consequences of consent are visible in the modal",
+          "recommendation": "Display clear options to opt-out and explain the implications of consent"
+        }
+      ]
+    },
+    {
+      "id": "H6",
+      "name": "Recognition Over Recall",
+      "score": 2,
+      "confidence": 0.8,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.8,
+          "evidence_source": "dom_structure",
+          "element": "fides-modal-content",
+          "evidence": "Modal content is composed of skeleton placeholders with no visible options or labels",
+          "recommendation": "Display clear, visible options and labels for data processing preferences"
+        }
+      ]
+    },
+    {
+      "id": "H7",
+      "name": "Flexibility and Efficiency",
+      "score": 2,
+      "confidence": 0.8,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.8,
+          "evidence_source": "dom_structure",
+          "element": "fides-modal-content",
+          "evidence": "No visible navigation or shortcuts for users to quickly access preferences",
+          "recommendation": "Implement keyboard navigation and visible shortcuts for preference selection"
+        }
+      ]
+    },
+    {
+      "id": "H8",
+      "name": "Aesthetic and Minimalist Design",
+      "score": 3,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.7,
+          "evidence_source": "dom_structure",
+          "element": "fides-modal-content",
+          "evidence": "Skeleton placeholders (fides-skeleton__text and fides-skeleton__switch) are not aesthetically pleasing",
+          "recommendation": "Replace skeleton placeholders with actual content for a more aesthetically pleasing design"
+        }
+      ]
+    },
+    {
+      "id": "H9",
+      "name": "Help and Documentation",
+      "score": 1,
+      "confidence": 0.8,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.8,
+          "evidence_source": "dom_structure",
+          "element": "fides-modal-content",
+          "evidence": "No visible help text or documentation about data processing practices",
+          "recommendation": "Include help text or links to documentation explaining data processing practices"
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "name": "Documentation",
+      "score": 1,
+      "confidence": 0.8,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.8,
+          "evidence_source": "dom_structure",
+          "element": "fides-modal-content",
+          "evidence": "No visible documentation about data processing practices or privacy policies",
+          "recommendation": "Include documentation about data processing practices and privacy policies in the modal"
+        }
+      ]
+    }
+  ],
+  "summary": "The modal for privacy consent is non-functional due to skeleton placeholders with no visible content or interactive elements. This violates multiple heuristics including system status, match between system and real world, user control and freedom, error prevention, recognition over recall, flexibility and efficiency, and help and documentation. The design lacks aesthetic elements and clear documentation, resulting in a poor user experience for privacy consent interactions.",
+  "runtime_metrics": {
+    "model_id": "qwen3-text-usability",
+    "provider": "ollama",
+    "latency_sec": 217.576,
+    "usage": {
+      "prompt_tokens": 3225,
+      "completion_tokens": 2194,
+      "total_tokens": 5419
+    },
+    "dom_chars_original": 144598,
+    "dom_chars_sent": 12000,
+    "dom_truncated": true
+  }
+}

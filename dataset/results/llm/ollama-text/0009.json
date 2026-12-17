@@ -1,0 +1,166 @@
+{
+  "page_id": "0009",
+  "url": "https://mastodon.social/explore",
+  "model_key": "ollama-text",
+  "modality": "dom",
+  "overall_score": 4.1,
+  "overall_confidence": 0.7,
+  "heuristics": [
+    {
+      "id": "H1",
+      "name": "System Status Visible",
+      "score": 3,
+      "confidence": 0.6,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.6,
+          "evidence_source": "dom_structure",
+          "element": "search__popout",
+          "evidence": "Search options are only available when logged in, but no indication of login status is visible in the UI",
+          "recommendation": "Display login status prominently in the UI to inform users of their authentication state"
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "Match Between System and Real World",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H3",
+      "name": "User Control and Freedom",
+      "score": 4,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.7,
+          "evidence_source": "visible_ui",
+          "element": "search__popout",
+          "evidence": "No clear 'Cancel' or 'Back' navigation options in search popout",
+          "recommendation": "Add clear navigation controls in modal dialogs"
+        }
+      ]
+    },
+    {
+      "id": "H4",
+      "name": "Consistency and Standards",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H5",
+      "name": "Error Prevention",
+      "score": 4,
+      "confidence": 0.6,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.6,
+          "evidence_source": "dom_structure",
+          "element": "search",
+          "evidence": "No validation or error messages for search input field",
+          "recommendation": "Add real-time validation and error messages for search input"
+        }
+      ]
+    },
+    {
+      "id": "H6",
+      "name": "Recognition Over Recall",
+      "score": 4,
+      "confidence": 0.8,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.8,
+          "evidence_source": "visible_ui",
+          "element": "search__popout",
+          "evidence": "Search options are only visible when logged in, requiring users to remember login state",
+          "recommendation": "Display search options with clear login status indicators"
+        }
+      ]
+    },
+    {
+      "id": "H7",
+      "name": "Flexibility and Efficiency",
+      "score": 4,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.7,
+          "evidence_source": "dom_structure",
+          "element": "search",
+          "evidence": "No keyboard shortcuts defined for search functionality",
+          "recommendation": "Define keyboard shortcuts for search and navigation"
+        }
+      ]
+    },
+    {
+      "id": "H8",
+      "name": "Aesthetic and Minimalist Design",
+      "score": 4,
+      "confidence": 0.6,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.6,
+          "evidence_source": "visible_ui",
+          "element": "search",
+          "evidence": "Search bar is small and may be difficult to interact with on mobile",
+          "recommendation": "Increase search bar size for better mobile usability"
+        }
+      ]
+    },
+    {
+      "id": "H9",
+      "name": "Help and Documentation",
+      "score": 4,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.7,
+          "evidence_source": "visible_ui",
+          "element": "footer",
+          "evidence": "Help link is present but not prominently displayed",
+          "recommendation": "Prominently display help documentation in the UI"
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "name": "Documentation",
+      "score": 4,
+      "confidence": 0.6,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.6,
+          "evidence_source": "dom_structure",
+          "element": "footer",
+          "evidence": "Documentation links are present but not clearly associated with the UI elements",
+          "recommendation": "Clearly associate documentation links with relevant UI elements"
+        }
+      ]
+    }
+  ],
+  "summary": "The explore page has a clean, consistent design with clear navigation and search functionality. However, the truncated DOM and incomplete UI elements affect the visibility of system status, error prevention, and help documentation. Key improvements are needed for search functionality, login status indicators, and error handling.",
+  "runtime_metrics": {
+    "model_id": "qwen3-text-usability",
+    "provider": "ollama",
+    "latency_sec": 167.258,
+    "usage": {
+      "prompt_tokens": 3547,
+      "completion_tokens": 1895,
+      "total_tokens": 5442
+    },
+    "dom_chars_original": 46360,
+    "dom_chars_sent": 12000,
+    "dom_truncated": true
+  }
+}

@@ -1,0 +1,1741 @@
+<html lang="en-US" dir="ltr"><head>
+		<title>Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee | WIRED</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="description" content="“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.">
+		<meta property="og:description" content="“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.">
+		<meta property="og:title" content="Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee">
+	</head>
+	<body class="wired-us light onenav-site-navigation default pri_67ab7d5b-06cf-458a-b4ec-0fc3881293c6 fides-overlay-modal-link-shown fides-no-scroll">
+		<div id="fides-overlay" class="fides-overlay">
+			<div id="fides-overlay-wrapper" tabindex="-1" lang="en" dir="ltr">
+				<div class="fides-modal-overlay"></div>
+				<div id="fides-modal" role="alertdialog" aria-hidden="true" aria-labelledby="fides-modal-title" class="fides-modal-container" aria-modal="true" tabindex="-1">
+					<div class="fides-modal-overlay"></div>
+					<div role="document" class="fides-modal-content">
+						<div class="fides-modal-header">
+							<div></div>
+							<button type="button" aria-label="Close modal" class="fides-close-button">
+								<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none">
+								</svg>
+							</button>
+						</div>
+						<div id="fides-consent-content">
+							<div class="fides-modal-body">
+								<div role="heading" aria-level="2" id="fides-modal-title" dir="auto" class="fides-modal-title">About Your Privacy</div>
+								<p class="fides-modal-description"></p>
+								<div dir="auto">
+									<div class="fides-experience-description-part">We process your data to deliver content or advertisements and measure the delivery of such content or advertisements to extract insights about our website. We share this information with our partners on the basis of consent and legitimate interest. You may exercise your right to consent or object to a legitimate interest, based on a specific purpose below or at a partner level in the link under each purpose. These choices will be signaled to our vendors participating in the Transparency and Consent Framework and saved in a cookie on your device called “fides_consent” for a maximum duration of 12 months.</div>
+								</div>
+								<p></p>
+								<div class="fides-tabs">
+									<ul role="tablist" class="fides-tab-list">
+										<li role="presentation">
+											<button id="fides-tab-purposes" aria-selected="true" role="tab" type="button" class="fides-tab-button">Purposes</button>
+										</li>
+										<li role="presentation">
+											<button id="fides-tab-features" aria-selected="false" role="tab" type="button" tabindex="-1" class="fides-tab-button">Features</button>
+										</li>
+										<li role="presentation">
+											<button id="fides-tab-vendors" aria-selected="false" role="tab" type="button" tabindex="-1" class="fides-tab-button">Vendors</button>
+										</li>
+									</ul>
+									<div class="tabpanel-container">
+										<section role="tabpanel" id="fides-panel-purposes" aria-labelledby="fides-tab-purposes" tabindex="-1">
+											<div>
+												<div class="fides-info-box ">Below, you will find a list of the purposes and special features for which your data is being processed. You may exercise your rights for specific purposes, based on consent or legitimate interest, using the toggles below.</div>
+												<div class="fides-notice-toggle">
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+												</div>
+											</div>
+										</section>
+										<section role="tabpanel" id="fides-panel-features" aria-labelledby="fides-tab-features" tabindex="-1" hidden="">
+											<div>
+												<div class="fides-info-box ">Below, you will find a list of the features for which your data is being processed. You may exercise your rights for special features using the toggles below.</div>
+												<div class="fides-notice-toggle">
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+												</div>
+											</div>
+										</section>
+										<section role="tabpanel" id="fides-panel-vendors" aria-labelledby="fides-tab-vendors" tabindex="-1" hidden="">
+											<div>
+												<div class="fides-info-box ">Below, you will find a list of vendors processing your data and the purposes or features of processing they declare. You may exercise your rights for each vendor based on the legal basis they assert.</div>
+												<div class="fides-notice-toggle">
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+													<div class="fides-data-toggle-skeleton__container">
+														<div class="fides-skeleton__component fides-skeleton__text"></div>
+														<div class="fides-skeleton__component fides-skeleton__switch"></div>
+													</div>
+												</div>
+											</div>
+										</section>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="fides-modal-footer">
+							<div id="fides-button-group">
+								<div class="fides-modal-button-group fides-modal-primary-actions">
+									<button type="button" id="fides-save-button" disabled="" class="fides-banner-button fides-banner-button-secondary fides-save-button">
+										<span>Save<div class="fides-spinner"></div>
+										</span>
+									</button>
+									<button type="button" id="fides-reject-all-button" disabled="" class="fides-banner-button fides-banner-button-primary fides-reject-all-button">
+										<span>Reject All<div class="fides-spinner"></div>
+										</span>
+									</button>
+									<button type="button" id="fides-accept-all-button" disabled="" class="fides-banner-button fides-banner-button-primary fides-accept-all-button">
+										<span>I Accept<div class="fides-spinner"></div>
+										</span>
+									</button>
+								</div>
+								<div class="fides-modal-button-group fides-modal-secondary-actions fides-button-group-i18n fides-button-group-privacy-policy fides-button-group-attribution">
+									<div class="fides-i18n-menu ">
+										<div role="menu" id="fides-i18n-popover" class="fides-i18n-popover">
+											<button type="button" role="menuitemradio" aria-checked="true" id="fidesActiveMenuItem" title="English" aria-label="English" tabindex="-1" class="fides-banner-button fides-menu-item ">English</button>
+											<button type="button" role="menuitemradio" aria-checked="false" title="German" aria-label="German" tabindex="-1" class="fides-banner-button fides-menu-item ">Deutsch</button>
+											<button type="button" role="menuitemradio" aria-checked="false" title="Spanish" aria-label="Spanish" tabindex="-1" class="fides-banner-button fides-menu-item ">Español</button>
+											<button type="button" role="menuitemradio" aria-checked="false" title="French" aria-label="French" tabindex="-1" class="fides-banner-button fides-menu-item ">Français</button>
+											<button type="button" role="menuitemradio" aria-checked="false" title="Italian" aria-label="Italian" tabindex="-1" class="fides-banner-button fides-menu-item ">Italiano</button>
+											<button type="button" role="menuitemradio" aria-checked="false" title="Japanese" aria-label="Japanese" tabindex="-1" class="fides-banner-button fides-menu-item ">日本語</button>
+										</div>
+										<button type="button" aria-haspopup="true" aria-expanded="false" aria-controls="fides-i18n-popover" aria-label="Select language, current language is en" class="fides-i18n-button">
+											<svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="0 0 36 36" fill="currentColor" id="fides-i18n-icon">
+											</svg>en<svg xmlns="http://www.w3.org/2000/svg" height="100%" fill="currentColor" viewBox="0 0 24 24" class="fides-i18n-caret">
+											</svg>
+										</button>
+									</div>
+									<div id="fides-privacy-policy-link">
+										<a href="https://www.condenast.com/privacy-policy" rel="noopener noreferrer" target="_blank" class="fides-privacy-policy">Privacy Policy</a>
+									</div>
+									<a href="https://www.ethyca.com/janus?utm_source=fides_consent&amp;utm_medium=referral&amp;utm_campaign=cmp_backlinks&amp;utm_term=janus" target="_blank" rel="noopener noreferrer" class="fides-attribution">Consent powered by Ethyca<svg xmlns="http://www.w3.org/2000/svg" width="31" height="20" viewBox="0 0 31 20" fill="currentColor" role="img" aria-label="Ethyca" class="ethyca-logo">
+										</svg>
+									</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div id="fides-banner-container" role="alertdialog" aria-hidden="false" aria-labelledby="fides-banner-title" class="fides-banner fides-banner-bottom fides-tcf-banner-container" aria-modal="true" tabindex="-1">
+					<div id="fides-banner">
+						<div role="document" id="fides-banner-inner">
+							<button type="button" aria-label="Close banner" class="fides-close-button">
+								<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none">
+								</svg>
+							</button>
+							<div id="fides-banner-inner-container">
+								<div class="fides-banner__col">
+									<div id="fides-banner-heading">
+										<div role="heading" aria-level="2" id="fides-banner-title" dir="auto" class="fides-banner-title">We Care About Your Privacy</div>
+									</div>
+									<div id="fides-banner-description" class="fides-banner-description fides-banner__content">
+										<div dir="auto">
+											<div class="fides-experience-description-part">We, and our</div>
+											<button type="button" class="fides-link-button fides-vendor-count">226</button>
+											<div class="fides-experience-description-part">partners use cookies and similar methods to recognize visitors and remember their preferences. We may also use these technologies to gauge the effectiveness of advertising campaigns, target advertisements, and analyze website traffic. Some of these technologies are essential for ensuring the proper functioning of the service or website and cannot be disabled, while others are optional but serve to enhance the user experience in various ways.  We, in collaboration with our partners, store and/or access information on a device and process your personal data, such as browsing data and device identifiers, for personalised advertising and content, advertising and content measurement, audience research and services development including by using precise geolocation data, and identification through active device scanning. You have the option to withdraw your consent or manage your preferences at any time by selecting the 'Your Privacy Choices' option located in the website footer. To review or object to instances where our partners assert a legitimate interest in utilizing your data, please visit our vendors page. Your preferences will apply only on this website.
+												<a href="https://www.condenast.com/privacy-pages/uk/cookie-notice" target="_blank" rel="noopener noreferrer">Cookie Policy</a>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div id="fides-tcf-banner-inner" class="fides-banner__supplemental fides-banner__col">
+									<div class="fides-banner-heading">
+										<h2 id="fides-banner-subtitle" class="fides-banner-title">We and our partners process data for the following purposes</h2>
+									</div>
+									<div tabindex="0" class="fides-banner__content">
+										<ul class="fides-banner__purpose-list">
+											<li class="fides-banner__purpose-item">Audience Measurement</li>
+											<li class="fides-banner__purpose-item">Essential</li>
+											<li class="fides-banner__purpose-item">Functional Cookies</li>
+											<li class="fides-banner__purpose-item">Targeted Advertising</li>
+											<li class="fides-banner__purpose-item">Performance Cookies</li>
+											<li class="fides-banner__purpose-item">Social Media Cookies</li>
+											<li class="fides-banner__purpose-item">Store and/or access information on a device</li>
+											<li class="fides-banner__purpose-item">Use limited data to select advertising</li>
+											<li class="fides-banner__purpose-item">Create profiles for personalised advertising</li>
+											<li class="fides-banner__purpose-item">Use profiles to select personalised advertising</li>
+											<li class="fides-banner__purpose-item">Create profiles to personalise content</li>
+											<li class="fides-banner__purpose-item">Use profiles to select personalised content</li>
+											<li class="fides-banner__purpose-item">Measure advertising performance</li>
+											<li class="fides-banner__purpose-item">Measure content performance</li>
+											<li class="fides-banner__purpose-item">Understand audiences through statistics or combinations of data from different sources</li>
+											<li class="fides-banner__purpose-item">Develop and improve services</li>
+											<li class="fides-banner__purpose-item">Use limited data to select content</li>
+											<li class="fides-banner__purpose-item">Use precise geolocation data</li>
+											<li class="fides-banner__purpose-item">Identify devices based on information actively requested</li>
+										</ul>
+									</div>
+								</div>
+							</div>
+							<div id="fides-button-group">
+								<div class="fides-banner-button-group fides-banner-primary-actions">
+									<button type="button" id="fides-manage-preferences-button" class="fides-banner-button fides-banner-button-secondary fides-manage-preferences-button">
+										<span>Your Privacy Choices</span>
+									</button>
+									<button type="button" id="fides-accept-all-button" disabled="" class="fides-banner-button fides-banner-button-primary fides-accept-all-button">
+										<span>I Accept<div class="fides-spinner"></div>
+										</span>
+									</button>
+								</div>
+								<div class="fides-banner-button-group fides-banner-secondary-actions fides-button-group-i18n fides-button-group-privacy-policy fides-button-group-attribution">
+									<div class="fides-i18n-menu ">
+										<div role="menu" id="fides-i18n-popover" class="fides-i18n-popover">
+											<button type="button" role="menuitemradio" aria-checked="true" id="fidesActiveMenuItem" title="English" aria-label="English" tabindex="-1" class="fides-banner-button fides-menu-item ">English</button>
+											<button type="button" role="menuitemradio" aria-checked="false" title="German" aria-label="German" tabindex="-1" class="fides-banner-button fides-menu-item ">Deutsch</button>
+											<button type="button" role="menuitemradio" aria-checked="false" title="Spanish" aria-label="Spanish" tabindex="-1" class="fides-banner-button fides-menu-item ">Español</button>
+											<button type="button" role="menuitemradio" aria-checked="false" title="French" aria-label="French" tabindex="-1" class="fides-banner-button fides-menu-item ">Français</button>
+											<button type="button" role="menuitemradio" aria-checked="false" title="Italian" aria-label="Italian" tabindex="-1" class="fides-banner-button fides-menu-item ">Italiano</button>
+											<button type="button" role="menuitemradio" aria-checked="false" title="Japanese" aria-label="Japanese" tabindex="-1" class="fides-banner-button fides-menu-item ">日本語</button>
+										</div>
+										<button type="button" aria-haspopup="true" aria-expanded="false" aria-controls="fides-i18n-popover" aria-label="Select language, current language is en" class="fides-i18n-button">
+											<svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="0 0 36 36" fill="currentColor" id="fides-i18n-icon">
+											</svg>en<svg xmlns="http://www.w3.org/2000/svg" height="100%" fill="currentColor" viewBox="0 0 24 24" class="fides-i18n-caret">
+											</svg>
+										</button>
+									</div>
+									<div id="fides-privacy-policy-link">
+										<a href="https://www.condenast.com/privacy-policy" rel="noopener noreferrer" target="_blank" class="fides-privacy-policy">Privacy Policy</a>
+									</div>
+								</div>
+								<div class="fides-attribution-row">
+									<a href="https://www.ethyca.com/janus?utm_source=fides_consent&amp;utm_medium=referral&amp;utm_campaign=cmp_backlinks&amp;utm_term=janus" target="_blank" rel="noopener noreferrer" class="fides-attribution">Consent powered by Ethyca<svg xmlns="http://www.w3.org/2000/svg" width="31" height="20" viewBox="0 0 31 20" fill="currentColor" role="img" aria-label="Ethyca" class="ethyca-logo">
+										</svg>
+									</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div role="status" aria-live="polite" aria-relevant="additions" id="fides-overlay-live-region" class="fides-sr-only"></div>
+			</div>
+		</div>
+		<div id="app-root">
+			<div>
+				<div class="BasePageWrapper-bRZGVW xybgV page ArticlePageBase-gybiYJ krguxB page--article" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;BasePage&quot;}" data-in-view="{&quot;pattern&quot;:&quot;BasePage&quot;}" data-include-experiments="true">
+					<div class="BasePageNavigationBackgroundFiller-iwwSIR geELrs"></div>
+					<div class="AdWrapper-fGiLaV icsvgw BasePageAd-hwVUmA ekbFop ad ad--out-of-page">
+						<div class="ad__slot ad__slot--out-of-page" data-node-id="3jq4a"></div>
+					</div>
+					<div class="AdWrapper-fGiLaV icsvgw BasePageAd-hwVUmA ekbFop ad ad--outstream">
+						<div class="ad__slot ad__slot--outstream" data-node-id="u4ol0g"></div>
+					</div>
+					<div class="AdWrapper-fGiLaV icsvgw BasePageAd-hwVUmA ekbFop ad ad--overlay">
+						<div class="ad__slot ad__slot--overlay" data-node-id="jdbyda"></div>
+					</div>
+					<a href="#main-content" data-testid="BasePageSkipLink" class="BaseLink-haTOKm BasePageSkipLink-dQMpyE fJNeGq kWA-doN">Skip to main content</a>
+					<div class="InterstitialWrapper-hkIVaq ezgzgI">
+						<aside class="PaywallModalWrapper-itMFEN fkdbJh paywall-modal paywall-modal--paywall">
+							<div class="ConsumerMarketingUnitThemedWrapper-kjbXjp gnOkbl ConsumerMarketingUnitWrapper-ilIxPI ldqdbt paywall-modal__consumer-marketing-unit consumer-marketing-unit consumer-marketing-unit--paywall-modal-full-barrier" role="presentation" aria-live="assertive" aria-hidden="true">
+								<div class="consumer-marketing-unit__slot consumer-marketing-unit__slot--paywall-modal-full-barrier"></div>
+								<div class="journey-unit"></div>
+							</div>
+						</aside>
+					</div>
+					<div class="OneNavSpacer-etugCY dZSBHb"></div>
+					<header data-testid="one-nav-container-header_menu" class="OneNavContainer-kolMaZ gMEKPr one-nav" data-seq-level="default">
+						<div aria-label="Navigation Row" data-testid="one-nav-row-grid" data-trigger-row="true" layout="horizontal" class="OneNavRowGrid-dOvkpA knVtTr">
+							<div data-testid="one-nav-row-content" aria-label="Navigation Row" class="OneNavRowContent-iBmA-dB cgRZYE">
+								<div data-testid="one-nav-area-container" aria-label="Navigation Area" data-contains-sticky-element="false" class="OneNavAreaContainer-bbElNi fcbjVj">
+									<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs bGPxAr">
+										<div data-testid="promotion-banner" class="Ribbon-fqIInV bbRXgL theme-standard">
+											<div class="RibbonWrapper-yxDCG eUwKpY theme-inverted">
+												<a href="https://smart.link/0m1lwfm9xvkky" class="RibbonHref-jjXXbM gdUuSN">
+													<span class="RibbonDek-fbgnhD fWYpmg">THE WIRED APP IS HERE</span>
+												</a>
+												<div class="RibbonLabelWrapper-gPsqMo bwhFnS">
+													<div class="RibbonHrefWrapper-evsAzf iLQpld">
+														<a href="https://smart.link/0m1lwfm9xvkky" class="RibbonHref-jjXXbM gdUuSN">
+															<span class="RibbonLabel-ejWGyv bKDyNP">DOWNLOAD NOW »</span>
+														</a>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<nav aria-label="Navigation Row" data-testid="one-nav-row-grid" data-trigger-row="true" layout="horizontal" class="OneNavRowGrid-dOvkpA blhncu">
+							<div data-testid="one-nav-row-content" aria-label="Navigation Row" class="OneNavRowContent-iBmA-dB ixowKY">
+								<div data-testid="one-nav-area-container" aria-label="Navigation Area" data-contains-sticky-element="false" class="OneNavAreaContainer-bbElNi jffoXY">
+									<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs hTRJQI">
+										<span data-testid="hamburger_menu" data-target-id="hamburger_menu" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr iFrFGv" tabindex="0" role="button">
+											<span class="TextClickableLabelBlock-gWPCgN klZQb"></span>
+											<span data-testid="clickable-icon" class="IconWrapper-fzALsz bHDnRc">
+												<svg class="icon icon-menu" focusable="false" viewBox="0 0 16 16" width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+													<title>Menu</title>
+												</svg>
+											</span>
+										</span>
+									</div>
+									<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs hTRJQI">
+										<a data-testid="logo-clickable" href="/" aria-label="Wired" class="BaseClickable-iGzrii LogoClickableStyled-gsEtvH ydEIr bIsitU">
+											<div role="img" aria-label="WIRED" class="LogoClickableSvg-hFHTfq iBNitK">
+												<svg xmlns="http://www.w3.org/2000/svg" width="208" height="42" fill="none" viewBox="0 0 208 42" aria-labelledby="POKCa">
+													<title id="erFCsf">WIRED</title>
+													<g fill="#000" clip-path="url(#eLnySg)" class="cvf7O2">
+													</g>
+													<defs>
+														<clipPath id="eLnySg">
+														</clipPath>
+													</defs>
+												</svg>
+											</div>
+										</a>
+									</div>
+									<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs hTRJQI">
+										<a href="/category/security/" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr iFrFGv" tabindex="0">
+											<span class="TextClickableLabelBlock-gWPCgN klZQb">
+												<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko bFSUuz">SECURITY</span>
+											</span>
+										</a>
+									</div>
+									<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs hTRJQI">
+										<a href="/category/politics/" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr iFrFGv" tabindex="0">
+											<span class="TextClickableLabelBlock-gWPCgN klZQb">
+												<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko bFSUuz">POLITICS</span>
+											</span>
+										</a>
+									</div>
+									<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs hTRJQI">
+										<a href="/category/big-story/" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr iFrFGv" tabindex="0">
+											<span class="TextClickableLabelBlock-gWPCgN klZQb">
+												<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko bFSUuz">THE BIG STORY</span>
+											</span>
+										</a>
+									</div>
+									<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs hTRJQI">
+										<a href="/category/business/" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr iFrFGv" tabindex="0">
+											<span class="TextClickableLabelBlock-gWPCgN klZQb">
+												<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko bFSUuz">BUSINESS</span>
+											</span>
+										</a>
+									</div>
+									<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs hTRJQI">
+										<a href="/category/science/" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr iFrFGv" tabindex="0">
+											<span class="TextClickableLabelBlock-gWPCgN klZQb">
+												<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko bFSUuz">SCIENCE</span>
+											</span>
+										</a>
+									</div>
+									<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs hTRJQI">
+										<a href="/category/culture/" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr iFrFGv" tabindex="0">
+											<span class="TextClickableLabelBlock-gWPCgN klZQb">
+												<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko bFSUuz">CULTURE</span>
+											</span>
+										</a>
+									</div>
+									<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs hTRJQI">
+										<a data-testid="hamburger_menu" data-target-id="hamburger_menu" href="/category/gear/" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr iFrFGv" tabindex="0">
+											<span class="TextClickableLabelBlock-gWPCgN klZQb">
+												<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko bFSUuz">REVIEWS</span>
+											</span>
+										</a>
+									</div>
+								</div>
+								<div data-testid="one-nav-area-container" aria-label="Navigation Area" data-contains-sticky-element="false" class="OneNavAreaContainer-bbElNi iiuQao">
+									<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs hTRJQI">
+										<span data-testid="hamburger_menu" data-target-id="hamburger_menu" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr iFrFGv" tabindex="0" role="button">
+											<span class="TextClickableLabelBlock-gWPCgN klZQb"></span>
+											<span data-testid="clickable-icon" class="IconWrapper-fzALsz bHDnRc">
+												<svg class="icon icon-menu" focusable="false" viewBox="0 0 16 16" width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+													<title>Menu</title>
+												</svg>
+											</span>
+										</span>
+									</div>
+									<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs hTRJQI">
+										<a data-testid="logo-clickable" href="/" aria-label="Wired" class="BaseClickable-iGzrii LogoClickableStyled-gsEtvH ydEIr bIsitU">
+											<div role="img" aria-label="WIRED" class="LogoClickableSvg-hFHTfq lmQCcA">
+												<svg xmlns="http://www.w3.org/2000/svg" width="208" height="42" fill="none" viewBox="0 0 208 42" aria-labelledby="POKCa">
+													<title id="erFCsf">WIRED</title>
+													<g fill="#000" clip-path="url(#eLnySg)" class="cvf7O2">
+													</g>
+													<defs>
+														<clipPath id="eLnySg">
+														</clipPath>
+													</defs>
+												</svg>
+											</div>
+										</a>
+									</div>
+								</div>
+								<div data-testid="one-nav-area-container" aria-label="Navigation Area" data-contains-sticky-element="false" class="OneNavAreaContainer-bbElNi fdFrxf">
+									<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs hTRJQI">
+										<span data-testid="identityDropdown" data-target-id="identityDropdown" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr iFrFGv" tabindex="0" role="button">
+											<span class="TextClickableLabelBlock-gWPCgN klZQb"></span>
+											<span data-testid="clickable-icon" class="IconWrapper-fzALsz bHDnRc">
+												<svg class="icon icon-account" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+													<title>Account</title>
+													<circle cx="8" cy="5" r="3.5" stroke="black"></circle>
+												</svg>
+											</span>
+										</span>
+									</div>
+									<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs iazKtH">
+										<div data-testid="one-nav-journey-cta" class="CTAWrapper-bmUbTy gtSjyb">
+											<div class="journey-unit__container nav-cta__component">
+												<div class="NavCTALinkContainer-ZsoAz iajXSq">
+													<a class="NavCTALink-brNKFz dZMOCK journey nav-cta link" href="https://www.wired.com/v2/offers/wira01042?source=Site_0_JNY_WIR_DESKTOP_NAV_CTA_0_INTL_ACQ_JUNE_2026_CONTROL_PV0_ZZ" target="_blank" aria-label="Opens in a new window">SUBSCRIBE</a>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div data-testid="one-nav-area-container" aria-label="Navigation Area" data-contains-sticky-element="false" class="OneNavAreaContainer-bbElNi bExlse">
+									<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs hTRJQI">
+										<span data-testid="identityDropdown" data-target-id="identityDropdown" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr iFrFGv" tabindex="0" role="button">
+											<span class="TextClickableLabelBlock-gWPCgN klZQb"></span>
+											<span data-testid="clickable-icon" class="IconWrapper-fzALsz bHDnRc">
+												<svg class="icon icon-account" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+													<title>Account</title>
+													<circle cx="8" cy="5" r="3.5" stroke="black"></circle>
+												</svg>
+											</span>
+										</span>
+									</div>
+									<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs bSnbfM">
+										<a href="/newsletter?sourceCode=hamburgernav" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr iFrFGv" tabindex="0">
+											<span class="TextClickableLabelBlock-gWPCgN klZQb">
+												<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko bFSUuz">Newsletters</span>
+											</span>
+										</a>
+									</div>
+									<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs iazKtH">
+										<div data-testid="one-nav-journey-cta" class="CTAWrapper-bmUbTy gtSjyb">
+											<div class="journey-unit__container nav-cta__component">
+												<div class="NavCTALinkContainer-ZsoAz iajXSq">
+													<a class="NavCTALink-brNKFz dZMOCK journey nav-cta link" href="https://www.wired.com/v2/offers/wira01042?source=Site_0_JNY_WIR_DESKTOP_NAV_CTA_0_INTL_ACQ_JUNE_2026_CONTROL_PV0_ZZ" target="_blank" aria-label="Opens in a new window">SUBSCRIBE</a>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</nav>
+						<div aria-label="Navigation Row" data-testid="one-nav-row-grid" data-trigger-row="true" layout="horizontal" class="OneNavRowGrid-dOvkpA knVtTr">
+							<div data-testid="one-nav-row-content" aria-label="Navigation Row" class="OneNavRowContent-iBmA-dB cgRZYE">
+								<div data-testid="one-nav-area-container" aria-label="Navigation Area" data-contains-sticky-element="false" class="OneNavAreaContainer-bbElNi fcbjVj">
+									<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs fTcCul"></div>
+								</div>
+							</div>
+						</div>
+						<div aria-label="Navigation Row" data-testid="one-nav-row-grid" data-trigger-row="true" layout="horizontal" class="OneNavRowGrid-dOvkpA ixMGlV">
+							<div data-testid="one-nav-row-content" aria-label="Navigation Row" class="OneNavRowContent-iBmA-dB ibbRjy">
+								<div data-testid="one-nav-area-container" aria-label="Navigation Area" data-contains-sticky-element="false" class="OneNavAreaContainer-bbElNi fcbjVj">
+									<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs hZYdrl">
+										<div class="StickyHeroAdWrapper-kurarC gSpllZ ad-stickyhero ad-stickyhero-enable-mobile" data-testid="sticky-hero-ad" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;StickyHeroAd&quot;}" data-in-view="{&quot;pattern&quot;:&quot;StickyHeroAd&quot;}" data-include-experiments="true">
+											<div class="AdWrapper-fGiLaV peHgS ad ad--hero should-hold-space">
+												<div class="ad__slot ad__slot--hero" data-node-id="estnuh"></div>
+											</div>
+											<div class="ConsumerMarketingUnitThemedWrapper-kjbXjp gnOkbl consumer-marketing-unit consumer-marketing-unit--display-hero" role="presentation" aria-hidden="true">
+												<div class="consumer-marketing-unit__slot consumer-marketing-unit__slot--display-hero"></div>
+												<div class="journey-unit"></div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</header>
+					<div data-testid="one-nav-overlay" tabindex="-1" class="Overlay-fPsXzV cczGCj"></div>
+					<div class="FocusTrapContainer-bGnOHb jdRovJ" inert="">
+						<div tabindex="-1">
+							<div tabindex="-1" class="TriggerableContainerContent-hvARID eGNGkA">
+								<div tabindex="-1" class="DrawerWrapper-iqYAfP bFNeRi">
+									<div tabindex="-1" class="GridWrapper-kPUPjC eWPyjT">
+										<div data-testid="one-nav-container-hamburger_menu" class="OneNavContainer-kolMaZ iXmxAs one-nav" data-seq-level="default">
+											<nav aria-label="Navigation Row" id="default" data-testid="one-nav-row-grid" data-trigger-row="true" layout="triggerable-left" class="OneNavRowGrid-dOvkpA effztK">
+												<div data-testid="one-nav-row-content" aria-label="Navigation Row" class="OneNavRowContent-iBmA-dB cuOviT">
+													<div data-testid="one-nav-area-container" aria-label="Navigation Area" data-contains-sticky-element="false" class="OneNavAreaContainer-bbElNi iERwJI">
+														<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs jEHQkx">
+															<a href="/category/security/" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr gGwmsI" tabindex="0">
+																<span class="TextClickableLabelBlock-gWPCgN klZQb">
+																	<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko layvJx">Security</span>
+																</span>
+															</a>
+														</div>
+														<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs jEHQkx">
+															<a href="/category/politics/" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr gGwmsI" tabindex="0">
+																<span class="TextClickableLabelBlock-gWPCgN klZQb">
+																	<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko layvJx">Politics</span>
+																</span>
+															</a>
+														</div>
+														<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs jEHQkx">
+															<a href="/category/big-story/" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr gGwmsI" tabindex="0">
+																<span class="TextClickableLabelBlock-gWPCgN klZQb">
+																	<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko layvJx">The Big Story</span>
+																</span>
+															</a>
+														</div>
+														<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs jEHQkx">
+															<a href="/category/business/" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr gGwmsI" tabindex="0">
+																<span class="TextClickableLabelBlock-gWPCgN klZQb">
+																	<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko layvJx">Business</span>
+																</span>
+															</a>
+														</div>
+														<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs jEHQkx">
+															<a href="/category/science/" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr gGwmsI" tabindex="0">
+																<span class="TextClickableLabelBlock-gWPCgN klZQb">
+																	<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko layvJx">Science</span>
+																</span>
+															</a>
+														</div>
+														<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs jEHQkx">
+															<a href="/category/culture/" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr gGwmsI" tabindex="0">
+																<span class="TextClickableLabelBlock-gWPCgN klZQb">
+																	<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko layvJx">Culture</span>
+																</span>
+															</a>
+														</div>
+														<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs jEHQkx">
+															<a data-testid="hamburger_menu" data-target-id="hamburger_menu" href="/category/gear/" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr gCmoH" tabindex="0">
+																<span class="TextClickableLabelBlock-gWPCgN klZQb">
+																	<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko layvJx">Reviews</span>
+																</span>
+																<span data-testid="clickable-icon" class="IconWrapper-fzALsz bHDnRc">
+																	<svg class="icon icon-chevron" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+																		<title>Chevron</title>
+																	</svg>
+																</span>
+															</a>
+														</div>
+														<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs jEHQkx">
+															<div data-testid="accordion" class="AccordionContainer-hbFhzz kWSLDb">
+																<div id="accordion-header-More-Expand,thinner" data-testid="accordion-header" class="AccordionHeader-jAypTY gePGyg">
+																	<span class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr gCmoH" tabindex="0" role="button" aria-expanded="false" aria-controls="accordion-content-More-Expand,thinner" aria-labelledby="accordion-header-More-Expand,thinner">
+																		<span class="TextClickableLabelBlock-gWPCgN klZQb">
+																			<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko layvJx">More</span>
+																		</span>
+																		<span data-testid="clickable-icon" class="IconWrapper-fzALsz bHDnRc">
+																			<svg class="icon icon-expand" focusable="false" viewBox="0 0 16 16" width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+																				<title>Expand</title>
+																				<g>
+																				</g>
+																				<defs>
+																					<clipPath id="a">
+																					</clipPath>
+																				</defs>
+																			</svg>
+																		</span>
+																	</span>
+																</div>
+																<div id="accordion-content-More-Expand,thinner" data-testid="" aria-hidden="true" aria-labelledby="accordion-header-More-Expand,thinner" role="region" class="AccordionContent-bRjPlK faIjwX">
+																	<div aria-hidden="true" aria-disabled="true" class="AccordionContentInner-eaAkBY gLIjNf">
+																		<a href="/the-big-interview/" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr kjDTFU" tabindex="0">
+																			<span class="TextClickableLabelBlock-gWPCgN klZQb">
+																				<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko bFSUuz">The Big Interview</span>
+																			</span>
+																		</a>
+																		<a href="/magazine/" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr kjDTFU" tabindex="0">
+																			<span class="TextClickableLabelBlock-gWPCgN klZQb">
+																				<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko bFSUuz">Magazine</span>
+																			</span>
+																		</a>
+																		<a href="/tag/wired-events/" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr kjDTFU" tabindex="0">
+																			<span class="TextClickableLabelBlock-gWPCgN klZQb">
+																				<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko bFSUuz">Events</span>
+																			</span>
+																		</a>
+																		<a href="/collection/wiredinsider/" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr kjDTFU" tabindex="0">
+																			<span class="TextClickableLabelBlock-gWPCgN klZQb">
+																				<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko bFSUuz">WIRED Insider</span>
+																			</span>
+																		</a>
+																		<a href="/tag/wired-consulting/" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr kjDTFU" tabindex="0">
+																			<span class="TextClickableLabelBlock-gWPCgN klZQb">
+																				<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko bFSUuz">WIRED Consulting</span>
+																			</span>
+																		</a>
+																	</div>
+																</div>
+															</div>
+														</div>
+													</div>
+													<div data-testid="one-nav-area-container" aria-label="Navigation Area" data-contains-sticky-element="false" class="OneNavAreaContainer-bbElNi iERwJI">
+														<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs jEHQkx">
+															<a href="/newsletter?sourceCode=hamburgernav" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr gGwmsI" tabindex="0">
+																<span class="TextClickableLabelBlock-gWPCgN klZQb">
+																	<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko layvJx">Newsletters</span>
+																</span>
+															</a>
+														</div>
+														<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs jEHQkx">
+															<a href="/podcasts/" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr gGwmsI" tabindex="0">
+																<span class="TextClickableLabelBlock-gWPCgN klZQb">
+																	<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko layvJx">Podcasts</span>
+																</span>
+															</a>
+														</div>
+														<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs jEHQkx">
+															<a href="/video/" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr gGwmsI" tabindex="0">
+																<span class="TextClickableLabelBlock-gWPCgN klZQb">
+																	<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko layvJx">Video</span>
+																</span>
+															</a>
+														</div>
+														<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs jEHQkx">
+															<a href="https://www.wired.com/livestreams" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr gGwmsI" tabindex="0">
+																<span class="TextClickableLabelBlock-gWPCgN klZQb">
+																	<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko layvJx">Livestreams</span>
+																</span>
+															</a>
+														</div>
+														<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs jEHQkx">
+															<a href="https://shop.wired.com/" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr gGwmsI" tabindex="0">
+																<span class="TextClickableLabelBlock-gWPCgN klZQb">
+																	<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko layvJx">WIRED Store</span>
+																</span>
+															</a>
+														</div>
+													</div>
+													<div data-testid="one-nav-area-container" aria-label="Navigation Area" data-contains-sticky-element="false" class="OneNavAreaContainer-bbElNi iERwJI">
+														<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs jEHQkx">
+															<a href="/search/" target="_self" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr liaCOp" tabindex="0">
+																<span class="TextClickableLabelBlock-gWPCgN ldGdOi">
+																	<span data-testid="clickable-icon" class="IconWrapper-fzALsz zGTRI">
+																		<svg class="icon icon-search" focusable="false" viewBox="0 0 16 16" width="16" height="16" xmlns="http://www.w3.org/2000/svg" data-testid="iconSearch">
+																			<title>Search</title>
+																		</svg>
+																	</span>
+																	<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko layvJx">Search</span>
+																</span>
+															</a>
+														</div>
+														<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs jEHQkx">
+															<div class="IdentityContent-leIMEE UpTzm">
+																<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs jEHQkx">
+																	<a href="/auth/initiate?redirectURL=%2Fstory%2Fjensen-huangs-classified-testimony-enrages-members-of-house-intel-committee%2F&amp;source=VERSO_NAVIGATION" target="_self" rel="nofollow" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr liaCOp" tabindex="0">
+																		<span class="TextClickableLabelBlock-gWPCgN klZQb">
+																			<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko layvJx">Sign In</span>
+																		</span>
+																	</a>
+																</div>
+															</div>
+														</div>
+														<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs EfEsq">
+															<div class="journey-unit__container">
+																<a target="_blank" href="https://www.wired.com/v2/offers/wira01042?source=Site_0_JNY_WIR_DESKTOP_JNY_WIR_GLOBAL_NAV_DRAWER_0_INTL_ACQ_JUNE_2026_CONTROL_PV0_ZZ" tabindex="0" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr liaCOp">
+																	<span class="TextClickableLabelBlock-gWPCgN klZQb">
+																		<span class="TextClickableLabel-cIyeko layvJx">START FREE TRIAL</span>
+																	</span>
+																</a>
+															</div>
+														</div>
+													</div>
+												</div>
+											</nav>
+											<nav aria-label="Navigation Row" id="reviews" data-testid="one-nav-row-grid" data-trigger-row="true" layout="triggerable-left" class="OneNavRowGrid-dOvkpA jTkxXG">
+												<div data-testid="one-nav-row-content" aria-label="Navigation Row" class="OneNavRowContent-iBmA-dB kIzxwD"></div>
+											</nav>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="FocusTrapContainer-bGnOHb jdRovJ" inert="">
+						<div tabindex="-1">
+							<div data-testid="one-nav-container-rollover" class="OneNavContainer-kolMaZ iXmxAs one-nav" data-seq-level="default">
+								<nav aria-label="Navigation Row" data-testid="one-nav-row-grid" data-trigger-row="true" layout="triggerable-right" class="OneNavRowGrid-dOvkpA bjaQLY">
+									<div data-testid="one-nav-row-content" aria-label="Navigation Row" class="OneNavRowContent-iBmA-dB frRjxI">
+										<div data-testid="one-nav-area-container" aria-label="Navigation Area" data-contains-sticky-element="false" class="OneNavAreaContainer-bbElNi bpHRoz">
+											<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs EfEsq">
+												<div data-testid="one-nav-journey-rollover-close" class="RolloverWrapper-gKGuJT jTtppM">
+													<div class="journey-unit__container nav-rollover__component">
+														<div class="Wrapper-kDyWWZ cfiwrZ">
+															<a href="https://www.wired.com/v2/offers/wira01042?source=Site_0_JNY_WIR_DESKTOP_NAV_ROLLOVER_0_INTL_ACQ_JUNE_2026_CONTROL_PV0_ZZ" target="_blank" data-testid="NavRollover" aria-label="Opens in a new window" class="NavRolloverAnchor-bwtlLM ecVcLO">
+																<img alt="UNDERSTAND ROBOTS, HACKING, AI AGENTS, WHAT'S NEXT <br> Get clarity. Because what happens next changes everything. <br><del>$4</del> <strong>$2/month for 1 year.</strong> <br> CTA:GET DIGITAL ACCESS" src="https://media.wired.com/photos/6aaa98648e983d8bad151ad7/original/pass/Wired_App_Rollover_Acquisition_01b.gif?format=original " class="NavRolloverImage-gvlSGK CFfln">
+															</a>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</nav>
+							</div>
+						</div>
+					</div>
+					<div data-testid="one-nav-overlay" tabindex="-1" class="Overlay-fPsXzV cczGCj"></div>
+					<div class="FocusTrapContainer-bGnOHb jdRovJ" inert="">
+						<div tabindex="-1">
+							<div data-testid="one-nav-container-identityDropdown" class="OneNavContainer-kolMaZ iXmxAs one-nav" data-seq-level="default">
+								<nav aria-label="Navigation Row" data-testid="one-nav-row-grid" data-trigger-row="true" layout="triggerable-right" class="OneNavRowGrid-dOvkpA bjaQLY">
+									<div data-testid="one-nav-row-content" aria-label="Navigation Row" class="OneNavRowContent-iBmA-dB frRjxI">
+										<div data-testid="one-nav-area-container" aria-label="Navigation Area" data-contains-sticky-element="false" class="OneNavAreaContainer-bbElNi bpHRoz">
+											<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs jEHQkx">
+												<div aria-hidden="true" data-testid="identity-dropdown" class="IdentityDropdownGrid-cROceS kxYAme">
+													<div class="IdentityDropdownContentWrapper-iljUiE dBHzzu">
+														<div class="IdentityContent-leIMEE UpTzm">
+															<div data-testid="one-nav-clickable" class="StyledClickable-ktPdBs jEHQkx">
+																<a href="/auth/initiate?redirectURL=%2Fstory%2Fjensen-huangs-classified-testimony-enrages-members-of-house-intel-committee%2F&amp;source=VERSO_NAVIGATION" target="_self" rel="nofollow" class="BaseClickable-iGzrii TextClickableStyled-jFbsRh ydEIr kjDTFU" tabindex="0">
+																	<span class="TextClickableLabelBlock-gWPCgN klZQb">
+																		<span data-snowplow-event-label="true" class="TextClickableLabel-cIyeko bFSUuz">Sign In</span>
+																	</span>
+																</a>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</nav>
+							</div>
+						</div>
+					</div>
+					<div class="PersistentBottomWrapper-byvUWq jfahCN persistent-bottom" data-journey-hook="persistent-bottom">
+						<aside class="PaywallBarWrapper-gFBZnd jdPepy paywall-bar">
+							<div class="ConsumerMarketingUnitThemedWrapper-kjbXjp gnOkbl paywall-bar__consumer-marketing-unit consumer-marketing-unit consumer-marketing-unit--paywall-bar-call-to-action" role="presentation" aria-live="polite" aria-hidden="true">
+								<div class="consumer-marketing-unit__slot consumer-marketing-unit__slot--paywall-bar-call-to-action"></div>
+								<div class="journey-unit"></div>
+							</div>
+						</aside>
+					</div>
+					<main id="main-content" tabindex="-1" class="BasePageMainContent-cMAuVb gYhyec page__main-content">
+						<div data-testid="RowWrapper" class="BaseWrap-sc-SkJtP RowWrapper-efRjVu dZoWtJ dNXSll"></div>
+						<article class="article main-content story" lang="en-US">
+							<div class="AIContentWrapper-lBLcd MUKXr">
+								<div class="ArticlePageLedeBackground-bNmFvK eudZMI">
+									<header class="SplitScreenContentHeaderWrapper-kYXvBM jbpCVU content-header article__content-header" data-testid="SplitScreenContentHeaderWrapper">
+										<div class="GridWrapper-uulHE kCXnFV grid grid-items-2 grid-full-bleed grid-no-gap SplitScreenContentHeaderMain-klfmk fjqJXY with-divider-desktop with-divider-mobile inset" data-journey-hook="grid-wrapper">
+											<div class="GridItem-bufwYC fVPmGe grid--item">
+												<div class="SplitScreenContentHeaderTitleBlock-hlDbje eQqdJY">
+													<div class="content-header-text">
+														<div data-testid="ContentHeaderRubric" class="SplitScreenContentHeaderRubricWrapper-jFCwnR jFhiHj">
+															<div>
+																<div data-testid="BylinesWrapper" class="BylinesWrapper-hmpxZW jykrsq bylines bylines--inlined-with-bg SplitScreenContentHeaderByline-iAyoeK emVUTQ">
+																	<span class="BylineWrapper-ikmJep fXZDPj byline bylines__byline" data-testid="BylineWrapper">
+																		<span class="BylineNamesWrapper-dbXjdp isdTvg">
+																			<span data-testid="BylineName" class="BylineName-cMqVZp brTjcd byline__name card">
+																				<a class="BylineLink-faXGDy fMOBgj byline__name-link byline link card" href="/author/hugo-lowell/">Hugo Lowell</a>
+																			</span>
+																		</span>
+																	</span>
+																</div>
+															</div>
+															<div class="RubricWrapper-cQVtQV iAiYnM SplitScreenContentHeaderRubric-ldoOTy eaHRIz">
+																<a class="RubricLink-BwroS bFpNEt rubric__link rubric link" href="/category/politics">
+																	<span class="RubricName-eXqzKt cpSMvI rubric__name">Politics</span>
+																</a>
+															</div>
+															<time data-testid="ContentHeaderPublishDate" class="SplitScreenContentHeaderPublishDate-fCOwWm fJlxYj">Dec 10, 2026 6:21 PM</time>
+														</div>
+														<h1 data-testid="ContentHeaderHed" class="BaseText-fEwdHD SplitScreenContentHeaderHed-fzFWyi JNCDn sxfAs">Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee</h1>
+														<div class="BaseText-fEwdHD SplitScreenContentHeaderDek-juwmcJ hhRWTn bFhTNF">“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.</div>
+													</div>
+												</div>
+											</div>
+											<div class="GridItem-bufwYC fVPmGe grid--item">
+												<div class="SplitScreenContentHeaderLeadWrapper-hSIObk hENeSt">
+													<div data-testid="ContentHeaderLeadAsset" class="SplitScreenContentHeaderLedeBlock-gyTnpK bWrTPF">
+														<span class="SpanWrapper-kFnjvc eKnjjD responsive-asset SplitScreenContentHeaderLede-dhVTZD jloyWy">
+															<picture class="ResponsiveImagePicture-jKunQM gjCCFj SplitScreenContentHeaderLede-dhVTZD jloyWy responsive-image">
+																<source media="(max-width: 767px)" srcset="https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/w_120,c_limit/GettyImages-2307472245.jpg 120w, https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/w_240,c_limit/GettyImages-2307472245.jpg 240w, https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/w_320,c_limit/GettyImages-2307472245.jpg 320w, https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/w_640,c_limit/GettyImages-2307472245.jpg 640w, https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/w_768,c_limit/GettyImages-2307472245.jpg 768w, https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/w_960,c_limit/GettyImages-2307472245.jpg 960w" sizes="100vw">
+																<source media="(min-width: 768px)" srcset="https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/w_120,c_limit/GettyImages-2307472245.jpg 120w, https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/w_240,c_limit/GettyImages-2307472245.jpg 240w, https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/w_320,c_limit/GettyImages-2307472245.jpg 320w, https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/w_640,c_limit/GettyImages-2307472245.jpg 640w, https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/w_768,c_limit/GettyImages-2307472245.jpg 768w, https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/w_960,c_limit/GettyImages-2307472245.jpg 960w, https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/w_1280,c_limit/GettyImages-2307472245.jpg 1280w, https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/w_1600,c_limit/GettyImages-2307472245.jpg 1600w, https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/w_1920,c_limit/GettyImages-2307472245.jpg 1920w, https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/w_2240,c_limit/GettyImages-2307472245.jpg 2240w" sizes="100vw">
+																<img alt="Jensen Huang" loading="eager" class="ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image" src="https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/w_2560%2Cc_limit/GettyImages-2307472245.jpg" data-src="https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/w_2560%2Cc_limit/GettyImages-2307472245.jpg">
+															</picture>
+														</span>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="GridWrapper-uulHE dArhxS grid grid-margins grid-items-0 SplitScreenContentHeaderGrid-btvIAX ipcpCb align-end" data-journey-hook="grid-wrapper">
+											<div class="GridItem-bufwYC khuCvB grid--item">
+												<div class="CaptionWrapper-bpPcvW kzGGxb caption SplitScreenContentHeaderCaption-gPlPMN ikxKhH" data-testid="caption-wrapper" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;Caption&quot;}" data-in-view="{&quot;pattern&quot;:&quot;Caption&quot;}" data-include-experiments="true">
+													<span class="BaseText-fEwdHD CaptionCredit-cUgOGk fSrqtv hRFzlA caption__credit">Photograph: Tom Williams/Getty Images</span>
+												</div>
+											</div>
+										</div>
+									</header>
+								</div>
+							</div>
+							<div data-attribute-verso-pattern="article-body" class="ArticlePageContentBackGround-eDdQYX ieSdBR article-body__content">
+								<div data-testid="action-bar-wrapper" class="ActionBarWrapperContent-eyqXkK bLCLxL">
+									<div class="ActionBarWrapperComponent-chDeHg dIFaKt">
+										<div data-attr-viewport-monitor="" class="ActionBarWrapper-kJGqdz ilJakn viewport-monitor-anchor" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;ActionBar&quot;}" data-in-view="{&quot;pattern&quot;:&quot;ActionBar&quot;}" data-include-experiments="true">
+											<button id="comments" aria-label="" class="ActionBarButton-fDeyRu ilmtEa comments large-screen">
+												<span class="ActionBarSecondaryButtonPrimaryIcon-bHDDJb dlROvP comments-button-icon">
+													<svg class="icon icon-comment" focusable="false" viewBox="0 0 24 24" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+														<title>Comment</title>
+													</svg>
+												</span>
+												<div class="ActionBarButtonLoader-eaxMVv dYtlvy comments-loader">
+													<svg class="icon icon-loader" width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+														<title>Loader</title>
+														<defs>
+															<linearGradient id="paint0_linear_503_154" x1="24.5143" y1="22.6285" x2="23.8286" y2="23.4857" gradientUnits="userSpaceOnUse">
+																<stop></stop>
+																<stop offset="1" stop-opacity="0"></stop>
+															</linearGradient>
+														</defs>
+														<animateTransform attributeName="transform" attributeType="XML" type="rotate" dur="1s" from="0 0 0" to="360 0 0" repeatCount="indefinite"></animateTransform>
+													</svg>
+												</div>
+											</button>
+											<button id="bookmark" aria-label="Save this story" class="ActionBarButton-fDeyRu ilmtEa bookmark large-screen">
+												<span class="ActionBarSecondaryButtonPrimaryIcon-bHDDJb dlROvP bookmark-button-icon">
+													<svg class="action-bar-bookmark-new icon icon-bookmark" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+														<title>Save Story</title>
+													</svg>
+												</span>
+												<span class="BaseText-fEwdHD ActionBarButtonText-cQLtCT hBwuzD bJJzeS">Save this story</span>
+											</button>
+										</div>
+										<div data-attr-viewport-monitor="" class="ActionBarWrapper-kJGqdz kdCnOa viewport-monitor-anchor" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;ActionBar&quot;}" data-in-view="{&quot;pattern&quot;:&quot;ActionBar&quot;}" data-include-experiments="true">
+											<button id="comments" aria-label="" class="ActionBarButton-fDeyRu ikAsbE comments mobile">
+												<span class="ActionBarSecondaryButtonPrimaryIcon-bHDDJb dlROvP comments-button-icon">
+													<svg class="icon icon-comment" focusable="false" viewBox="0 0 24 24" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+														<title>Comment</title>
+													</svg>
+												</span>
+												<div class="ActionBarButtonLoader-eaxMVv dYtlvy comments-loader">
+													<svg class="icon icon-loader" width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+														<title>Loader</title>
+														<defs>
+															<linearGradient id="paint0_linear_503_154" x1="24.5143" y1="22.6285" x2="23.8286" y2="23.4857" gradientUnits="userSpaceOnUse">
+																<stop></stop>
+																<stop offset="1" stop-opacity="0"></stop>
+															</linearGradient>
+														</defs>
+														<animateTransform attributeName="transform" attributeType="XML" type="rotate" dur="1s" from="0 0 0" to="360 0 0" repeatCount="indefinite"></animateTransform>
+													</svg>
+												</div>
+											</button>
+											<span class="ActionBarButtonDivider-czAGEz bhehL"></span>
+											<button id="bookmark" aria-label="Save this story" class="ActionBarButton-fDeyRu ikAsbE bookmark mobile">
+												<span class="ActionBarSecondaryButtonPrimaryIcon-bHDDJb dlROvP bookmark-button-icon">
+													<svg class="action-bar-bookmark-new icon icon-bookmark" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+														<title>Save Story</title>
+													</svg>
+												</span>
+												<span class="BaseText-fEwdHD ActionBarButtonText-cQLtCT hBwuzD bJJzeS">Save this story</span>
+											</button>
+										</div>
+									</div>
+								</div>
+								<div class="ArticlePageChunksContent-hsbblt iCXbHE">
+									<div data-testid="ArticlePageChunks" class="ArticlePageChunks-lfyGNk gEPfMM">
+										<div class="GridWrapper-uulHE dCnZHU grid grid-margins grid-items-2 ArticlePageChunksGrid-kSknMg gVfIFr grid-layout--adrail narrow wide-adrail" data-journey-hook="grid-wrapper">
+											<div class="GridItem-bufwYC dZtveN grid--item grid-layout__content">
+												<div class="BodyWrapper-cuqCAc eNzkkT body body__container article__body" data-journey-hook="client-content" data-testid="BodyWrapper">
+													<figure data-testid="cne-audio-embed-figure" class="CneAudioEmbedFigure-cwqusU dGMPjV" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;CNEAudioEmbed&quot;}" data-in-view="{&quot;pattern&quot;:&quot;CNEAudioEmbed&quot;}" data-include-experiments="true">
+														<div data-testid="cne-audio-embed-container">
+															<div id="6b1b3ee91f7f4b331a15bfaf" data-testid="cne-audio-embed-target"></div>
+														</div>
+													</figure>
+													<div class="body__inner-container">
+														<p>
+															<span class="body lead-in-text">Top lawmakers on</span>
+															the House Intelligence Committee emerged from a closed-door hearing on Thursday furious at
+															<a href="https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/" class="text link">Nvidia</a>
+															CEO
+															<a href="https://www.wired.com/tag/jensen-huang/" class="text link">Jensen Huang</a>, with one saying he couldn’t tell if Huang’s role in the scandal amounted to criminal activity or negligence.</p>
+														<p class="paywall">After Huang's third appearance on Capitol Hill in recent weeks, this time in a classified setting, lawmakers said they pressed him on the national security implications of his
+															<a href="https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/" class="text link">affair</a>
+															with former Megaspeed executive and alleged Chinese asset Alice Huang.</p>
+														<div></div>
+														<div></div>
+														<p class="paywall">But with major questions still unresolved about the extent to which Alice Huang might have acted on behalf of Chinese intelligence, Pat Fallon, a Texas Republican and China hawk, suggested there could be a basis to open a criminal investigation.</p>
+														<div class="Container-ioqmpI jzsvml" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;CNEInterludeEmbed&quot;}" data-in-view="{&quot;pattern&quot;:&quot;CNEInterludeEmbed&quot;}" data-include-experiments="true"></div>
+														<p class="paywall">"There are days in this job where you get sick to your stomach, and this is one of those days," Fallon told reporters. "I don't know if it's criminal or not. But it's nothing that gave me any comfort at all, and every American should be concerned."</p>
+														<p class="paywall">The anger toward Huang came after nearly four hours of testimony conducted behind closed doors. Lawmakers leaving the hearing spoke only in general terms, but Democrats also criticized the Trump administration’s efforts to downplay the scandal.</p>
+														<div class="AdWrapper-fGiLaV icsvgw ad ad--sponsor-product">
+															<div class="ad__slot ad__slot--sponsor-product" data-node-id="uqy75e"></div>
+														</div>
+														<p class="paywall">"One of the most stunning aspects of all of this is the lack of any response by this administration," Jason Crow, a Colorado Democrat, told reporters. "The stunning lack of response and investigation by this administration shows the hubris, and the lack of duty, and the lack of sense of responsibility."</p>
+														<div class="AdWrapper-fGiLaV icsvgw ad ad--in-content">
+															<div class="ad__slot ad__slot--in-content" data-node-id="4h2yxq"></div>
+														</div>
+														<p class="paywall">Asked whether Huang should remain Nvidia's CEO, weeks after President Donald Trump helped bring about his reinstatement, Crow said he believed Huang should be ousted.</p>
+														<p class="paywall">"For a very, very intelligent man and successful CEO of an international company, a stunning lack of either awareness or care of geopolitical concerns. Do I have confidence he should remain CEO of this company? I don't," Crow said.</p>
+														<div class="ConsumerMarketingUnitThemedWrapper-kjbXjp gnOkbl consumer-marketing-unit consumer-marketing-unit--article-mid-content" role="presentation" aria-hidden="true">
+															<div class="consumer-marketing-unit__slot consumer-marketing-unit__slot--article-mid-content consumer-marketing-unit__slot--in-content"></div>
+															<div class="journey-unit"></div>
+														</div>
+														<p class="paywall">"Nobody should be too big to fail," he said. "And people only learn lessons when they're penalized instead of coming to those realizations on his own. It is stunning the lack of seriousness in this hearing."</p>
+														<p class="paywall">In addition to questioning whether Huang's conduct might rise to the level of criminal activity, Fallon said he did not think Huang should remain Nvidia's CEO, a position echoed by other Republicans on the committee.</p>
+														<p class="paywall">In his
+															<a href="https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/" class="text link">opening statement</a>, Huang acknowledged he has held security clearances in the past, a key question for lawmakers who have tried to determine what secrets Alice Huang might have had access to, although he offered no details about the level of those clearances.</p>
+														<p class="paywall">“I am working with my team to understand the processes by which they were obtained and maintained. We need to strengthen these processes, and we are committed to getting this right,” Huang said.</p>
+														<p class="paywall">For the first time, Huang also said Nvidia would overhaul how it sells its AI systems overseas by retaining ownership of the computers and requiring cloud partners to disclose their customers as a result of the revelations from his affair with Alice Huang.</p>
+														<p class="paywall">But Fallon left the deposition unimpressed. "Why didn't he do it 25 years ago? Why didn't he do it 20 years ago? 15 years ago? Only now he's going to be reactive and not proactive? I went in rooting for that guy," Fallon said.</p>
+													</div>
+												</div>
+											</div>
+											<div class="GridItem-bufwYC fdedvq grid--item grid-layout__aside">
+												<div class="StickyBoxWrapper-esOmmG ejBwIP sticky-box">
+													<div class="StickyBoxPrimary-fFzTnB bIyzkz sticky-box__primary">
+														<div class="AdWrapper-fGiLaV icsvgw ad ad--rail">
+															<div class="ad__slot ad__slot--rail" data-node-id="o053we"></div>
+														</div>
+														<div class="ConsumerMarketingUnitThemedWrapper-kjbXjp gnOkbl consumer-marketing-unit consumer-marketing-unit--display-rail" role="presentation" aria-hidden="true">
+															<div class="consumer-marketing-unit__slot consumer-marketing-unit__slot--display-rail"></div>
+															<div class="journey-unit"></div>
+														</div>
+														<div data-attr-viewport-monitor="" class="RecircMostPopularWrapper-kZskQo eQlbIj recirc-most-popular-wrapper viewport-monitor-anchor">
+															<div class="RecircMostPopularContiner-hfeygl hHpsBx recirc-most-popular-sparrow-tracking" data-most-popular-id="mod-most-popular-1">
+																<div class="RecircMostPopularHeading-iiIUBr lllxTv">
+																	<div class="SectionTitleRoot-jqTjcU gbGkUj RecircMostPopularSectionTitle-hTmGse kKzuEo" data-testid="SectionTitle" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;SectionTitle&quot;}" data-in-view="{&quot;pattern&quot;:&quot;SectionTitle&quot;}" data-include-experiments="true">
+																		<div class="BaseText-fEwdHD SectionTitleHed-iavHej fCmrgA hUaqqj">Most Popular</div>
+																	</div>
+																</div>
+																<ul class="RecircMostPopularItems-chbXqt iGtVcK">
+																	<li>
+																		<div class="SummaryItemWrapper-gcAWmt kxmLgY summary-item summary-item--has-border summary-item--ARTICLE summary-item--no-icon summary-item--text-align-left summary-item--layout-placement-side-by-side summary-item--layout-position-image-left summary-item--layout-proportions-33-66 summary-item--side-by-side-align-center summary-item--side-by-side-image-right-mobile-false summary-item--standard RecircMostPopularSummaryItem-bsmNvi gtEpor" data-item="{&quot;dangerousHed&quot;:&quot;In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question&quot;,&quot;contentType&quot;:&quot;venue&quot;,&quot;hotelLink&quot;:&quot;https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/#intcid=82edbd56-c7b0-4f0c-8b1c-a57b7e9b0ecd&quot;,&quot;layout&quot;:&quot;GridFourColumns&quot;}" role="button" tabindex="0" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;SummaryItem&quot;}" data-in-view="{&quot;pattern&quot;:&quot;SummaryItem&quot;}" data-include-experiments="true">
+																			<div class="SummaryItemAssetContainer-jvvUHt iQjhGX summary-item__asset-container">
+																				<a class="SummaryItemImageLink-gEpIdB cbKlTr summary-item__image-link summary-item-tracking__image-link" href="https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/#intcid=82edbd56-c7b0-4f0c-8b1c-a57b7e9b0ecd" aria-hidden="true" tabindex="-1" data-component-type="recirc-river" data-recirc-id="item-image-1" data-recirc-pattern="summary-item" target="_self">
+																					<span class="SpanWrapper-kFnjvc eKnjjD responsive-asset SummaryItemResponsiveAsset-hOqdxG iyRrAx summary-item__image">
+																						<div data-testid="aspect-ratio-container" class="AspectRatioContainer-dijQOF kcORnm">
+																							<div class="aspect-ratio--overlay-container">
+																								<picture class="ResponsiveImagePicture-jKunQM gjCCFj SummaryItemResponsiveAsset-hOqdxG iyRrAx summary-item__image responsive-image">
+																									<source media="(max-width: 767px)" srcset="https://media.wired.com/photos/6b1c78dd7cebfaba95c78c08/1:1/w_120,h_120,c_limit/undefined 120w" sizes="100vw">
+																									<source media="(min-width: 768px)" srcset="https://media.wired.com/photos/6b1c78dd7cebfaba95c78c08/1:1/w_120,h_120,c_limit/undefined 120w" sizes="100vw">
+																									<img alt="In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question" loading="lazy" class="ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image" data-src="https://media.wired.com/photos/6b1c78dd7cebfaba95c78c08/1:1/w_120%2Ch_120%2Cc_limit/undefined" src="https://media.wired.com/photos/6b1c78dd7cebfaba95c78c08/1:1/w_120%2Ch_120%2Cc_limit/undefined">
+																								</picture>
+																							</div>
+																						</div>
+																					</span>
+																				</a>
+																			</div>
+																			<div class="SummaryItemContent-gZTTmz jnQTqA summary-item__content">
+																				<div data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;StoryAssurance&quot;}" data-in-view="{&quot;pattern&quot;:&quot;StoryAssurance&quot;}" data-include-experiments="true">
+																					<div class="SummaryItemRubricWrapper-iBcwqE kjgLdi">
+																						<div class="RubricWrapper-cQVtQV iAiYnM SummaryItemRubric-iJgJLz cVWVLV summary-item__rubric">
+																							<span class="RubricName-eXqzKt cpSMvI rubric__name rubric">
+																								<span>Environment</span>
+																							</span>
+																						</div>
+																					</div>
+																				</div>
+																				<a class="SummaryItemHedLink-chBZvf iPkdaL summary-item-tracking__hed-link summary-item__hed-link right_rail-1" data-component-type="recirc-river" data-recirc-id="item-hed-1" data-recirc-pattern="summary-item" href="https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/#intcid=82edbd56-c7b0-4f0c-8b1c-a57b7e9b0ecd" target="_self">
+																					<div data-testid="ClampWrapper" class="ClampWrapper-btTyRn dTzevl clamp SummaryItemHedBase-eapJVq hSGcVN summary-item__hed">
+																						<div class="ClampContent-gsyjBh fNSbDY">
+																							<div class="SummaryItemHedTag-fjCYhF dOuAoa" data-testid="SummaryItemHed">In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question</div>
+																						</div>
+																					</div>
+																				</a>
+																				<div class="SummaryItemBylineWrapper-bcmFlQ hTBEUY summary-item__byline-date-icon">
+																					<div class="SummaryItemBaseByline-cUbysO hzUqcu summary-item__byline">
+																						<div class="summary-item__byline__content">
+																							<div data-testid="BylinesWrapper" class="BylinesWrapper-hmpxZW jykrsq bylines">
+																								<span class="BylineWrapper-ikmJep kxOQrB byline bylines__byline" data-testid="BylineWrapper">
+																									<span class="BylineNamesWrapper-dbXjdp jDeuVk">
+																										<span data-testid="BylineName" class="BylineName-cMqVZp brTjcd byline__name byline">
+																											<span class="BaseText-fEwdHD BylinePreamble-iiycmS bxgErD eTCyyK byline__preamble">By
+																											</span>Yasemin Saplakoglu</span>
+																									</span>
+																								</span>
+																							</div>
+																						</div>
+																					</div>
+																				</div>
+																			</div>
+																		</div>
+																	</li>
+																	<li>
+																		<div class="SummaryItemWrapper-gcAWmt kxmLgY summary-item summary-item--has-border summary-item--ARTICLE summary-item--no-icon summary-item--text-align-left summary-item--layout-placement-side-by-side summary-item--layout-position-image-left summary-item--layout-proportions-33-66 summary-item--side-by-side-align-center summary-item--side-by-side-image-right-mobile-false summary-item--standard RecircMostPopularSummaryItem-bsmNvi gtEpor" data-item="{&quot;dangerousHed&quot;:&quot;Here’s How to Observe the Andromeda Galaxy This Weekend&quot;,&quot;contentType&quot;:&quot;venue&quot;,&quot;hotelLink&quot;:&quot;https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/#intcid=82edbd56-c7b0-4f0c-8b1c-a57b7e9b0ecd&quot;,&quot;layout&quot;:&quot;GridFourColumns&quot;}" role="button" tabindex="0" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;SummaryItem&quot;}" data-in-view="{&quot;pattern&quot;:&quot;SummaryItem&quot;}" data-include-experiments="true">
+																			<div class="SummaryItemAssetContainer-jvvUHt iQjhGX summary-item__asset-container">
+																				<a class="SummaryItemImageLink-gEpIdB cbKlTr summary-item__image-link summary-item-tracking__image-link" href="https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/#intcid=82edbd56-c7b0-4f0c-8b1c-a57b7e9b0ecd" aria-hidden="true" tabindex="-1" data-component-type="recirc-river" data-recirc-id="item-image-2" data-recirc-pattern="summary-item" target="_self">
+																					<span class="SpanWrapper-kFnjvc eKnjjD responsive-asset SummaryItemResponsiveAsset-hOqdxG iyRrAx summary-item__image">
+																						<div data-testid="aspect-ratio-container" class="AspectRatioContainer-dijQOF kcORnm">
+																							<div class="aspect-ratio--overlay-container">
+																								<picture class="ResponsiveImagePicture-jKunQM gjCCFj SummaryItemResponsiveAsset-hOqdxG iyRrAx summary-item__image responsive-image">
+																									<source media="(max-width: 767px)" srcset="https://media.wired.com/photos/6b1c387a9bc60733f9990d5f/1:1/w_120,h_120,c_limit/undefined 120w" sizes="100vw">
+																									<source media="(min-width: 768px)" srcset="https://media.wired.com/photos/6b1c387a9bc60733f9990d5f/1:1/w_120,h_120,c_limit/undefined 120w" sizes="100vw">
+																									<img alt="Here’s How to Observe the Andromeda Galaxy This Weekend" loading="lazy" class="ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image" data-src="https://media.wired.com/photos/6b1c387a9bc60733f9990d5f/1:1/w_120%2Ch_120%2Cc_limit/undefined" src="https://media.wired.com/photos/6b1c387a9bc60733f9990d5f/1:1/w_120%2Ch_120%2Cc_limit/undefined">
+																								</picture>
+																							</div>
+																						</div>
+																					</span>
+																				</a>
+																			</div>
+																			<div class="SummaryItemContent-gZTTmz jnQTqA summary-item__content">
+																				<div data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;StoryAssurance&quot;}" data-in-view="{&quot;pattern&quot;:&quot;StoryAssurance&quot;}" data-include-experiments="true">
+																					<div class="SummaryItemRubricWrapper-iBcwqE kjgLdi">
+																						<div class="RubricWrapper-cQVtQV iAiYnM SummaryItemRubric-iJgJLz cVWVLV summary-item__rubric">
+																							<span class="RubricName-eXqzKt cpSMvI rubric__name rubric">
+																								<span>Space</span>
+																							</span>
+																						</div>
+																					</div>
+																				</div>
+																				<a class="SummaryItemHedLink-chBZvf iPkdaL summary-item-tracking__hed-link summary-item__hed-link right_rail-2" data-component-type="recirc-river" data-recirc-id="item-hed-2" data-recirc-pattern="summary-item" href="https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/#intcid=82edbd56-c7b0-4f0c-8b1c-a57b7e9b0ecd" target="_self">
+																					<div data-testid="ClampWrapper" class="ClampWrapper-btTyRn dTzevl clamp SummaryItemHedBase-eapJVq hSGcVN summary-item__hed">
+																						<div class="ClampContent-gsyjBh fNSbDY">
+																							<div class="SummaryItemHedTag-fjCYhF dOuAoa" data-testid="SummaryItemHed">Here’s How to Observe the Andromeda Galaxy This Weekend</div>
+																						</div>
+																					</div>
+																				</a>
+																				<div class="SummaryItemBylineWrapper-bcmFlQ hTBEUY summary-item__byline-date-icon">
+																					<div class="SummaryItemBaseByline-cUbysO hzUqcu summary-item__byline">
+																						<div class="summary-item__byline__content">
+																							<div data-testid="BylinesWrapper" class="BylinesWrapper-hmpxZW jykrsq bylines">
+																								<span class="BylineWrapper-ikmJep kxOQrB byline bylines__byline" data-testid="BylineWrapper">
+																									<span class="BylineNamesWrapper-dbXjdp jDeuVk">
+																										<span data-testid="BylineName" class="BylineName-cMqVZp brTjcd byline__name byline">
+																											<span class="BaseText-fEwdHD BylinePreamble-iiycmS bxgErD eTCyyK byline__preamble">By
+																											</span>Jorge Garay</span>
+																									</span>
+																								</span>
+																							</div>
+																						</div>
+																					</div>
+																				</div>
+																			</div>
+																		</div>
+																	</li>
+																	<li>
+																		<div class="SummaryItemWrapper-gcAWmt kxmLgY summary-item summary-item--has-border summary-item--ARTICLE summary-item--no-icon summary-item--text-align-left summary-item--layout-placement-side-by-side summary-item--layout-position-image-left summary-item--layout-proportions-33-66 summary-item--side-by-side-align-center summary-item--side-by-side-image-right-mobile-false summary-item--standard RecircMostPopularSummaryItem-bsmNvi gtEpor" data-item="{&quot;dangerousHed&quot;:&quot;I Tried Google’s Nano Banana 3&amp;#8212;and AI’s Editing Era Is Officially Here&quot;,&quot;contentType&quot;:&quot;venue&quot;,&quot;hotelLink&quot;:&quot;https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/#intcid=82edbd56-c7b0-4f0c-8b1c-a57b7e9b0ecd&quot;,&quot;layout&quot;:&quot;GridFourColumns&quot;}" role="button" tabindex="0" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;SummaryItem&quot;}" data-in-view="{&quot;pattern&quot;:&quot;SummaryItem&quot;}" data-include-experiments="true">
+																			<div class="SummaryItemAssetContainer-jvvUHt iQjhGX summary-item__asset-container">
+																				<a class="SummaryItemImageLink-gEpIdB cbKlTr summary-item__image-link summary-item-tracking__image-link" href="https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/#intcid=82edbd56-c7b0-4f0c-8b1c-a57b7e9b0ecd" aria-hidden="true" tabindex="-1" data-component-type="recirc-river" data-recirc-id="item-image-3" data-recirc-pattern="summary-item" target="_self">
+																					<span class="SpanWrapper-kFnjvc eKnjjD responsive-asset SummaryItemResponsiveAsset-hOqdxG iyRrAx summary-item__image">
+																						<div class="ResponsiveClipWrapper-jrvXsy kugsCP responsive-clip SummaryItemResponsiveAsset-hOqdxG iyRrAx summary-item__image" data-testid="ResponsiveClipWrapper">
+																							<div data-testid="aspect-ratio-container" class="AspectRatioContainer-dijQOF kcORnm">
+																								<div class="aspect-ratio--overlay-container">
+																									<div data-testid="ResponsiveClipVideoContainer" class="ResponsiveClipVideoContainer-bIRQTr iYyovj">
+																										<button aria-label="Play/Pause" class="BaseButton-bcGmUs ButtonWrapper-dPMEWm bgPRlq eywxGP button button--utility link-button icon overlay ResponsiveClipPlayPauseButton-ia-dBsR fSgzCH responsive-clip__play-pause overlay" data-event-click="{&quot;element&quot;:&quot;Button&quot;}" data-testid="Button" type="button">
+																											<span class="ButtonLabel-eCjeQX cPcyZy button__label">Play/Pause Button</span>
+																											<div class="ButtonIconWrapper-iuocLJ hHKGkN button__icon-container">
+																												<svg class="ButtonIcon-iVjuNO gnXvXN button-icon icon icon-pause" focusable="false" viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg">
+																													<title>Pause</title>
+																													<g fill-rule="nonzero">
+																													</g>
+																												</svg>
+																											</div>
+																										</button>
+																										<video autoplay="" loop="" class="responsive-clip__video" playsinline="true" src="https://media.wired.com/clips/6b1bfdf0faf9889495c55e3f/master/pass/undefined.mp4"></video>
+																									</div>
+																								</div>
+																							</div>
+																						</div>
+																					</span>
+																				</a>
+																			</div>
+																			<div class="SummaryItemContent-gZTTmz jnQTqA summary-item__content">
+																				<div data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;StoryAssurance&quot;}" data-in-view="{&quot;pattern&quot;:&quot;StoryAssurance&quot;}" data-include-experiments="true">
+																					<div class="SummaryItemRubricWrapper-iBcwqE kjgLdi">
+																						<div class="RubricWrapper-cQVtQV iAiYnM SummaryItemRubric-iJgJLz cVWVLV summary-item__rubric">
+																							<span class="RubricName-eXqzKt cpSMvI rubric__name rubric">
+																								<span>Gear</span>
+																							</span>
+																						</div>
+																					</div>
+																				</div>
+																				<a class="SummaryItemHedLink-chBZvf iPkdaL summary-item-tracking__hed-link summary-item__hed-link right_rail-3" data-component-type="recirc-river" data-recirc-id="item-hed-3" data-recirc-pattern="summary-item" href="https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/#intcid=82edbd56-c7b0-4f0c-8b1c-a57b7e9b0ecd" target="_self">
+																					<div data-testid="ClampWrapper" class="ClampWrapper-btTyRn dTzevl clamp SummaryItemHedBase-eapJVq hSGcVN summary-item__hed">
+																						<div class="ClampContent-gsyjBh fNSbDY">
+																							<div class="SummaryItemHedTag-fjCYhF dOuAoa" data-testid="SummaryItemHed">I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here</div>
+																						</div>
+																					</div>
+																				</a>
+																				<div class="SummaryItemBylineWrapper-bcmFlQ hTBEUY summary-item__byline-date-icon">
+																					<div class="SummaryItemBaseByline-cUbysO hzUqcu summary-item__byline">
+																						<div class="summary-item__byline__content">
+																							<div data-testid="BylinesWrapper" class="BylinesWrapper-hmpxZW jykrsq bylines">
+																								<span class="BylineWrapper-ikmJep kxOQrB byline bylines__byline" data-testid="BylineWrapper">
+																									<span class="BylineNamesWrapper-dbXjdp jDeuVk">
+																										<span data-testid="BylineName" class="BylineName-cMqVZp brTjcd byline__name byline">
+																											<span class="BaseText-fEwdHD BylinePreamble-iiycmS bxgErD eTCyyK byline__preamble">By
+																											</span>Reece Rogers</span>
+																									</span>
+																								</span>
+																							</div>
+																						</div>
+																					</div>
+																				</div>
+																			</div>
+																		</div>
+																	</li>
+																	<li>
+																		<div class="SummaryItemWrapper-gcAWmt kxmLgY summary-item summary-item--has-border summary-item--ARTICLE summary-item--no-icon summary-item--text-align-left summary-item--layout-placement-side-by-side summary-item--layout-position-image-left summary-item--layout-proportions-33-66 summary-item--side-by-side-align-center summary-item--side-by-side-image-right-mobile-false summary-item--standard RecircMostPopularSummaryItem-bsmNvi gtEpor" data-item="{&quot;dangerousHed&quot;:&quot;AI Security Risks Have Created a ‘Closing Window of Peril’&quot;,&quot;contentType&quot;:&quot;venue&quot;,&quot;hotelLink&quot;:&quot;https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/#intcid=82edbd56-c7b0-4f0c-8b1c-a57b7e9b0ecd&quot;,&quot;layout&quot;:&quot;GridFourColumns&quot;}" role="button" tabindex="0" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;SummaryItem&quot;}" data-in-view="{&quot;pattern&quot;:&quot;SummaryItem&quot;}" data-include-experiments="true">
+																			<div class="SummaryItemAssetContainer-jvvUHt iQjhGX summary-item__asset-container">
+																				<a class="SummaryItemImageLink-gEpIdB cbKlTr summary-item__image-link summary-item-tracking__image-link" href="https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/#intcid=82edbd56-c7b0-4f0c-8b1c-a57b7e9b0ecd" aria-hidden="true" tabindex="-1" data-component-type="recirc-river" data-recirc-id="item-image-4" data-recirc-pattern="summary-item" target="_self">
+																					<span class="SpanWrapper-kFnjvc eKnjjD responsive-asset SummaryItemResponsiveAsset-hOqdxG iyRrAx summary-item__image">
+																						<div data-testid="aspect-ratio-container" class="AspectRatioContainer-dijQOF kcORnm">
+																							<div class="aspect-ratio--overlay-container">
+																								<picture class="ResponsiveImagePicture-jKunQM gjCCFj SummaryItemResponsiveAsset-hOqdxG iyRrAx summary-item__image responsive-image">
+																									<source media="(max-width: 767px)" srcset="https://media.wired.com/photos/67925ac5052044c5d6f2eda1/1:1/w_120,h_120,c_limit/undefined 120w" sizes="100vw">
+																									<source media="(min-width: 768px)" srcset="https://media.wired.com/photos/67925ac5052044c5d6f2eda1/1:1/w_120,h_120,c_limit/undefined 120w" sizes="100vw">
+																									<img alt="AI Security Risks Have Created a ‘Closing Window of Peril’" loading="lazy" class="ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image" data-src="https://media.wired.com/photos/67925ac5052044c5d6f2eda1/1:1/w_120%2Ch_120%2Cc_limit/undefined" src="https://media.wired.com/photos/67925ac5052044c5d6f2eda1/1:1/w_120%2Ch_120%2Cc_limit/undefined">
+																								</picture>
+																							</div>
+																						</div>
+																					</span>
+																				</a>
+																			</div>
+																			<div class="SummaryItemContent-gZTTmz jnQTqA summary-item__content">
+																				<div data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;StoryAssurance&quot;}" data-in-view="{&quot;pattern&quot;:&quot;StoryAssurance&quot;}" data-include-experiments="true">
+																					<div class="SummaryItemRubricWrapper-iBcwqE kjgLdi">
+																						<div class="RubricWrapper-cQVtQV iAiYnM SummaryItemRubric-iJgJLz cVWVLV summary-item__rubric">
+																							<span class="RubricName-eXqzKt cpSMvI rubric__name rubric">
+																								<span>Cyberattacks and Hacks</span>
+																							</span>
+																						</div>
+																					</div>
+																				</div>
+																				<a class="SummaryItemHedLink-chBZvf iPkdaL summary-item-tracking__hed-link summary-item__hed-link right_rail-4" data-component-type="recirc-river" data-recirc-id="item-hed-4" data-recirc-pattern="summary-item" href="https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/#intcid=82edbd56-c7b0-4f0c-8b1c-a57b7e9b0ecd" target="_self">
+																					<div data-testid="ClampWrapper" class="ClampWrapper-btTyRn dTzevl clamp SummaryItemHedBase-eapJVq hSGcVN summary-item__hed">
+																						<div class="ClampContent-gsyjBh fNSbDY">
+																							<div class="SummaryItemHedTag-fjCYhF dOuAoa" data-testid="SummaryItemHed">AI Security Risks Have Created a ‘Closing Window of Peril’</div>
+																						</div>
+																					</div>
+																				</a>
+																				<div class="SummaryItemBylineWrapper-bcmFlQ hTBEUY summary-item__byline-date-icon">
+																					<div class="SummaryItemBaseByline-cUbysO hzUqcu summary-item__byline">
+																						<div class="summary-item__byline__content">
+																							<div data-testid="BylinesWrapper" class="BylinesWrapper-hmpxZW jykrsq bylines">
+																								<span class="BylineWrapper-ikmJep kxOQrB byline bylines__byline" data-testid="BylineWrapper">
+																									<span class="BylineNamesWrapper-dbXjdp jDeuVk">
+																										<span data-testid="BylineName" class="BylineName-cMqVZp brTjcd byline__name byline">
+																											<span class="BaseText-fEwdHD BylinePreamble-iiycmS bxgErD eTCyyK byline__preamble">By
+																											</span>Lily Hay Newman</span>
+																									</span>
+																								</span>
+																							</div>
+																						</div>
+																					</div>
+																				</div>
+																			</div>
+																		</div>
+																	</li>
+																	<li class="AsideAdListItem-lfCGib iSiHJm hide-aside-ad">
+																		<div class="AdWrapper-fGiLaV icsvgw RecircMostPopularSummaryItem-bsmNvi jmpfKw ad ad--aside">
+																			<div class="ad__slot ad__slot--aside" data-node-id="tvj5f"></div>
+																		</div>
+																	</li>
+																</ul>
+																<div class="RecircMostPopularFooter-dTjqiG gZRrxV"></div>
+															</div>
+														</div>
+													</div>
+													<div class="StickyBoxPlaceholder-jNefMy kMbgh"></div>
+												</div>
+											</div>
+										</div>
+									</div>
+									<div class="GridWrapper-uulHE dCnZHU grid grid-margins grid-items-2 PaywallInlineBarrierWithWrapperGrid-gsjZKQ bxuhND grid-layout--adrail narrow wide-adrail" data-journey-hook="grid-wrapper">
+										<div class="GridItem-bufwYC dZtveN grid--item grid-layout__content">
+											<div class="body body__inline-barrier article__body">
+												<div class="container container--body">
+													<div class="container--body-inner">
+														<aside data-testid="PaywallInlineBarrierWrapper" class="PaywallInlineBarrierWrapper-bnHkma enbdsg">
+															<div class="ConsumerMarketingUnitThemedWrapper-kjbXjp gnOkbl consumer-marketing-unit consumer-marketing-unit--paywall-inline-barrier" role="presentation" aria-live="polite" aria-hidden="true">
+																<div class="consumer-marketing-unit__slot consumer-marketing-unit__slot--paywall-inline-barrier"></div>
+																<div class="journey-unit"></div>
+															</div>
+														</aside>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="GridWrapper-uulHE dCnZHU grid grid-margins grid-items-2 ContentWrapperGrid-hbJRnx cYtuEk grid-layout--adrail narrow wide-adrail" data-journey-hook="grid-wrapper">
+									<div class="GridItem-bufwYC dZtveN grid--item grid-layout__content">
+										<div class="body body__container">
+											<div class="container container--body">
+												<div class="container--body-inner"></div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<div class="GridWrapper-uulHE dCnZHU grid grid-margins grid-items-2 ArticlePageCommentingGrid-jIsOyv kIKjUG grid-layout--adrail narrow wide-adrail" data-journey-hook="grid-wrapper">
+							<div class="GridItem-bufwYC dZtveN grid--item grid-layout__content">
+								<div class="CollapsedCommentsWrapper-llUzHX digXtY CommentingMainContent" id="CommentingMainContent" data-journey-hook="page-footer" data-nosnippet="true" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;Commenting&quot;}" data-in-view="{&quot;pattern&quot;:&quot;Commenting&quot;}" data-include-experiments="true">
+									<div class="CollapsedCommentsPanel-hkUhCW zjzDs commenting-collapsed-button">
+										<div class="CollapsedCommentsHeader-cLccQX epJteK">
+											<h2 class="CollapsedCommentsTitle-hPNMtQ bDzOLU">Comments</h2>
+											<a href="#main-content" class="CollapsedCommentsUtilityLink-fXKsoU isOwcQ link">Back to top<span aria-hidden="true" class="CollapsedCommentsCarat-gweqwl evKocT"></span>
+											</a>
+										</div>
+										<button class="BaseButton-bcGmUs ButtonWrapper-dPMEWm bgPRlq hihxkY button button--utility link-button utility filled CollapsedCommentsButton-iaoAOq johBUm" data-event-click="{&quot;element&quot;:&quot;Button&quot;}" data-testid="Button" type="button">
+											<span class="ButtonLabel-eCjeQX cPcyZy button__label">Join the discussion</span>
+										</button>
+									</div>
+									<div class="ReviewListTitleWrapper-gvTSbU ymBdy">
+										<h2 class="ReviewListTitle-evGrhv flsaER ReviewListTitle">Comments</h2>
+										<a href="#main-content" class="ReviewListUtilityLink-dtoQWX bJfjGO link">Back to top<svg class="icon icon-triangle ReviewListCarat-jBxkSe hYpzQO" focusable="false" viewBox="0 0 32 32" width="32" height="32" xmlns="http://www.w3.org/2000/svg">
+												<title>Triangle</title>
+											</svg>
+										</a>
+									</div>
+									<div data-testid="ReviewNotesForm" class="ReviewNoteFormWrapper-iKhIJQ bOpclM" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;ReviewNotesForm&quot;}" data-in-view="{&quot;pattern&quot;:&quot;ReviewNotesForm&quot;}" data-include-experiments="true"></div>
+									<div class="ReviewListLoaderWrapper-UdXWd fKRGDp">
+										<svg class="CircleWrapper-iXrFOy irVPlN icon icon-loader" version="1.1" id="L9" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 100 100" enable-background="new 0 0 0 0">
+										</svg>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="ContentFooterWrapper-eLSLlk chJgAv ArticlePageContentFooterGrid-eTEenM hTCjib article-body__footer" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;ContentFooter&quot;}" data-in-view="{&quot;pattern&quot;:&quot;ContentFooter&quot;}" data-include-experiments="true">
+							<div data-testid="RowWrapper" class="BaseWrap-sc-SkJtP RowWrapper-efRjVu dZoWtJ dNXSll">
+								<div class="GridWrapper-uulHE dCnZHU grid grid-margins grid-items-2 grid-layout--adrail narrow wide-adrail" data-journey-hook="grid-wrapper">
+									<div class="GridItem-bufwYC dZtveN grid--item grid-layout__content">
+										<div class="LinkStackWrapper-jExPtO bftVFn linkstack" data-testid="LinkStack" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;LinkStack&quot;}" data-in-view="{&quot;pattern&quot;:&quot;LinkStack&quot;}" data-include-experiments="true">
+											<div class="SectionTitleRoot-jqTjcU dpCUJU LinkStackHeader-jXVicq kjKguP link-stack--heading" data-testid="SectionTitle" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;SectionTitle&quot;}" data-in-view="{&quot;pattern&quot;:&quot;SectionTitle&quot;}" data-include-experiments="true">
+												<h2 class="BaseText-fEwdHD SectionTitleHed-iavHej fCmrgA hUaqqj">You Might Also Like</h2>
+											</div>
+											<div class="LinkStackContent-higEAM coUTAu">
+												<ul class="LinkStackList-hsWJYn gPazcb">
+													<li class="LinkStackBullet-fOBrGr eIRQpu link-stack--link-item" data-testid="LinkStackBullet">
+														<div>
+															<p>
+																<strong>In your inbox:</strong>
+																<a href="https://www.wired.com/newsletter/gear?sourceCode=BottomStories" class="link">For life-tested picks, sign up for our Gear newsletters</a>
+															</p>
+														</div>
+													</li>
+													<li class="LinkStackBullet-fOBrGr eIRQpu link-stack--link-item" data-testid="LinkStackBullet">
+														<div>
+															<p>
+																<a href="https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/" class="link">A new breed of chip</a>
+																minimizes the energy AI models consume</p>
+														</div>
+													</li>
+													<li class="LinkStackBullet-fOBrGr eIRQpu link-stack--link-item" data-testid="LinkStackBullet">
+														<div>
+															<p>
+																<strong>Big Story:</strong>
+																AI has so many problems—<a href="https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/" class="link">local AI</a>
+																might solve them all</p>
+														</div>
+													</li>
+													<li class="LinkStackBullet-fOBrGr eIRQpu link-stack--link-item" data-testid="LinkStackBullet">
+														<div>
+															<p>Tech giants sound the alarm on
+																<a href="https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/" class="link">new threats to encryption</a>
+															</p>
+														</div>
+													</li>
+													<li class="LinkStackBullet-fOBrGr eIRQpu link-stack--link-item" data-testid="LinkStackBullet">
+														<div>
+															<p>
+																<strong>Want better search results?</strong>
+																Make WIRED
+																<a href="https://www.google.com/preferences/source?q=wired.com" class="link">a preferred source in Google</a>
+															</p>
+														</div>
+													</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div data-testid="RowWrapper" class="BaseWrap-sc-SkJtP RowWrapper-efRjVu dZoWtJ dNXSll">
+								<div class="GridWrapper-uulHE dCnZHU grid grid-margins grid-items-2 grid-layout--adrail narrow wide-adrail" data-journey-hook="grid-wrapper">
+									<div class="GridItem-bufwYC dZtveN grid--item grid-layout__content">
+										<div class="ContributorsWrapper-AFVoY iqTNPv contributors" data-testid="Contributors" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;Contributors&quot;}" data-in-view="{&quot;pattern&quot;:&quot;Contributors&quot;}" data-include-experiments="true">
+											<div data-testid="contributor-bio-wrapper" class="ContributorBioWrapper-kJbwQf CFvVk" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;ContributorBio&quot;}" data-in-view="{&quot;pattern&quot;:&quot;ContributorBio&quot;}" data-include-experiments="true">
+												<div class="ContributorBioAvatar-ejwlbl vmRDC">
+													<a href="/author/hugo-lowell/">
+														<span class="SpanWrapper-kFnjvc eKnjjD responsive-asset">
+															<picture class="ResponsiveImagePicture-jKunQM gjCCFj responsive-image">
+																<source media="(max-width: 767px)" srcset="https://media.wired.com/photos/6a4d75c128635c18b8ad18de/1:1/w_80,c_limit/LannaApisukh_HUGO_LOWELL-0048-2.jpg 80w" sizes="100vw">
+																<source media="(min-width: 768px)" srcset="https://media.wired.com/photos/6a4d75c128635c18b8ad18de/1:1/w_90,c_limit/LannaApisukh_HUGO_LOWELL-0048-2.jpg 90w" sizes="100vw">
+																<img alt="" loading="lazy" class="ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image" src="https://media.wired.com/photos/6a4d75c128635c18b8ad18de/1:1/w_90%2Cc_limit/LannaApisukh_HUGO_LOWELL-0048-2.jpg" data-src="https://media.wired.com/photos/6a4d75c128635c18b8ad18de/1:1/w_90%2Cc_limit/LannaApisukh_HUGO_LOWELL-0048-2.jpg">
+															</picture>
+														</span>
+													</a>
+												</div>
+												<div class="ContributorBioContent-ccmKix fEGuA-D">
+													<div class="ContributorBioHeader-ffpVub ddtykL"></div>
+													<div class="ContributorBioBio-fraKwI ntUfe">
+														<a class="text link" href="/author/hugo-lowell/">Hugo Lowell</a>
+														is a senior political correspondent at WIRED, where he anchors the weekly newsletter
+														<a class="text link" href="https://www.wired.com/newsletter/exclusive/inner-loop">
+															<em>Inner Loop</em>
+														</a>
+														from Washington, DC. Previously, he was a White House correspondent for The Guardian and is the 2022 recipient of the National Press Club award for political reporting. He is originally from New York. ...
+														<a class="text link" href="/author/hugo-lowell">Read More</a>
+													</div>
+													<div class="ContributorBioFooter-MZEst bJUtAe">
+														<span class="ContributorBioTitle-JNDCE TytaK">Senior Correspondent, Politics</span>
+														<div class="SocialIconsWrapper-iyJFhD bsQyZM social-icons social-icons--standard" data-testid="social-icons" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;SocialIcons&quot;}" data-in-view="{&quot;pattern&quot;:&quot;SocialIcons&quot;}" data-include-experiments="true">
+															<ul data-testid="socialIconslist" class="SocialIconsList-OXmUW eMaBCo social-icons__list"></ul>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div data-testid="RowWrapper" class="BaseWrap-sc-SkJtP RowWrapper-efRjVu dZoWtJ dNXSll">
+								<div class="GridWrapper-uulHE dCnZHU grid grid-margins grid-items-2 grid-layout--adrail narrow wide-adrail" data-journey-hook="grid-wrapper">
+									<div class="GridItem-bufwYC dZtveN grid--item grid-layout__content">
+										<div data-testid="TagCloudWrapper" class="TagCloudWrapper-iOOaiz hDgLib ContentFooterTagCloud-lmEydQ jtXjDH" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;TagCloud&quot;}" data-in-view="{&quot;pattern&quot;:&quot;TagCloud&quot;}" data-include-experiments="true">
+											<span class="BaseText-fEwdHD TagCloudSectionHeader-byWhDi dqEbUP kIFOiP">Topics</span>
+											<a class="TagCloudLink-ikXVek jBTLEg tag link" href="/tag/nvidia/">
+												<span class="BaseText-fEwdHD TagCloudName-hJXdeT dqEbUP imzTQM">NVIDIA</span>
+											</a>
+											<a class="TagCloudLink-ikXVek jBTLEg tag link" href="/tag/jensen-huang/">
+												<span class="BaseText-fEwdHD TagCloudName-hJXdeT dqEbUP imzTQM">Jensen Huang</span>
+											</a>
+											<a class="TagCloudLink-ikXVek jBTLEg tag link" href="/tag/congress/">
+												<span class="BaseText-fEwdHD TagCloudName-hJXdeT dqEbUP imzTQM">congress</span>
+											</a>
+											<a class="TagCloudLink-ikXVek jBTLEg tag link" href="/tag/artificial-intelligence/">
+												<span class="BaseText-fEwdHD TagCloudName-hJXdeT dqEbUP imzTQM">artificial intelligence</span>
+											</a>
+											<a class="TagCloudLink-ikXVek jBTLEg tag link" href="/tag/chips/">
+												<span class="BaseText-fEwdHD TagCloudName-hJXdeT dqEbUP imzTQM">chips</span>
+											</a>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div data-testid="ContentFooterBottom" class="ContentFooterBottom-cbbwZo iSuBdg">
+								<div class="content-bottom-anchor"></div>
+								<div class="ConsumerMarketingUnitThemedWrapper-kjbXjp gnOkbl consumer-marketing-unit consumer-marketing-unit--article-footer" role="presentation" aria-hidden="true">
+									<div class="consumer-marketing-unit__slot consumer-marketing-unit__slot--article-footer"></div>
+									<div class="journey-unit"></div>
+								</div>
+								<div data-testid="skeleton-loader" class="SkeletonLoaderWrapper-lbfZdE kFvQWm">
+									<div class="SkeletonHeaderWrapper-HeSvG fkDQdi">
+										<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+										<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+									</div>
+									<div class="SkeletonContentWrapper-gncRac iZPxn">
+										<div class="SkeletonItemWrapper-mOzaE doyizS">
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+										</div>
+										<div class="SkeletonItemWrapper-mOzaE doyizS">
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+										</div>
+										<div class="SkeletonItemWrapper-mOzaE doyizS">
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+										</div>
+										<div class="SkeletonItemWrapper-mOzaE doyizS">
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+											<div aria-hidden="true" class="SkeletonScreenWrapper-kvOkIV izzfMF"></div>
+										</div>
+									</div>
+								</div>
+								<div data-testid="RowWrapper" class="BaseWrap-sc-SkJtP RowWrapper-efRjVu dZoWtJ dNXSll">
+									<div class="AdWrapper-fGiLaV icsvgw ad ad--footer should-hold-space">
+										<div class="ad__slot ad__slot--footer" data-node-id="baysbc"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</main>
+					<div class="BasePageMainFooterFiller-ihhsej jeOdmq page__main-footer-filler"></div>
+					<div data-testid="RowWrapper" class="BaseWrap-sc-SkJtP RowWrapper-efRjVu cNCRRJ dNXSll">
+						<div class="journey-unit__container journey-footer__component">
+							<a href="https://www.wired.com/v2/offers/wira01042?source=Site_0_JNY_WIR_DESKTOP_FOOTER_0_INTL_ACQ_JUNE_2026_CONTROL_PV0_ZZ" target="_blank" rel="noreferrer" aria-label="Opens in a new window" class="FooterAnchor-fZXSAn fPvLWh">
+								<img alt="UNDERSTAND ROBOTS, HACKING, AI AGENTS, WHAT'S NEXT <br> Get clarity. Because what happens next changes everything. <br><del>$4</del> <strong>$2/month for 1 year</strong> <br> CTA:GET DIGITAL ACCESS" src="https://media.wired.com/photos/6aaa989bb9f3b2223fc0f627/original/pass/Wired_App_Desktop_Acquistion_01d.gif?format=original " loading="lazy" class="FooterImage-eWZrYZ jBXTrn">
+							</a>
+						</div>
+						<div class="ConsumerMarketingUnitThemedWrapper-kjbXjp gnOkbl consumer-marketing-unit consumer-marketing-unit--cm-footer" role="presentation" aria-hidden="true">
+							<div class="consumer-marketing-unit__slot consumer-marketing-unit__slot--cm-footer"></div>
+							<div class="journey-unit"></div>
+						</div>
+					</div>
+					<div data-testid="RowWrapper" class="BaseWrap-sc-SkJtP RowWrapper-efRjVu dZoWtJ dNXSll BasePageSiteFooterRow-efkcBp fkmqMB">
+						<div class="GridWrapper-uulHE dArhxS grid grid-margins grid-items-0 BasePageSiteFooterRowGrid-kSbRbV hKUpPd" data-journey-hook="grid-wrapper">
+							<div class="GridItem-bufwYC khuCvB grid--item">
+								<footer class="SiteFooterWrapper-dgfUVO cBLUEn site-footer--with-store" data-testid="site-footer-wrapper" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;SiteFooter&quot;}" data-in-view="{&quot;pattern&quot;:&quot;SiteFooter&quot;}" data-include-experiments="true">
+									<div class="SiteFooterGridNoMargins-ecgFMl lobrYe" data-testid="SiteFooterGridNoMargins">
+										<div class="SiteFooterBrandInfo-ccUmI kGROXy">
+											<div class="SiteFooterLogo-cDGWGm dPjEBd site-footer__logo">
+												<a href="/">
+													<span class="SpanWrapper-kFnjvc eKnjjD responsive-asset SiteFooterLogoResponsiveAsset-bvqsFu kHPGgI site-footer__responsive-image">
+														<picture class="ResponsiveImagePicture-jKunQM gjCCFj SiteFooterLogoResponsiveAsset-bvqsFu kHPGgI site-footer__responsive-image responsive-image">
+															<img alt="WIRED" class="ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image" srcset="" sizes="100vw" src="/verso/static/wired-us/assets/logo-reverse.svg">
+														</picture>
+													</span>
+												</a>
+											</div>
+											<div data-testid="SiteFooterAbout" class="SiteFooterAbout-kYxJuk itwpqK">
+												<div class="SiteFooterAboutText-jmWZih eSHnUx">WIRED is obsessed with what comes next. Through rigorous investigations and game-changing reporting, we tell stories that don’t just reflect the moment—they help create it. When you look back in 10, 20, even 50 years, WIRED will be the publication that led the story of the present, mapped the people, products, and ideas defining it, and explained how those forces forged the future. WIRED: For Future Reference.</div>
+											</div>
+										</div>
+										<nav aria-label="More From WIRED" class="NavigationWrapper-cegDjS bGpOjE SiteFooterNavigationVertical-cCmVIh hGAXYq" data-testid="navigation">
+											<p data-testid="navigation__heading" class="NavigationHeadingWrapper-hmRiSO feOQMO navigation__heading">More From WIRED</p>
+											<ul class="NavigationListWrapper-iMMryI hcnbKf navigation__list" data-testid="navigation__list">
+												<li class="NavigationListItemWrapper-bdXEUV ksEqgM navigation__list-item" data-testid="navigation__list-item">
+													<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="https://www.wired.com/subscribe/" data-testid="navigation__internal-link">Subscribe</a>
+												</li>
+												<li class="NavigationListItemWrapper-bdXEUV ksEqgM navigation__list-item" data-testid="navigation__list-item">
+													<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="https://www.wired.com/newsletter?sourceCode=HeaderAndFooter" data-testid="navigation__internal-link">Newsletters</a>
+												</li>
+												<li class="NavigationListItemWrapper-bdXEUV ksEqgM navigation__list-item" data-testid="navigation__list-item">
+													<a class="external-link NavigationExternalLink-eKeJOo enoFMQ navigation__link" data-event-click="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" href="https://www.wired.com/story/app/splash/" rel="nofollow noopener" target="_blank" data-event-boundary="click" data-in-view="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" data-include-experiments="true">Download the WIRED App</a>
+												</li>
+												<li class="NavigationListItemWrapper-bdXEUV ksEqgM navigation__list-item" data-testid="navigation__list-item">
+													<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="https://www.wired.com/livestreams" data-testid="navigation__internal-link">Livestreams</a>
+												</li>
+												<li class="NavigationListItemWrapper-bdXEUV ksEqgM navigation__list-item" data-testid="navigation__list-item">
+													<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="/tag/travel/" data-testid="navigation__internal-link">Travel</a>
+												</li>
+												<li class="NavigationListItemWrapper-bdXEUV ksEqgM navigation__list-item" data-testid="navigation__list-item">
+													<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="https://www.wired.com/about/faq/" data-testid="navigation__internal-link">FAQ</a>
+												</li>
+												<li class="NavigationListItemWrapper-bdXEUV ksEqgM navigation__list-item" data-testid="navigation__list-item">
+													<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="https://www.wired.com/about/feedback/" data-testid="navigation__internal-link">Contact Us</a>
+												</li>
+												<li class="NavigationListItemWrapper-bdXEUV ksEqgM navigation__list-item" data-testid="navigation__list-item">
+													<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="https://www.wired.com/about/wired-staff/" data-testid="navigation__internal-link">WIRED Staff</a>
+												</li>
+												<li class="NavigationListItemWrapper-bdXEUV ksEqgM navigation__list-item" data-testid="navigation__list-item">
+													<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="https://www.wirededucation.com/" data-testid="navigation__internal-link">WIRED Education</a>
+												</li>
+												<li class="NavigationListItemWrapper-bdXEUV ksEqgM navigation__list-item" data-testid="navigation__list-item">
+													<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="https://www.wired.com/about/wired-on-background-policy/" data-testid="navigation__internal-link">Editorial Standards</a>
+												</li>
+												<li class="NavigationListItemWrapper-bdXEUV ksEqgM navigation__list-item" data-testid="navigation__list-item">
+													<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="https://archive.wired.com/t/storefront/storefront" data-testid="navigation__internal-link">Archive</a>
+												</li>
+												<li class="NavigationListItemWrapper-bdXEUV ksEqgM navigation__list-item" data-testid="navigation__list-item">
+													<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="https://www.wired.com/about/rss-feeds/" data-testid="navigation__internal-link">RSS</a>
+												</li>
+												<li class="NavigationListItemWrapper-bdXEUV ksEqgM navigation__list-item" data-testid="navigation__list-item">
+													<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="/sitemap/" data-testid="navigation__internal-link">Site Map</a>
+												</li>
+												<li class="NavigationListItemWrapper-bdXEUV ksEqgM navigation__list-item" data-testid="navigation__list-item">
+													<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="https://www.wired.com/about/accessibility-help/" data-testid="navigation__internal-link">Accessibility Help</a>
+												</li>
+											</ul>
+										</nav>
+										<span class="NavigationDivider-RcdSI yNbzC navigation__divider"></span>
+										<nav aria-label="Reviews and Guides" class="NavigationWrapper-cegDjS bGpOjE SiteFooterNavigationContactVertical-hkuVBZ dseLXM" data-testid="navigation">
+											<p data-testid="navigation__heading" class="NavigationHeadingWrapper-hmRiSO feOQMO navigation__heading">Reviews and Guides</p>
+											<ul class="NavigationListWrapper-iMMryI hcnbKf navigation__list" data-testid="navigation__list">
+												<li class="NavigationListItemWrapper-bdXEUV ksEqgM navigation__list-item" data-testid="navigation__list-item">
+													<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="https://www.wired.com/category/gear/" data-testid="navigation__internal-link">Reviews</a>
+												</li>
+												<li class="NavigationListItemWrapper-bdXEUV ksEqgM navigation__list-item" data-testid="navigation__list-item">
+													<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="https://www.wired.com/category/gear/buying-guides/" data-testid="navigation__internal-link">Buying Guides</a>
+												</li>
+												<li class="NavigationListItemWrapper-bdXEUV ksEqgM navigation__list-item" data-testid="navigation__list-item">
+													<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="https://www.wired.com/tag/culture-guides/" data-testid="navigation__internal-link">Streaming Guides</a>
+												</li>
+												<li class="NavigationListItemWrapper-bdXEUV ksEqgM navigation__list-item" data-testid="navigation__list-item">
+													<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="https://www.wired.com/tag/gift-guides/" data-testid="navigation__internal-link">Gift Guides</a>
+												</li>
+												<li class="NavigationListItemWrapper-bdXEUV ksEqgM navigation__list-item" data-testid="navigation__list-item">
+													<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="https://www.wired.com/tag/coupons/" data-testid="navigation__internal-link">Coupons</a>
+												</li>
+											</ul>
+										</nav>
+										<span class="NavigationDivider-RcdSI yNbzC navigation__divider"></span>
+										<div class="SiteFooterNoticesWrapper-hcTxhH dEtOp">
+											<div class="SiteFooterNoticesContainerWrapper-cAtlnM kMwbtm">
+												<nav aria-label="Notices" class="NavigationWrapper-cegDjS bGpOjE SiteFooterNavigationHorizontal-beQWit dQzxbP" data-testid="navigation">
+													<ul class="NavigationListWrapper-iMMryI cVYcUA navigation__list" data-testid="navigation__list">
+														<li class="NavigationListItemWrapper-bdXEUV knAeiQ navigation__list-item" data-testid="navigation__list-item">
+															<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="https://www.condenast.com/brands/wired" data-testid="navigation__internal-link">Advertise</a>
+														</li>
+														<li class="NavigationListItemWrapper-bdXEUV knAeiQ navigation__list-item" data-testid="navigation__list-item">
+															<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="https://www.wired.com/account/profile" data-testid="navigation__internal-link">Manage Account</a>
+														</li>
+														<li class="NavigationListItemWrapper-bdXEUV knAeiQ navigation__list-item" data-testid="navigation__list-item">
+															<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="https://www.wired.com/about/wired-jobs/" data-testid="navigation__internal-link">Jobs</a>
+														</li>
+														<li class="NavigationListItemWrapper-bdXEUV knAeiQ navigation__list-item" data-testid="navigation__list-item">
+															<a role="link" class="NavigationInternalLink-dqrnq UFAwq navigation__link" href="https://www.wired.com/about/press/" data-testid="navigation__internal-link">Press Center</a>
+														</li>
+														<li class="NavigationListItemWrapper-bdXEUV knAeiQ navigation__list-item" data-testid="navigation__list-item">
+															<a class="external-link NavigationExternalLink-eKeJOo enoFMQ navigation__link" data-event-click="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" href="https://condenaststore.com/" rel="nofollow noopener" target="_blank" data-event-boundary="click" data-in-view="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" data-include-experiments="true">Condé Nast Store</a>
+														</li>
+														<li class="NavigationListItemWrapper-bdXEUV knAeiQ navigation__list-item" data-testid="navigation__list-item">
+															<a class="external-link NavigationExternalLink-eKeJOo enoFMQ navigation__link" data-event-click="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" href="https://www.condenast.com/user-agreement/" rel="nofollow" target="_blank" data-event-boundary="click" data-in-view="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" data-include-experiments="true">User Agreement</a>
+														</li>
+														<li class="NavigationListItemWrapper-bdXEUV knAeiQ navigation__list-item" data-testid="navigation__list-item">
+															<a class="external-link NavigationExternalLink-eKeJOo enoFMQ navigation__link" data-event-click="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" href="http://www.condenast.com/privacy-policy#privacypolicy" rel="nofollow" target="_blank" data-event-boundary="click" data-in-view="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" data-include-experiments="true">Privacy Policy</a>
+														</li>
+														<li class="NavigationListItemWrapper-bdXEUV knAeiQ navigation__list-item" data-testid="navigation__list-item">
+															<a class="external-link NavigationExternalLink-eKeJOo enoFMQ navigation__link" data-event-click="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" href="http://www.condenast.com/privacy-policy#privacypolicy-california" rel="nofollow" target="_blank" data-event-boundary="click" data-in-view="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" data-include-experiments="true">Your California Privacy Rights</a>
+														</li>
+													</ul>
+												</nav>
+												<span class="NavigationDivider-RcdSI yNbzC navigation__divider"></span>
+												<div data-nosnippet="true" class="SiteFooterLegaleseTextWrapper-BYYNn ckmRDs">
+													<p data-testid="dangerous-legalese-brand-text" class="SiteFooterLegaleseText-kJbUYc dlURqU">© 
+														<!-- -->2026
+														<!-- --> Condé Nast. All rights reserved.
+														<em>WIRED</em>
+														may earn a portion of sales from products that are purchased through our site as part of our Affiliate Partnerships with retailers. The material on this site may not be reproduced, distributed, transmitted, cached or otherwise used, except with the prior written permission of Condé Nast.
+														<!-- -->
+														<a class="external-link" data-event-click="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" href="http://www.aboutads.info" rel="nofollow noopener" target="_blank" data-event-boundary="click" data-in-view="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" data-include-experiments="true">Ad Choices</a>
+													</p>
+												</div>
+												<div class="SiteFooterCollectionContainer-guXHPY HDMdx">
+													<div class="NavigationDropdownWrapper-dFqPxV dllLZb SiteFooterNavigationDropdown-jODCBA gzGqEK">
+														<h6 id="assistive-label-site-footer-dropdown" class="AssistiveText-gwgbnn iisPnA">Select international site</h6>
+														<button aria-expanded="false" aria-haspopup="true" aria-labelledby="assistive-label-site-footer-dropdown" aria-describedby="assistive-label-site-footer-dropdown menu-button-site-footer-dropdown" id="menu-button-site-footer-dropdown" class="BaseLink-haTOKm NavigationDropdownLink-caCHK NavigationDropdownButton-gHqvQw cKQeAn hGXVPV bMsegA" role="button">
+															<span>United States</span>
+															<span aria-hidden="true">
+																<svg class="icon icon-large-chevron" focusable="false" width="12" height="7" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+																	<title>LargeChevron</title>
+																</svg>
+															</span>
+														</button>
+														<ul direction="up" role="menu" aria-labelledby="assistive-label-site-footer-dropdown" class="NavigationDropdownListWrapper-jzJGPv jFsISK">
+															<li class="NavigationDropdownListItem-ivzbld hwUBWF" role="none">
+																<a href="https://www.wired.it/" class="BaseLink-haTOKm NavigationDropdownLink-caCHK hrKTzZ hGXVPV" role="menuitem">Italia</a>
+															</li>
+															<li class="NavigationDropdownListItem-ivzbld hwUBWF" role="none">
+																<a href="https://wired.jp/" class="BaseLink-haTOKm NavigationDropdownLink-caCHK hrKTzZ hGXVPV" role="menuitem">Japón</a>
+															</li>
+															<li class="NavigationDropdownListItem-ivzbld hwUBWF" role="none">
+																<a href="https://www.wired.cz/" class="BaseLink-haTOKm NavigationDropdownLink-caCHK hrKTzZ hGXVPV" role="menuitem">Czech Republic &amp; Slovakia</a>
+															</li>
+														</ul>
+													</div>
+												</div>
+												<div class="SocialIconsWrapper-iyJFhD bwayRd social-icons social-icons--footer SiteFooterSocialIcons-cZSLG ftomHW" data-testid="social-icons" data-event-boundary="click" data-event-click="{&quot;pattern&quot;:&quot;SocialIcons&quot;}" data-in-view="{&quot;pattern&quot;:&quot;SocialIcons&quot;}" data-include-experiments="true">
+													<ul data-testid="socialIconslist" class="SocialIconsList-OXmUW enKdEP social-icons__list">
+														<li class="SocialIconsListItem-hZFXgv bFmRSJ social-icons__list-item social-icons__list-item--facebook social-icons__list-item--footer">
+															<a aria-label="Follow us on Facebook" class="external-link SocialIconExternalLink-gsMURO bNHIgd social-icons__link social-icons__link--facebook" data-event-click="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" href="https://www.facebook.com/wired/" rel="noopener" target="_blank" data-event-boundary="click" data-in-view="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" data-include-experiments="true">
+																<div class="SocialIconViewBox-goBvtv edYLqt social-icons__icon-container">
+																	<div class="SocialIconContainer-fckYDA bfgiZw">
+																		<svg class="SocialIconNetworkIconComponent-krsBtx UTvzR icon icon-facebook" focusable="false" viewBox="0 0 24 24" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+																			<title>Facebook</title>
+																		</svg>
+																	</div>
+																</div>
+															</a>
+														</li>
+														<li class="SocialIconsListItem-hZFXgv bFmRSJ social-icons__list-item social-icons__list-item--twitter social-icons__list-item--footer">
+															<a aria-label="Follow us on X" class="external-link SocialIconExternalLink-gsMURO bNHIgd social-icons__link social-icons__link--twitter" data-event-click="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" href="https://twitter.com/wired/" rel="noopener" target="_blank" data-event-boundary="click" data-in-view="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" data-include-experiments="true">
+																<div class="SocialIconViewBox-goBvtv edYLqt social-icons__icon-container">
+																	<div class="SocialIconContainer-fckYDA bfgiZw">
+																		<svg class="SocialIconNetworkIconComponent-krsBtx UTvzR icon icon-twitter" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+																			<title>X</title>
+																		</svg>
+																	</div>
+																</div>
+															</a>
+														</li>
+														<li class="SocialIconsListItem-hZFXgv bFmRSJ social-icons__list-item social-icons__list-item--pinterest social-icons__list-item--footer">
+															<a aria-label="Follow us on Pinterest" data-pin-do="nothing" class="external-link SocialIconExternalLink-gsMURO bNHIgd social-icons__link social-icons__link--pinterest" data-event-click="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" href="https://pinterest.com/wired/" rel="noopener" target="_blank" data-event-boundary="click" data-in-view="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" data-include-experiments="true">
+																<div class="SocialIconViewBox-goBvtv edYLqt social-icons__icon-container">
+																	<div class="SocialIconContainer-fckYDA bfgiZw">
+																		<svg class="SocialIconNetworkIconComponent-krsBtx UTvzR icon icon-pinterest" focusable="false" viewBox="0 0 24 24" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+																			<title>Pinterest</title>
+																		</svg>
+																	</div>
+																</div>
+															</a>
+														</li>
+														<li class="SocialIconsListItem-hZFXgv bFmRSJ social-icons__list-item social-icons__list-item--youtube social-icons__list-item--footer">
+															<a aria-label="Follow us on YouTube" class="external-link SocialIconExternalLink-gsMURO bNHIgd social-icons__link social-icons__link--youtube" data-event-click="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" href="https://www.youtube.com/user/wired/" rel="noopener" target="_blank" data-event-boundary="click" data-in-view="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" data-include-experiments="true">
+																<div class="SocialIconViewBox-goBvtv edYLqt social-icons__icon-container">
+																	<div class="SocialIconContainer-fckYDA bfgiZw">
+																		<svg class="SocialIconNetworkIconComponent-krsBtx UTvzR icon icon-youtube" focusable="false" viewBox="0 0 24 24" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+																			<title>YouTube</title>
+																		</svg>
+																	</div>
+																</div>
+															</a>
+														</li>
+														<li class="SocialIconsListItem-hZFXgv bFmRSJ social-icons__list-item social-icons__list-item--instagram social-icons__list-item--footer">
+															<a aria-label="Follow us on Instagram" class="external-link SocialIconExternalLink-gsMURO bNHIgd social-icons__link social-icons__link--instagram" data-event-click="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" href="https://instagram.com/wired/" rel="noopener" target="_blank" data-event-boundary="click" data-in-view="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" data-include-experiments="true">
+																<div class="SocialIconViewBox-goBvtv edYLqt social-icons__icon-container">
+																	<div class="SocialIconContainer-fckYDA bfgiZw">
+																		<svg class="SocialIconNetworkIconComponent-krsBtx UTvzR icon icon-instagram" focusable="false" viewBox="0 0 24 24" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+																			<title>Instagram</title>
+																		</svg>
+																	</div>
+																</div>
+															</a>
+														</li>
+														<li class="SocialIconsListItem-hZFXgv bFmRSJ social-icons__list-item social-icons__list-item--tiktok social-icons__list-item--footer">
+															<a aria-label="Follow us on TikTok" class="external-link SocialIconExternalLink-gsMURO bNHIgd social-icons__link social-icons__link--tiktok" data-event-click="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" href="https://www.tiktok.com/@wired?lang=en" rel="noopener" target="_blank" data-event-boundary="click" data-in-view="{&quot;pattern&quot;:&quot;ExternalLink&quot;}" data-include-experiments="true">
+																<div class="SocialIconViewBox-goBvtv edYLqt social-icons__icon-container">
+																	<div class="SocialIconContainer-fckYDA bfgiZw">
+																		<svg class="SocialIconNetworkIconComponent-krsBtx UTvzR icon icon-tiktok" focusable="false" viewBox="0 0 24 24" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+																			<title>Tiktok</title>
+																		</svg>
+																	</div>
+																</div>
+															</a>
+														</li>
+													</ul>
+												</div>
+											</div>
+										</div>
+									</div>
+									<div class="SiteFooterConsentButtonContainer-fHoIfu jCLAzl">
+										<div class="OneTrustButtonIconWrapper-bYSlbt hhGXBL oneTrust_button__icon-container">
+											<svg class="PrivacyOTIconWrapper-iJbBmm ovVjV OneTrustButtonIcon-eVAQDG Qpfrg oneTrust_button-icon icon icon-privacyOT" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 14" width="32" height="9.5">
+												<g>
+													<g id="final---dec.11-2020_1_">
+														<g id="_x30_208-our-toggle_2_" transform="translate(-1275.000000, -200.000000)">
+															<g id="Final-Copy-2_2_" transform="translate(1275.000000, 200.000000)">
+															</g>
+														</g>
+													</g>
+													<g id="final---dec.11-2020">
+														<g id="_x30_208-our-toggle" transform="translate(-1275.000000, -200.000000)">
+															<g id="Final-Copy-2" transform="translate(1275.000000, 200.000000)">
+															</g>
+														</g>
+													</g>
+												</g>
+											</svg>
+										</div>
+										<button class="BaseButton-bcGmUs ButtonWrapper-dPMEWm bgPRlq jVzEPP button button--utility link-button utility filled SiteFooterConsentButton-iIaRZt gNeOlc consent-sdk-show-settings fides-modal-link-shown" data-event-click="{&quot;element&quot;:&quot;Button&quot;}" data-testid="Button" id="fides-modal-link" type="button">
+											<span class="ButtonLabel-eCjeQX cPcyZy button__label">Manage preferences</span>
+										</button>
+									</div>
+								</footer>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="ad ad-body ad-slot ad-content ad-frame ad-item ad-section ad-text ad-wrapper ad--container ad--section ad--wrapper adSlot"></div>
+		<iframe name="__tcfapiLocator"></iframe>
+		<div class="SignInModalBaseWrapper-bdBohK eZRxos"></div>
+		<div class="DrawerModalWrapper-bWcWBk VdTRR"></div>
+		<div class="DrawerModalWrapper-bWcWBk jDgGAE"></div>
+</body></html>

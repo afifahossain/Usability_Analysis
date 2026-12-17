@@ -1,0 +1,153 @@
+<html lang="en" dir="ltr"><head>
+		<title>Request an appointment | Request an Appointment | Mayo Clinic</title>
+		<base href="https://onlineservices.mayoclinic.org/NewAppointments/">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<!-- Define data layer -->
+	</head>
+	<body>
+		<!-- Tealium Universal Tag -->
+		<div id="root">
+			<div class="_routeFocusBoundary_juwzc_1">
+				<div class="_questionWrapper_16w86_35">
+					<div class="_headerWrapper_16w86_1">
+						<header class="_header_1pi4c_1 ">
+							<a href="https://www.mayoclinic.org/appointments">
+								<img alt="Mayo Clinic" height="75" width="66.17647058823529" src="https://onlineservices.mayoclinic.org/NewAppointments/React/assets/mayo-clinic-logo-black-CxIV04U1.png">
+							</a>
+							<div class="_rightTranscendHeader_1pi4c_29">
+								<div class="_languageDropdown_ebf5h_1 ">
+									<button class="_languageButton_ebf5h_7  " aria-haspopup="listbox" aria-expanded="false" type="button">English
+										<span class="_caret_ebf5h_36 ">
+											<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" class="icon" fill="currentColor" height="16" width="16" aria-hidden="true">
+												<polygon points="8 12.94 .86 5.8 1.8 4.86 8 11.06 14.2 4.86 15.14 5.8 8 12.94"></polygon>
+											</svg>
+										</span>
+									</button>
+								</div>
+								<div>
+									<button class="_button_16pee_1 _tertiary_16pee_114 _small_16pee_46 _helpLink_1pi4c_21" type="button">Help</button>
+								</div>
+								<div class="privacyManageCookiesAux">
+									|
+								</div>
+								<a href="#" id="privacyManageCookies" class="_manageCookiesBtn_1pi4c_50 _helpLink_1pi4c_21" onclick="return false;" data-consent-event-listener="true">Manage Cookies</a>
+							</div>
+						</header>
+					</div>
+					<div class="_navWrapper_16w86_5">
+						<nav aria-label="Progress" class="">
+							<div class="_part1_ticg9_11">
+								<ol class="_progress_ticg9_1 " role="list">
+									<li class="_step_ticg9_7">
+										<div aria-hidden="true" class="_connector_ticg9_37 _connectorUpcoming_ticg9_51 "></div>
+										<span class="_link_ticg9_55" aria-current="step">
+											<span class="_iconWrapper_ticg9_65">
+												<span class="_iconCurrent_ticg9_86"></span>
+											</span>
+											<span class="_textWrapper_ticg9_114 ">
+												<span class="_textCurrent_ticg9_139">Travel Readiness</span>
+											</span>
+										</span>
+									</li>
+									<li class="_step_ticg9_7">
+										<div aria-hidden="true" class="_connector_ticg9_37 _connectorUpcoming_ticg9_51 "></div>
+										<span class="_link_ticg9_55">
+											<span class="_iconWrapper_ticg9_65">
+												<span class="_iconUpcoming_ticg9_98"></span>
+											</span>
+											<span class="_textWrapper_ticg9_114 ">
+												<span class="_textUpcoming_ticg9_123">Patient info</span>
+											</span>
+										</span>
+									</li>
+									<li class="_step_ticg9_7">
+										<div aria-hidden="true" class="_connector_ticg9_37 _connectorUpcoming_ticg9_51 "></div>
+										<span class="_link_ticg9_55">
+											<span class="_iconWrapper_ticg9_65">
+												<span class="_iconUpcoming_ticg9_98"></span>
+											</span>
+											<span class="_textWrapper_ticg9_114 ">
+												<span class="_textUpcoming_ticg9_123">Medical concerns</span>
+											</span>
+										</span>
+									</li>
+									<li class="_step_ticg9_7">
+										<div aria-hidden="true" class="_connector_ticg9_37 _connectorUpcoming_ticg9_51 "></div>
+										<span class="_link_ticg9_55">
+											<span class="_iconWrapper_ticg9_65">
+												<span class="_iconUpcoming_ticg9_98"></span>
+											</span>
+											<span class="_textWrapper_ticg9_114 ">
+												<span class="_textUpcoming_ticg9_123">Insurance details</span>
+											</span>
+										</span>
+									</li>
+									<li class="_step_ticg9_7">
+										<span class="_link_ticg9_55">
+											<span class="_iconWrapper_ticg9_65">
+												<span class="_iconUpcoming_ticg9_98"></span>
+											</span>
+											<span class="_textWrapper_ticg9_114 ">
+												<span class="_textUpcoming_ticg9_123">Preferences</span>
+											</span>
+										</span>
+									</li>
+								</ol>
+							</div>
+						</nav>
+					</div>
+					<main class="_mainContent_16w86_21">
+						<section class="_question_16w86_35">
+							<div class="_questionContent_16w86_64">
+								<div>
+									<div>
+										<form class="_form_hgd9e_1" data-testid="patient" novalidate="">
+											<fieldset class="_radioQuestion_hgd9e_26  _container_15n3q_1  _box_cqmdt_1" role="radiogroup" aria-required="true">
+												<legend class="_page-level_cqmdt_95">
+													<h1>Are you the patient?</h1>
+												</legend>
+												<div class="_items_cqmdt_1">
+													<label for="input-patient-0">
+														<input id="input-patient-0" type="radio" value="Self" name="input-patient">
+														<div class="_label_cqmdt_128">
+															<div>Yes</div>
+															<div>I'm the patient</div>
+														</div>
+													</label>
+												</div>
+												<div class="_items_cqmdt_1">
+													<label for="input-patient-1">
+														<input id="input-patient-1" type="radio" value="Other" name="input-patient">
+														<div class="_label_cqmdt_128">
+															<div>No</div>
+															<div>I’m requesting for someone else</div>
+														</div>
+													</label>
+												</div>
+											</fieldset>
+											<div class="_nextButton_hgd9e_22">
+												<button class="_button_16pee_1 _primary_16pee_64 _medium_16pee_52 _fullWidth_16pee_151" type="submit">Next</button>
+											</div>
+										</form>
+									</div>
+								</div>
+							</div>
+						</section>
+					</main>
+					<aside class="_sidebar_16w86_27"></aside>
+					<footer class="_footer_16w86_31"></footer>
+				</div>
+			</div>
+		</div>
+		<div>
+			<div class="grecaptcha-badge" data-style="bottomright">
+				<div class="grecaptcha-logo">
+					<iframe title="reCAPTCHA" width="256" height="60" role="presentation" name="a-l99l5vbfefda" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="https://www.google.com/recaptcha/enterprise/anchor?ar=1&amp;k=6LcFfvYrAAAAAI_XhOUjmjRohq9AKaXMyiwPgSa5&amp;co=aHR0cHM6Ly9vbmxpbmVzZXJ2aWNlcy5tYXlvY2xpbmljLm9yZzo0NDM.&amp;hl=en&amp;v=iIMlVqyIGPIhVKfa-y7tyNNN&amp;size=invisible&amp;anchor-ms=20000&amp;execute-ms=30000&amp;ovv=CADq00gF&amp;cb=ot2hm9i09218"></iframe>
+				</div>
+				<div class="grecaptcha-error"></div>
+				<textarea id="g-recaptcha-response-100000" name="g-recaptcha-response" class="g-recaptcha-response"></textarea>
+			</div>
+			<iframe></iframe>
+		</div>
+		<div id="transcend-consent-manager" lang="en" dir="ltr"></div>
+</body></html>

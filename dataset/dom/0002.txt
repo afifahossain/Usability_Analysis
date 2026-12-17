@@ -1,0 +1,2279 @@
+<html id="newsScTemplate_1-0" class="comp newsScTemplate structuredContentTemplate html mntl-html no-touchevents is-window-loaded" data-finance-resource-version="4.464.0" data-ab="99,99,99,99,99,99,99,99,99,99,99,99,99,99,99,99,99,87,99,99,80,99,99,99,99,99,99,99,99,99,85" data-mm-transactional-resource-version="4.1.12" data-mm-ads-resource-version="2.3.157" data-ddm-standard-video="true" data-mm-video-resource-version="4.0.57" data-mantle-resource-version="4.3.577" data-mm-digital-issues-resource-version="4.0.64" lang="en" data-tracking-container="true" data-resource-version="4.464.0"><!--
+<globe-environment environment="k8s-prod" application="finance" dataCenter="us-east-1"/>
+--><head class="loc head">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>5 Things Investors Need to Know About Monday’s Markets</title>
+		<meta name="description" content="Tech shares bounced Friday after a rough Thursday session, but what’s next is less clear today based on futures action and premarket trading." itemprop="description">
+		<!-- Pinterest Pins -->
+		<!-- Facebook Open Graph Tags -->
+		<meta property="og:title" content="5 Things Investors Need to Know About Monday’s Markets">
+		<meta property="og:description" content="Tech shares bounced Friday after a rough Thursday session, but what’s next is less clear today based on futures action and premarket trading.">
+		<!-- Twitter Cards -->
+		<!-- reset rel to stylesheet for no-script -->
+		<noscript>
+		</noscript>
+	</head>
+	<body>
+		<iframe name="__gppLocator" title="GPP Locator"></iframe>
+		<iframe name="__tcfapiLocator" title="TCF Locator"></iframe>
+		<!-- resourcesvgftl -->
+		<svg class="mntl-svg-resource is-hidden">
+			<defs>
+				<symbol id="icon-menu">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+					</svg>
+				</symbol>
+				<symbol id="icon-close">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+					</svg>
+				</symbol>
+				<symbol id="icon-logo">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 574.04 89.64">
+						<circle cx="37.81" cy="16.42" r="5.09" fill="#f64e00"></circle>
+					</svg>
+				</symbol>
+				<symbol id="icon-caret_down">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+					</svg>
+				</symbol>
+				<symbol id="icon-account">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+					</svg>
+				</symbol>
+				<symbol id="icon-search">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+					</svg>
+				</symbol>
+				<symbol id="icon-error">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+					</svg>
+				</symbol>
+				<symbol id="icon-chevron">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+					</svg>
+				</symbol>
+				<symbol id="icon-arrow-left">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+					</svg>
+				</symbol>
+				<symbol id="icon-facebook">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+					</svg>
+				</symbol>
+				<symbol id="icon-instagram">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+					</svg>
+				</symbol>
+				<symbol id="icon-x">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+						<g clip-path="url(#x-a)">
+						</g>
+						<defs>
+							<clipPath id="x-a">
+							</clipPath>
+						</defs>
+					</svg>
+				</symbol>
+				<symbol id="icon-pinterest">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+					</svg>
+				</symbol>
+				<symbol id="icon-youtube">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+					</svg>
+				</symbol>
+				<symbol id="icon-tiktok">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+					</svg>
+				</symbol>
+				<symbol id="icon-flipboard">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+					</svg>
+				</symbol>
+				<symbol id="icon-googleprofile">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+					</svg>
+				</symbol>
+				<symbol id="icon-threads">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+					</svg>
+				</symbol>
+				<symbol id="icon-whatsapp">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+					</svg>
+				</symbol>
+				<symbol id="icon-linkedin">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+					</svg>
+				</symbol>
+				<symbol id="icon-snapchat">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+					</svg>
+				</symbol>
+				<symbol id="icon-bluesky">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+					</svg>
+				</symbol>
+				<symbol id="close-icon">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24.81 24.61">
+					</svg>
+				</symbol>
+				<symbol id="icon-logo-inverted">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 301 52">
+					</svg>
+				</symbol>
+				<symbol id="icon-privacy-options">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 14">
+						​</svg>
+				</symbol>
+				<symbol id="mntl-dotdash-universal-nav__logo">
+					<svg xmlns="http://www.w3.org/2000/svg" id="people-inc-logo-Layer_1" version="1.1" viewBox="0 0 720 160.56">
+						<defs>
+						</defs>
+					</svg>
+				</symbol>
+				<symbol id="trending-icon">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="2 6 24 24">
+					</svg>
+				</symbol>
+				<symbol id="jw-player-cc">
+					<svg xmlns="http://www.w3.org/2000/svg" focusable="false" viewBox="0 0 240 240">
+					</svg>
+				</symbol>
+				<symbol id="icon-drawer-arrow">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32.42 19.04">
+					</svg>
+				</symbol>
+				<symbol id="reviewer-icon">
+					<svg viewBox="0 0 153.4 122.3">
+					</svg>
+				</symbol>
+				<symbol id="finance-reviewer-icon">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 102 102">
+					</svg>
+				</symbol>
+				<symbol id="icon-google">
+					<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 16 16">
+					</svg>
+				</symbol>
+				<symbol id="icon-info-outline">
+					<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 16 16">
+					</svg>
+				</symbol>
+				<symbol id="icon-section-title">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+					</svg>
+				</symbol>
+			</defs>
+		</svg>
+		<!-- done svg resources --> 
+		<!-- Google Tag Manager (Testing) -->
+		<!-- End Google Tag Manager -->
+		<header id="header_1-0" class="comp header mntl-header mntl-header--scroll-header" role="banner" data-collapsible="true" data-tracking-container="true">
+			<a href="#main" rel="nocaes" class="mntl-skip-to-content mntl-text-link " id="mntl-skip-to-content_1-0" data-tracking-container="true">
+				<span class="link__wrapper">Skip to content</span>
+			</a>
+			<div class="mntl-header__menu-top">
+				<div class="mntl-header__menu-button-container">
+					<button class="mntl-header__menu-button" aria-label="Main menu for Investopedia">
+						<div class="mntl-header__menu-button-inner">
+							<svg class="icon icon-menu mntl-header__menu-icon">
+								<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-menu" href="#icon-menu"></use>
+							</svg>
+							<svg class="icon icon-close mntl-header__close-icon">
+								<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-close" href="#icon-close"></use>
+							</svg>
+							<div>
+							</div>
+						</div>
+					</button>
+				</div>
+				<div class="mntl-header__logo-wrapper">
+					<a href="/" rel="home nocaes" id="header-logo_1-0" aria-label="Visit Investopedia's homepage">
+						<div class="is-screenreader-only">Investopedia</div>
+						<svg class="icon icon-logo ">
+							<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-logo" href="#icon-logo"></use>
+						</svg>
+					</a>
+				</div>
+				<nav id="mntl-header-nav_1-0" class="comp mntl-header-nav" role="navigation" aria-label="Header">
+					<div class="mntl-header-nav__list-wrapper">
+						<ul class="mntl-header-nav__list">
+							<li class="mntl-header-nav__list-item">
+								<a href="https://www.investopedia.com/news-4427706" rel="nocaes">
+									News
+								</a>
+								<ul class="mntl-header-nav__sublist">
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/markets-news-4427704" rel="nocaes">
+											Markets
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/company-news-4427705" rel="nocaes">
+											Companies
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/earnings-reports-5218419" rel="nocaes">
+											Earnings
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/certificates-deposit-news-7111770" rel="nocaes">
+											CD Rates
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/mortgage-rates-5184598" rel="nocaes">
+											Mortgage Rates
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/economic-news-5218422" rel="nocaes">
+											Economy
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/political-news-4689737" rel="nocaes">
+											Government
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/cryptocurrency-news-5114163" rel="nocaes">
+											Crypto
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/live-markets-news-11713202" rel="nocaes">
+											Live Markets News
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/personal-finance-news-5114159" rel="nocaes">
+											Personal Finance
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item text-label-300 view-all">
+										<a href="https://www.investopedia.com/news-4427706" rel="nocaes">
+											View All
+										</a>
+									</li>
+								</ul>
+							</li>
+							<li class="mntl-header-nav__list-item">
+								<a href="https://www.investopedia.com/investing-4427685" rel="nocaes">
+									Investing
+								</a>
+								<ul class="mntl-header-nav__sublist">
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/stocks-4427785" rel="nocaes">
+											Stocks
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/cryptocurrency-4427699" rel="nocaes">
+											Cryptocurrency
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/bonds-4689778" rel="nocaes">
+											Bonds
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/etfs-4427784" rel="nocaes">
+											ETFs
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/options-and-derivatives-trading-4689663" rel="nocaes">
+											Options and Derivatives
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/commodities-4427780" rel="nocaes">
+											Commodities
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/trading-4427765" rel="nocaes">
+											Trading
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/financial-technology-and-automated-investing-4689759" rel="nocaes">
+											Automated Investing
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/brokers-4689772" rel="nocaes">
+											Brokers
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/fundamental-analysis-4689757" rel="nocaes">
+											Fundamental Analysis
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item text-label-300 view-all">
+										<a href="https://www.investopedia.com/investing-4427685" rel="nocaes">
+											View All
+										</a>
+									</li>
+								</ul>
+							</li>
+							<li class="mntl-header-nav__list-item">
+								<a href="https://www.investopedia.com/simulator/?inv_to_sim=global_nav" rel="nocaes">
+									Simulator
+								</a>
+								<ul class="mntl-header-nav__sublist">
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/simulator/portfolio" rel="nocaes">
+											Login / Portfolio
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/simulator/trade/stocks" rel="nocaes">
+											Trade
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/simulator/research" rel="nocaes">
+											Research
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/simulator/games/my-games" rel="nocaes">
+											My Games
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/simulator/games" rel="nocaes">
+											Leaderboard
+										</a>
+									</li>
+								</ul>
+							</li>
+							<li class="mntl-header-nav__list-item">
+								<a href="https://www.investopedia.com/banking-4427754" rel="nocaes">
+									Banking
+								</a>
+								<ul class="mntl-header-nav__sublist">
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/savings-accounts-4689728" rel="nocaes">
+											Savings Accounts
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/certificate-of-deposits-4689733" rel="nocaes">
+											Certificates of Deposit (CDs)
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/money-market-account-4689730" rel="nocaes">
+											Money Market Accounts
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/checking-accounts-4689732" rel="nocaes">
+											Checking Accounts
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item text-label-300 view-all">
+										<a href="https://www.investopedia.com/banking-4427754" rel="nocaes">
+											View All
+										</a>
+									</li>
+								</ul>
+							</li>
+							<li class="mntl-header-nav__list-item">
+								<a href="https://www.investopedia.com/personal-finance-4427760" rel="nocaes">
+									Personal Finance
+								</a>
+								<ul class="mntl-header-nav__sublist">
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/homeownership-is-the-top-obstacle-to-the-american-dream-for-many-11797756" rel="nocaes">
+											American Dream
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/retirement-planning-4689695" rel="nocaes">
+											Retirement
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/student-loans-4689727" rel="nocaes">
+											Student Loans
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/personal-loans-4689729" rel="nocaes">
+											Personal Loans
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/budgeting-and-savings-4427755" rel="nocaes">
+											Budgeting and Saving
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/mortgage-4689703" rel="nocaes">
+											Mortgages
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/credit-and-debt-4689724" rel="nocaes">
+											Credit and Debt
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/taxes-4427724" rel="nocaes">
+											Taxes
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/insurance-4427716" rel="nocaes">
+											Insurance
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/financial-literacy-resource-center-7151950" rel="nocaes">
+											Financial Literacy
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item text-label-300 view-all">
+										<a href="https://www.investopedia.com/personal-finance-4427760" rel="nocaes">
+											View All
+										</a>
+									</li>
+								</ul>
+							</li>
+							<li class="mntl-header-nav__list-item">
+								<a href="https://www.investopedia.com/economy-4689801" rel="nocaes">
+									Economy
+								</a>
+								<ul class="mntl-header-nav__sublist">
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/government-and-policy-4689793" rel="nocaes">
+											Government and Policy
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/monetary-policy-4689792" rel="nocaes">
+											Monetary Policy
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/fiscal-policy-4689796" rel="nocaes">
+											Fiscal Policy
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/economics-4689800" rel="nocaes">
+											Economics
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item text-label-300 view-all">
+										<a href="https://www.investopedia.com/economy-4689801" rel="nocaes">
+											View All
+										</a>
+									</li>
+								</ul>
+							</li>
+							<li class="mntl-header-nav__list-item">
+								<a href="https://www.investopedia.com/financial-product-reviews-7110783" rel="nocaes">
+									Reviews
+								</a>
+								<ul class="mntl-header-nav__sublist">
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/best-online-brokers-4587872" rel="nocaes">
+											Best Online Brokers
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/best-crypto-exchanges-5071855" rel="nocaes">
+											Best Crypto Exchanges
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/best-high-yield-savings-accounts-4770633" rel="nocaes">
+											Best Savings Rates
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/best-cd-rates-4770214" rel="nocaes">
+											Best CD Rates
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/the-best-life-insurance-companies-8763666" rel="nocaes">
+											Best Life Insurance
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/mortgage-rates-5094943" rel="nocaes">
+											Best Mortgage Rates
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/the-best-robo-advisors-8764849" rel="nocaes">
+											Best Robo-Advisors
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/the-best-personal-loans-8761582" rel="nocaes">
+											Best Personal Loans
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item">
+										<a href="https://www.investopedia.com/the-best-debt-relief-companies-8763179" rel="nocaes">
+											Best Debt Relief Companies
+										</a>
+									</li>
+									<li class="mntl-header-nav__sublist-item text-label-300 view-all">
+										<a href="https://www.investopedia.com/financial-product-reviews-7110783" rel="nocaes">
+											View All
+										</a>
+									</li>
+								</ul>
+							</li>
+						</ul>
+					</div>
+				</nav>
+				<div id="mntl-utility-nav_1-0" class="comp mntl-utility-nav">
+					<a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12142026-12377605" rel="nocaes" class="header-nav__live-button live-coverage-button mntl-text-link header__nav-button" id="header-nav__live-button_1-0" data-tracking-container="true">
+						<div id="live-coverage-button__icon_1-0" class="comp live-coverage-button__icon live-coverage-icon mntl-block">
+							<div id="live-coverage-icon__dot_1-0" class="comp live-coverage-icon__dot mntl-block"></div>
+							<div id="live-coverage-icon__pulse_1-0" class="comp live-coverage-icon__pulse mntl-block"></div>
+						</div>
+						<div id="live-coverage-button__text_1-0" class="comp live-coverage-button__text mntl-text-block">Live</div>
+					</a>
+					<ul class="mntl-utility-nav__list text-utility-200">
+						<li class="loc search-bar mntl-utility-nav__search mntl-utility-nav__partial-menu-item">
+							<div id="mntl-search-form_1-0" class="comp mntl-search-form text-utility-300" data-tracking-container="true">
+								<button class="mntl-search-form__icon-button" aria-label="Search">
+									<svg class="icon icon-search ">
+										<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-search" href="#icon-search"></use>
+									</svg>
+								</button>
+								<form class="mntl-search-form__form" role="search" action="/search" method="get">
+									<div class="mntl-search-form__input-group input-group">
+										<label for="mntl-search-form__search-input" class="mntl-search-form__label text-utility-300-prominent">Search</label>
+										<input type="text" name="q" id="mntl-search-form__search-input" class="mntl-search-form__input" placeholder="What are you looking for?" required="required" value="" autocomplete="off">
+										<button class="mntl-search-form__button text-label-300 button--contained-standard-square" aria-label="Click to search">
+											<svg class="icon icon-search ">
+												<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-search" href="#icon-search"></use>
+											</svg>
+										</button>
+										<button class="mntl-search-form__close-button" aria-label="Close search bar">
+											<svg class="icon icon-close ">
+												<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-close" href="#icon-close"></use>
+											</svg>
+										</button>
+									</div>
+								</form>
+								<div class="loc validation-message mntl-search-form__validation">
+									<div id="mntl-search-form__validation-message_1-0" class="comp mntl-search-form__validation-message mntl-message-banner--error mntl-message-banner is-hidden mntl-message-banner--error" data-close-class="is-hidden" role="alert">
+										<svg class="icon icon-error mntl-message-banner__prefix-icon mntl-message-banner__icon ">
+											<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-error" href="#icon-error"></use>
+										</svg>
+										<span class="text-utility-300-prominent mntl-message-banner__text ">
+											Please fill out this field.
+										</span>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="mntl-utility-nav__signin mntl-utility-nav__signin--login mntl-utility-nav__full-menu-item">
+							<a href="/authentication/login?regSource=aupcfo&amp;relativeRedirectUrl=%2F5-things-to-know-stock-market-december-14-2026-12368312" rel="noopener nofollow nocaes" data-tracking-category="Header" data-tracking-subcategory="Authentication" id="login" data-tracking-subtype="Log In" class="mntl-utility-nav__sublist-link" data-tracking-container="true">
+								<svg class="icon icon-account ">
+									<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-account" href="#icon-account"></use>
+								</svg>
+								<span class="mntl-utility-nav__sublist-link-text">
+									Log In
+								</span>
+							</a>
+						</li>
+						<li class="mntl-utility-nav__account mntl-utility-nav__full-menu-item mntl-utility-nav__list-item state-sign-out">
+							<button class="mntl-utility-nav__title text-utility-200" aria-label="My Account Button">
+								<svg class="icon icon-account ">
+									<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-account" href="#icon-account"></use>
+								</svg>
+								<span class="mntl-utility-nav__title-text">My Account</span>
+								<svg class="icon icon-caret_down ">
+									<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-caret_down" href="#icon-caret_down"></use>
+								</svg>
+							</button>
+							<div class="mntl-utility-nav__sublist-container">
+								<ul class="mntl-utility-nav__link-list">
+									<li class="mntl-utility-nav__sublist-list-item ">
+										<form method="POST" action="/authentication/logout?relativeRedirectUrl=%2F5-things-to-know-stock-market-december-14-2026-12368312" class="mntl-auth-form">
+											<input type="hidden" name="CSRFToken" value="7876c785b80541ca32001277a4b4f366">
+											<button type="submit" class="mntl-auth-form__button mntl-utility-nav__sublist-link ">Log Out</button>
+										</form>
+									</li>
+								</ul>
+							</div>
+						</li>
+						<li class="loc newsletter-link-wrapper mntl-utility-nav__newsletter mntl-utility-nav__full-menu-item">
+							<a href="#" rel="nocaes" data-tracking-metadata-location="header" data-a11y-dialog-show="newsletter-dialog-header" role="button" data-tracking-subtype="Signup CTA" data-tracking-target-url="null" data-tracking-metadata-auth="false" id="mntl-newsletter-dialog--header-link_1-0" class="mntl-newsletter-dialog--header-link dialog-link mntl-text-link " data-tracking-category="Newsletters" data-tracking-container="true">
+								<span class="link__wrapper">Newsletters</span>
+							</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<div class="mntl-header__nav-panel">
+				<nav id="mntl-fullscreen-nav_1-0" class="comp mntl-fullscreen-nav " role="navigation" data-tracking-container="true" aria-label="Header">
+					<div id="mntl-fullscreen-nav__search_1-0" class="comp mntl-fullscreen-nav__search mntl-search-form text-utility-300" data-tracking-container="true">
+						<form class="mntl-fullscreen-nav__search__form" role="search" action="/search" method="get">
+							<div class="mntl-search-form__input-group input-group">
+								<label for="mntl-fullscreen-nav__search__search-input" class="mntl-search-form__label text-utility-300-prominent">Search</label>
+								<input type="text" name="q" id="mntl-fullscreen-nav__search__search-input" class="mntl-search-form__input" placeholder="What are you looking for?" required="required" value="" autocomplete="off">
+								<button class="mntl-search-form__button text-label-300 button--contained-standard-square" aria-label="Click to search">
+									<svg class="icon icon-search ">
+										<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-search" href="#icon-search"></use>
+									</svg>
+								</button>
+							</div>
+						</form>
+						<div class="loc validation-message mntl-search-form__validation">
+							<div id="mntl-search-form__validation-message_2-0" class="comp mntl-search-form__validation-message mntl-message-banner--error mntl-message-banner is-hidden mntl-message-banner--error" data-close-class="is-hidden" role="alert">
+								<svg class="icon icon-error mntl-message-banner__prefix-icon mntl-message-banner__icon ">
+									<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-error" href="#icon-error"></use>
+								</svg>
+								<span class="text-utility-300-prominent mntl-message-banner__text ">
+									Please fill out this field.
+								</span>
+							</div>
+						</div>
+					</div>
+					<ul class="mntl-fullscreen-nav__list">
+						<li class="mntl-fullscreen-nav__list-item">
+							<a href="https://www.investopedia.com/news-4427706" rel="nocaes" aria-controls="mntl-fullscreen-nav__sublist-news-mntl-fullscreen-nav" aria-expanded="false" class="mntl-fullscreen-nav__title text-label-300">
+								News
+								<svg class="icon icon-chevron ">
+									<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-chevron" href="#icon-chevron"></use>
+								</svg>
+							</a>
+							<div class="mntl-fullscreen-nav__sublist-container" id="mntl-fullscreen-nav__sublist-news-mntl-fullscreen-nav">
+								<div class="mntl-fullscreen-nav__sublist-header">
+									<button class="mntl-fullscreen-nav__sublist-back-button" role="button" aria-label="Back to main menu">
+										<svg class="icon icon-arrow-left ">
+											<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-arrow-left" href="#icon-arrow-left"></use>
+										</svg>
+									</button>
+									<span class="mntl-fullscreen-nav__sublist-header-text text-title-200">News</span>
+								</div>
+								<ul class="mntl-fullscreen-nav__sublist">
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/markets-news-4427704" rel="nocaes">
+											Markets
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/company-news-4427705" rel="nocaes">
+											Companies
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/earnings-reports-5218419" rel="nocaes">
+											Earnings
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/certificates-deposit-news-7111770" rel="nocaes">
+											CD Rates
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/mortgage-rates-5184598" rel="nocaes">
+											Mortgage Rates
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/economic-news-5218422" rel="nocaes">
+											Economy
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/political-news-4689737" rel="nocaes">
+											Government
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/cryptocurrency-news-5114163" rel="nocaes">
+											Crypto
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/live-markets-news-11713202" rel="nocaes">
+											Live Markets News
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/personal-finance-news-5114159" rel="nocaes">
+											Personal Finance
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-label-300">
+										<a href="https://www.investopedia.com/news-4427706" rel="nocaes">
+											View All
+										</a>
+									</li>
+								</ul>
+							</div>
+						</li>
+						<li class="mntl-fullscreen-nav__list-item">
+							<a href="https://www.investopedia.com/investing-4427685" rel="nocaes" aria-controls="mntl-fullscreen-nav__sublist-investing-mntl-fullscreen-nav" aria-expanded="false" class="mntl-fullscreen-nav__title text-label-300">
+								Investing
+								<svg class="icon icon-chevron ">
+									<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-chevron" href="#icon-chevron"></use>
+								</svg>
+							</a>
+							<div class="mntl-fullscreen-nav__sublist-container" id="mntl-fullscreen-nav__sublist-investing-mntl-fullscreen-nav">
+								<div class="mntl-fullscreen-nav__sublist-header">
+									<button class="mntl-fullscreen-nav__sublist-back-button" role="button" aria-label="Back to main menu">
+										<svg class="icon icon-arrow-left ">
+											<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-arrow-left" href="#icon-arrow-left"></use>
+										</svg>
+									</button>
+									<span class="mntl-fullscreen-nav__sublist-header-text text-title-200">Investing</span>
+								</div>
+								<ul class="mntl-fullscreen-nav__sublist">
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/stocks-4427785" rel="nocaes">
+											Stocks
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/cryptocurrency-4427699" rel="nocaes">
+											Cryptocurrency
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/bonds-4689778" rel="nocaes">
+											Bonds
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/etfs-4427784" rel="nocaes">
+											ETFs
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/options-and-derivatives-trading-4689663" rel="nocaes">
+											Options and Derivatives
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/commodities-4427780" rel="nocaes">
+											Commodities
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/trading-4427765" rel="nocaes">
+											Trading
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/financial-technology-and-automated-investing-4689759" rel="nocaes">
+											Automated Investing
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/brokers-4689772" rel="nocaes">
+											Brokers
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/fundamental-analysis-4689757" rel="nocaes">
+											Fundamental Analysis
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-label-300">
+										<a href="https://www.investopedia.com/investing-4427685" rel="nocaes">
+											View All
+										</a>
+									</li>
+								</ul>
+							</div>
+						</li>
+						<li class="mntl-fullscreen-nav__list-item">
+							<a href="https://www.investopedia.com/simulator/?inv_to_sim=global_nav" rel="nocaes" aria-controls="mntl-fullscreen-nav__sublist-simulator-mntl-fullscreen-nav" aria-expanded="false" class="mntl-fullscreen-nav__title text-label-300">
+								Simulator
+								<svg class="icon icon-chevron ">
+									<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-chevron" href="#icon-chevron"></use>
+								</svg>
+							</a>
+							<div class="mntl-fullscreen-nav__sublist-container" id="mntl-fullscreen-nav__sublist-simulator-mntl-fullscreen-nav">
+								<div class="mntl-fullscreen-nav__sublist-header">
+									<button class="mntl-fullscreen-nav__sublist-back-button" role="button" aria-label="Back to main menu">
+										<svg class="icon icon-arrow-left ">
+											<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-arrow-left" href="#icon-arrow-left"></use>
+										</svg>
+									</button>
+									<span class="mntl-fullscreen-nav__sublist-header-text text-title-200">Simulator</span>
+								</div>
+								<ul class="mntl-fullscreen-nav__sublist">
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/simulator/portfolio" rel="nocaes">
+											Login / Portfolio
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/simulator/trade/stocks" rel="nocaes">
+											Trade
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/simulator/research" rel="nocaes">
+											Research
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/simulator/games/my-games" rel="nocaes">
+											My Games
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/simulator/games" rel="nocaes">
+											Leaderboard
+										</a>
+									</li>
+								</ul>
+							</div>
+						</li>
+						<li class="mntl-fullscreen-nav__list-item">
+							<a href="https://www.investopedia.com/banking-4427754" rel="nocaes" aria-controls="mntl-fullscreen-nav__sublist-banking-mntl-fullscreen-nav" aria-expanded="false" class="mntl-fullscreen-nav__title text-label-300">
+								Banking
+								<svg class="icon icon-chevron ">
+									<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-chevron" href="#icon-chevron"></use>
+								</svg>
+							</a>
+							<div class="mntl-fullscreen-nav__sublist-container" id="mntl-fullscreen-nav__sublist-banking-mntl-fullscreen-nav">
+								<div class="mntl-fullscreen-nav__sublist-header">
+									<button class="mntl-fullscreen-nav__sublist-back-button" role="button" aria-label="Back to main menu">
+										<svg class="icon icon-arrow-left ">
+											<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-arrow-left" href="#icon-arrow-left"></use>
+										</svg>
+									</button>
+									<span class="mntl-fullscreen-nav__sublist-header-text text-title-200">Banking</span>
+								</div>
+								<ul class="mntl-fullscreen-nav__sublist">
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/savings-accounts-4689728" rel="nocaes">
+											Savings Accounts
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/certificate-of-deposits-4689733" rel="nocaes">
+											Certificates of Deposit (CDs)
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/money-market-account-4689730" rel="nocaes">
+											Money Market Accounts
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/checking-accounts-4689732" rel="nocaes">
+											Checking Accounts
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-label-300">
+										<a href="https://www.investopedia.com/banking-4427754" rel="nocaes">
+											View All
+										</a>
+									</li>
+								</ul>
+							</div>
+						</li>
+						<li class="mntl-fullscreen-nav__list-item">
+							<a href="https://www.investopedia.com/personal-finance-4427760" rel="nocaes" aria-controls="mntl-fullscreen-nav__sublist-personal-finance-mntl-fullscreen-nav" aria-expanded="false" class="mntl-fullscreen-nav__title text-label-300">
+								Personal Finance
+								<svg class="icon icon-chevron ">
+									<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-chevron" href="#icon-chevron"></use>
+								</svg>
+							</a>
+							<div class="mntl-fullscreen-nav__sublist-container" id="mntl-fullscreen-nav__sublist-personal-finance-mntl-fullscreen-nav">
+								<div class="mntl-fullscreen-nav__sublist-header">
+									<button class="mntl-fullscreen-nav__sublist-back-button" role="button" aria-label="Back to main menu">
+										<svg class="icon icon-arrow-left ">
+											<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-arrow-left" href="#icon-arrow-left"></use>
+										</svg>
+									</button>
+									<span class="mntl-fullscreen-nav__sublist-header-text text-title-200">Personal Finance</span>
+								</div>
+								<ul class="mntl-fullscreen-nav__sublist">
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/homeownership-is-the-top-obstacle-to-the-american-dream-for-many-11797756" rel="nocaes">
+											American Dream
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/retirement-planning-4689695" rel="nocaes">
+											Retirement
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/student-loans-4689727" rel="nocaes">
+											Student Loans
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/personal-loans-4689729" rel="nocaes">
+											Personal Loans
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/budgeting-and-savings-4427755" rel="nocaes">
+											Budgeting and Saving
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/mortgage-4689703" rel="nocaes">
+											Mortgages
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/credit-and-debt-4689724" rel="nocaes">
+											Credit and Debt
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/taxes-4427724" rel="nocaes">
+											Taxes
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/insurance-4427716" rel="nocaes">
+											Insurance
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/financial-literacy-resource-center-7151950" rel="nocaes">
+											Financial Literacy
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-label-300">
+										<a href="https://www.investopedia.com/personal-finance-4427760" rel="nocaes">
+											View All
+										</a>
+									</li>
+								</ul>
+							</div>
+						</li>
+						<li class="mntl-fullscreen-nav__list-item">
+							<a href="https://www.investopedia.com/economy-4689801" rel="nocaes" aria-controls="mntl-fullscreen-nav__sublist-economy-mntl-fullscreen-nav" aria-expanded="false" class="mntl-fullscreen-nav__title text-label-300">
+								Economy
+								<svg class="icon icon-chevron ">
+									<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-chevron" href="#icon-chevron"></use>
+								</svg>
+							</a>
+							<div class="mntl-fullscreen-nav__sublist-container" id="mntl-fullscreen-nav__sublist-economy-mntl-fullscreen-nav">
+								<div class="mntl-fullscreen-nav__sublist-header">
+									<button class="mntl-fullscreen-nav__sublist-back-button" role="button" aria-label="Back to main menu">
+										<svg class="icon icon-arrow-left ">
+											<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-arrow-left" href="#icon-arrow-left"></use>
+										</svg>
+									</button>
+									<span class="mntl-fullscreen-nav__sublist-header-text text-title-200">Economy</span>
+								</div>
+								<ul class="mntl-fullscreen-nav__sublist">
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/government-and-policy-4689793" rel="nocaes">
+											Government and Policy
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/monetary-policy-4689792" rel="nocaes">
+											Monetary Policy
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/fiscal-policy-4689796" rel="nocaes">
+											Fiscal Policy
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/economics-4689800" rel="nocaes">
+											Economics
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-label-300">
+										<a href="https://www.investopedia.com/economy-4689801" rel="nocaes">
+											View All
+										</a>
+									</li>
+								</ul>
+							</div>
+						</li>
+						<li class="mntl-fullscreen-nav__list-item">
+							<a href="https://www.investopedia.com/financial-product-reviews-7110783" rel="nocaes" aria-controls="mntl-fullscreen-nav__sublist-reviews-mntl-fullscreen-nav" aria-expanded="false" class="mntl-fullscreen-nav__title text-label-300">
+								Reviews
+								<svg class="icon icon-chevron ">
+									<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-chevron" href="#icon-chevron"></use>
+								</svg>
+							</a>
+							<div class="mntl-fullscreen-nav__sublist-container" id="mntl-fullscreen-nav__sublist-reviews-mntl-fullscreen-nav">
+								<div class="mntl-fullscreen-nav__sublist-header">
+									<button class="mntl-fullscreen-nav__sublist-back-button" role="button" aria-label="Back to main menu">
+										<svg class="icon icon-arrow-left ">
+											<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-arrow-left" href="#icon-arrow-left"></use>
+										</svg>
+									</button>
+									<span class="mntl-fullscreen-nav__sublist-header-text text-title-200">Reviews</span>
+								</div>
+								<ul class="mntl-fullscreen-nav__sublist">
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/best-online-brokers-4587872" rel="nocaes">
+											Best Online Brokers
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/best-crypto-exchanges-5071855" rel="nocaes">
+											Best Crypto Exchanges
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/high-yield-savings-accounts-4770633" rel="nocaes">
+											Best Savings Rates
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/best-cd-rates-4770214" rel="nocaes">
+											Best CD Rates
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/the-best-life-insurance-companies-8763666" rel="nocaes">
+											Best Life Insurance
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/mortgage-rates-5094943" rel="nocaes">
+											Best Mortgage Rates
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/the-best-robo-advisors-8764849" rel="nocaes">
+											Best Robo-Advisors
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/the-best-personal-loans-8761582" rel="nocaes">
+											Best Personal Loans
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-utility-200">
+										<a href="https://www.investopedia.com/the-best-debt-relief-companies-8763179" rel="nocaes">
+											Best Debt Relief Companies
+										</a>
+									</li>
+									<li class="mntl-fullscreen-nav__sublist-item text-label-300">
+										<a href="https://www.investopedia.com/financial-product-reviews-7110783" rel="nocaes">
+											View All
+										</a>
+									</li>
+								</ul>
+							</div>
+						</li>
+					</ul>
+					<div id="mntl-fullscreen-nav__utility-nav_1-0" class="comp mntl-fullscreen-nav__utility-nav mntl-utility-nav">
+						<ul class="mntl-utility-nav__list text-utility-200">
+							<li class="mntl-utility-nav__signin mntl-utility-nav__signin--login mntl-utility-nav__full-menu-item">
+								<a href="/authentication/login?regSource=aupcfo&amp;relativeRedirectUrl=%2F5-things-to-know-stock-market-december-14-2026-12368312" rel="noopener nofollow nocaes" data-tracking-category="Header" data-tracking-subcategory="Authentication" id="login" data-tracking-subtype="Log In" class="mntl-utility-nav__sublist-link" data-tracking-container="true">
+									<svg class="icon icon-account ">
+										<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-account" href="#icon-account"></use>
+									</svg>
+									<span class="mntl-utility-nav__sublist-link-text">
+										Log In
+									</span>
+								</a>
+							</li>
+							<li class="mntl-utility-nav__account mntl-utility-nav__full-menu-item mntl-utility-nav__list-item state-sign-out">
+								<button class="mntl-utility-nav__title text-utility-200" aria-label="My Account Button">
+									<svg class="icon icon-account ">
+										<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-account" href="#icon-account"></use>
+									</svg>
+									<span class="mntl-utility-nav__title-text">My Account</span>
+									<svg class="icon icon-chevron ">
+										<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-chevron" href="#icon-chevron"></use>
+									</svg>
+								</button>
+								<div class="mntl-utility-nav__sublist-container">
+									<div class="mntl-utility-nav__sublist-header">
+										<button class="mntl-utility-nav__sublist-back-button" role="button" aria-label="Back to main menu">
+											<svg class="icon icon-arrow-left ">
+												<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-arrow-left" href="#icon-arrow-left"></use>
+											</svg>
+										</button>
+										<span class="text-title-200">My Account</span>
+									</div>
+									<ul class="mntl-utility-nav__link-list">
+										<li class="mntl-utility-nav__sublist-list-item ">
+											<form method="POST" action="/authentication/logout?relativeRedirectUrl=%2F5-things-to-know-stock-market-december-14-2026-12368312" class="mntl-auth-form">
+												<input type="hidden" name="CSRFToken" value="7876c785b80541ca32001277a4b4f366">
+												<button type="submit" class="mntl-auth-form__button mntl-utility-nav__sublist-link ">Log Out</button>
+											</form>
+										</li>
+									</ul>
+								</div>
+							</li>
+							<li class="loc newsletter-link-wrapper mntl-utility-nav__newsletter mntl-utility-nav__full-menu-item">
+								<a href="#" rel="nocaes" data-tracking-metadata-location="header" data-a11y-dialog-show="newsletter-dialog-header" role="button" data-tracking-subtype="Signup CTA" data-tracking-target-url="null" data-tracking-metadata-auth="false" id="mntl-newsletter-dialog--header-link_2-0" class="mntl-newsletter-dialog--header-link dialog-link mntl-text-link " data-tracking-category="Newsletters" data-tracking-container="true">
+									<span class="link__wrapper">Newsletters</span>
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div id="mntl-fullscreen-nav__social-nav_1-0" class="comp mntl-fullscreen-nav__social-nav mntl-social-nav" data-tracking-container="true">
+						<div class="social-nav__title">Follow Us</div>
+						<ul class="social-nav__list">
+							<li class="social-nav__item social-nav__item--facebook">
+								<a href="https://www.facebook.com/Investopedia/" target="_blank" rel="noopener nocaes" class="social-nav__link social-nav__link--facebook" aria-label="Facebook">
+									<svg class="icon icon-facebook social-nav__icon">
+										<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-facebook" href="#icon-facebook"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="social-nav__item social-nav__item--instagram">
+								<a href="https://www.instagram.com/investopedia" target="_blank" rel="noopener nocaes" class="social-nav__link social-nav__link--instagram" aria-label="Instagram">
+									<svg class="icon icon-instagram social-nav__icon">
+										<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-instagram" href="#icon-instagram"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="social-nav__item social-nav__item--youtube">
+								<a href="https://www.youtube.com/investopedia" target="_blank" rel="noopener nocaes" class="social-nav__link social-nav__link--youtube" aria-label="YouTube">
+									<svg class="icon icon-youtube social-nav__icon">
+										<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-youtube" href="#icon-youtube"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="social-nav__item social-nav__item--tiktok">
+								<a href="https://www.tiktok.com/@investopedia" target="_blank" rel="noopener nocaes" class="social-nav__link social-nav__link--tiktok" aria-label="TikTok">
+									<svg class="icon icon-tiktok social-nav__icon">
+										<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-tiktok" href="#icon-tiktok"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="social-nav__item social-nav__item--googleprofile">
+								<a href="https://profile.google.com/@investopedia" target="_blank" rel="noopener nocaes" class="social-nav__link social-nav__link--googleprofile" aria-label="Google profile">
+									<svg class="icon icon-googleprofile social-nav__icon">
+										<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-googleprofile" href="#icon-googleprofile"></use>
+									</svg>
+								</a>
+							</li>
+							<li class="social-nav__item social-nav__item--linkedin">
+								<a href="https://www.linkedin.com/company/investopedia-ulc" target="_blank" rel="noopener nocaes" class="social-nav__link social-nav__link--linkedin" aria-label="LinkedIn">
+									<svg class="icon icon-linkedin social-nav__icon">
+										<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-linkedin" href="#icon-linkedin"></use>
+									</svg>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</nav>
+			</div>
+			<div id="mntl-scroll-progress-bar_1-0" class="comp mntl-scroll-progress-bar">
+				<div class="mntl-scroll-progress-bar-fill"></div>
+			</div>
+		</header>
+		<div id="finance-site-wide-banner_1-0" class="comp finance-site-wide-banner site-wide-banner mntl-site-wide-notification mntl-notification-banner mntl-block mntl-site-wide-notification--light" data-show-until-dismissed="true">
+			<div id="mntl-site-wide-notification__wrapper_1-0" class="comp mntl-site-wide-notification__wrapper mntl-block">
+				<a href="https://www.amazon.com/Investopedia-Warren-Buffetts-Easy-Investing/dp/1547872454/ref=sr_1_1?crid=3SNM3ADU0OCWH&amp;dib=eyJ2IjoiMSJ9.xjBSOhH-bHVWlnTNhi8CWQ.mWcbeiSxERT9M27p1w1H2AuU75GdlLGxekOMnMa6MQk&amp;dib_tag=se&amp;keywords=9781547872459&amp;qid=1796659188&amp;sprefix=9781547872459%2Caps%2C115&amp;sr=8-1" target="_blank" rel="noopener nofollow nocaes" class="mntl-site-wide-notification__header mntl-text-link " id="mntl-site-wide-notification__header_1-0" data-tracking-container="true">
+					<span class="link__wrapper">Order Our Warren Buffett Tribute Issue</span>
+				</a>
+				<button id="mntl-site-wide-notification__btn-close_1-0" class="comp mntl-site-wide-notification__btn-close mntl-button js-banner-dismiss" aria-label="Close">
+					<svg class="icon close-icon mntl-button__icon ">
+						<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#close-icon" href="#close-icon"></use>
+					</svg>
+				</button>
+			</div>
+		</div>
+		<div id="mm-ads-leaderboard-header_1-0" class="comp mm-ads-leaderboard-header mm-ads-leaderboard-flex-1 mm-ads-flexible-leaderboard mm-ads-flexible-ad mm-ads-gpt-adunit has-right-label leaderboard has-right-label gpt leaderboard ">
+			<div id="leaderboard-flex-1" class="wrapper" data-timed-refresh="30000"></div>
+		</div>
+		<div id="mm-ads-leaderboard-spacer_1-0" class="comp mm-ads-leaderboard-spacer mntl-block js-rollaway-spacer"></div>
+		<main id="main" class="loc main " role="main">
+			<iframe id="height-change-listener" role="none" tabindex="-1" src="about:blank" aria-hidden="true"></iframe>
+			<div id="skip-to-content" class="jump-link"></div>
+			<div id="banner_1-0" class="comp banner mntl-block"></div>
+			<article id="article--sc_1-0" class="comp article--sc article mntl-article mntl-article--three-column sc-ad-container right-rail" data-rail-bp="mntl-bp-md" data-tracking-container="true">
+				<div class="loc article-left-rail">
+					<div id="sticky-toc-wrapper_1-0" class="comp sticky-toc-wrapper mntl-block js-sticky-container">
+						<div id="sticky-toc_1-0" class="comp sticky-toc mntl-sticky-toc mntl-block sticky-toc-widget" data-desktop-bp="70em">
+							<div id="toc-wrapper_1-0" class="comp toc-wrapper mntl-toc mntl-block" data-offset="60" data-tracking-container="true">
+								<div id="mntl-toc__inner_1-0" class="comp mntl-toc__inner mntl-block">
+									<div id="mntl-toc__heading_1-0" class="comp mntl-toc__heading mntl-block js-toc-toggle">
+										<span id="mntl-toc__heading-text_1-0" class="comp mntl-toc__heading-text mntl-text-block">Table of Contents</span>
+										<div id="mntl-toc-toggle_1-0" class="comp mntl-toc-toggle mntl-block">
+											<button id="mntl-toc-toggle__btn_1-0" class="comp mntl-toc-toggle__btn mntl-text-block js-mntl-toc-toggle" data-collapsed-text="Expand" data-expanded-text="Collapse">Expand</button>
+										</div>
+									</div>
+									<div id="mntl-toc__mobile-toggle_1-0" class="comp mntl-toc__mobile-toggle mntl-block js-sticky-toggle is-progress-10">
+										<span id="mntl-toc__heading-text_2-0" class="comp mntl-toc__heading-text mntl-text-block">Table of Contents</span>
+										<svg class="icon icon-drawer-arrow ">
+											<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-drawer-arrow" href="#icon-drawer-arrow"></use>
+										</svg>
+									</div>
+									<ul id="mntl-toc__list_1-0" class="comp mntl-toc__list mntl-toc__list-heading expert-content">
+										<li id="mntl-toc__list-item_1-0" class="comp mntl-toc__list-item mntl-block">
+											<div id="mntl-toc__list-item-heading_1-0" class="comp mntl-toc__list-item-heading mntl-block">
+												<a href="#toc-markets-look-to-open-higher" rel="nocaes" class="mntl-toc__list-item-link mntl-text-link js-mntl-toc-link active" id="mntl-toc__list-item-link_1-0" data-tracking-container="true">
+													<span class="link__wrapper">Markets Look to Open Higher</span>
+												</a>
+											</div>
+										</li>
+										<li id="mntl-toc__list-item_2-0" class="comp mntl-toc__list-item mntl-block">
+											<div id="mntl-toc__list-item-heading_2-0" class="comp mntl-toc__list-item-heading mntl-block">
+												<a href="#toc-tech-stocks-could-cool-after-friday-gains" rel="nocaes" class="mntl-toc__list-item-link mntl-text-link js-mntl-toc-link" id="mntl-toc__list-item-link_2-0" data-tracking-container="true">
+													<span class="link__wrapper">Tech Stocks Could Cool After Friday Gains</span>
+												</a>
+											</div>
+										</li>
+										<li id="mntl-toc__list-item_3-0" class="comp mntl-toc__list-item mntl-block">
+											<div id="mntl-toc__list-item-heading_3-0" class="comp mntl-toc__list-item-heading mntl-block">
+												<a href="#toc-gold-precious-metals-prices-drop" rel="nocaes" class="mntl-toc__list-item-link mntl-text-link js-mntl-toc-link" id="mntl-toc__list-item-link_3-0" data-tracking-container="true">
+													<span class="link__wrapper">Gold, Precious Metals Prices Drop</span>
+												</a>
+											</div>
+										</li>
+										<li id="mntl-toc__list-item_4-0" class="comp mntl-toc__list-item mntl-block">
+											<div id="mntl-toc__list-item-heading_4-0" class="comp mntl-toc__list-item-heading mntl-block">
+												<a href="#toc-treasury-yields-slip-to-start-week" rel="nocaes" class="mntl-toc__list-item-link mntl-text-link js-mntl-toc-link" id="mntl-toc__list-item-link_4-0" data-tracking-container="true">
+													<span class="link__wrapper">Treasury Yields Slip to Start Week</span>
+												</a>
+											</div>
+										</li>
+										<li id="mntl-toc__list-item_5-0" class="comp mntl-toc__list-item mntl-block">
+											<div id="mntl-toc__list-item-heading_5-0" class="comp mntl-toc__list-item-heading mntl-block">
+												<a href="#toc-oracle-stock-rises-ahead-of-earnings" rel="nocaes" class="mntl-toc__list-item-link mntl-text-link js-mntl-toc-link" id="mntl-toc__list-item-link_5-0" data-tracking-container="true">
+													<span class="link__wrapper">Oracle Stock Rises Ahead of Earnings</span>
+												</a>
+											</div>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="loc article-pre-content">
+					<header id="article-header_1-0" class="comp article-header mntl-block right-rail__offset js-toc-appear">
+						<h1 id="article-heading_1-0" class="comp article-heading mntl-text-block">5 Things Investors Need to Know About Monday’s Markets</h1>
+						<p id="article-subheading_1-0" class="comp article-subheading mntl-text-block">News of the Day for Dec. 14, 2026</p>
+						<div id="sponsorship-wrapper_1-0" class="comp sponsorship-wrapper mntl-block"></div>
+						<div id="article-meta_1-0" class="comp article-meta mntl-block" data-tracking-container="true">
+							<div id="finance-bylines_1-0" class="comp finance-bylines mntl-bylines ">
+								<div id="mntl-bylines__group_1-0" class="comp mntl-bylines__group mntl-block mntl-bylines__group--author">
+									<div id="mntl-bylines__item_1-0" class="comp mntl-bylines__item mntl-attribution__item mntl-attribution__item--has-date">
+										<span class="mntl-attribution__item-descriptor">By</span>
+										<div data-tooltip="Before joining Investopedia, David Marino-Nachison was an editor at The Wall Street Journal focused mainly on daily markets and investing news. He also worked on The Journal’s publishing desk; as a writer and editor covering stocks at Barron’s; as an editor of features at MarketWatch; and on product development efforts at The Journal.&nbsp;" tabindex="0" data-inline-tooltip="true" data-tooltip-position-x="left" data-tooltip-position-y="top" class="mntl-dynamic-tooltip--trigger">
+											<a href="https://www.investopedia.com/david-marino-nachison-8668795" rel="nocaes" data-trigger-link="true" class="mntl-attribution__item-name" tabindex="-1">David Marino-Nachison</a>
+											<div id="mntl-author-tooltip_1-0" class="comp mntl-author-tooltip mntl-tooltip mntl-group">
+												<div class="mntl-author-tooltip__top ">
+													<div class="mntl-author-tooltip__image-wrapper">
+														<div class="img-placeholder">
+															<img data-src="https://www.investopedia.com/thmb/jmMhJe8j7F3PKaLemeCG44iM8Fs=/200x200/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/DavidMarino-Nachison-1196copy-ce7dc2a121e845ecb9ef6b50c229c551.jpeg" width="200" height="200" data-srcset="https://www.investopedia.com/thmb/D_8KM1J-TtGXsn-pHMzgawRpxVE=/40x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/DavidMarino-Nachison-1196copy-ce7dc2a121e845ecb9ef6b50c229c551.jpeg 40w, https://www.investopedia.com/thmb/Z25Zg0scn8caPkV6jpKa00ZkmH8=/58x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/DavidMarino-Nachison-1196copy-ce7dc2a121e845ecb9ef6b50c229c551.jpeg 58w, https://www.investopedia.com/thmb/z1BlMfbd1Srjeoj6anb5RzUwwCY=/76x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/DavidMarino-Nachison-1196copy-ce7dc2a121e845ecb9ef6b50c229c551.jpeg 76w, https://www.investopedia.com/thmb/r2c0pruwEFiTrhPGbWlpqhhc4nw=/94x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/DavidMarino-Nachison-1196copy-ce7dc2a121e845ecb9ef6b50c229c551.jpeg 94w, https://www.investopedia.com/thmb/TyvLmDx241jom9m9mmuQtKJ43Rc=/112x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/DavidMarino-Nachison-1196copy-ce7dc2a121e845ecb9ef6b50c229c551.jpeg 112w" data-sizes="80px" alt="A portrait of David Marino-Nachison. " class=" mntl-author-tooltip__image mntl-image universal-image__image lazyloadwait">
+														</div>
+													</div>
+													<a href="https://www.investopedia.com/david-marino-nachison-8668795" rel="nocaes" class="finance-author-tooltip__link mntl-text-link " id="finance-author-tooltip__link_1-0" data-tracking-container="true">
+														<span class="link__wrapper">Full Bio</span>
+													</a>
+													<div class="mntl-author-tooltip__bio">
+														Before joining Investopedia, David Marino-Nachison was an editor at The Wall Street Journal focused mainly on daily markets and investing news. He also worked on The Journal’s publishing desk; as a writer and editor covering stocks at Barron’s; as an editor of features at MarketWatch; and on product development efforts at The Journal.
+													</div>
+												</div>
+												<div class="mntl-author-tooltip__bottom">
+													<span class="mntl-author-tooltip__learn-more-text">Learn about our
+													</span>
+													<a href="/legal-4768893#editorial-policy" rel="nocaes" class="mntl-author-tooltip__learn-more-link">editorial policies</a>
+												</div>
+											</div>
+										</div>
+									</div>
+									<div class="mntl-attribution__item-date">Published December 14, 2026</div>
+									<div id="timestamp_1-0" class="comp timestamp">
+										<span class="timestamp">07:45 AM EST</span>
+									</div>
+								</div>
+							</div>
+							<div id="mntl-follow-google-profile_1-0" class="comp mntl-follow-google-profile mntl-block">
+								<a href="https://www.google.com/preferences/favorites?q=investopedia.com" target="_blank" rel="nofollow noopener nocaes" data-click-tracked="false" id="mntl-follow-google-profile__link_1-0" class="mntl-follow-google-profile__link mntl-text-link " data-tracking-container="true">
+									<span class="link__wrapper">Add to favorites</span>
+									<svg class="icon icon-google ">
+										<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-google" href="#icon-google"></use>
+									</svg>
+								</a>
+								<div id="mntl-follow-google-profile__tooltip_1-0" class="comp mntl-follow-google-profile__tooltip mntl-block" data-tooltip="Add to favorites
+to see more stories on Google." role="img" tabindex="0" data-google-profile-tooltip="true" aria-label="Add to favorites to see more stories on Google." data-tooltip-position-x="center" data-tooltip-position-y="bottom">
+									<svg class="icon icon-info-outline ">
+										<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-info-outline" href="#icon-info-outline"></use>
+									</svg>
+								</div>
+							</div>
+						</div>
+					</header>
+					<figure id="article-primary-image_1-0" class="comp article-primary-image mntl-universal-primary-image primary-image">
+						<div class="primary-image__media">
+							<div class="img-placeholder">
+								<img src="https://www.investopedia.com/thmb/_0ciWMxvkFUL5mE7bv4QM8YhrbQ=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-2308871210-72263b8989b642ee93c2e60a1a417121.jpg" width="8192" height="5464" srcset="https://www.investopedia.com/thmb/PjX_6hJltIXS758NLymKR6nEtF8=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-2308871210-72263b8989b642ee93c2e60a1a417121.jpg 750w" sizes="750px" alt="Traders work the floor of the New York Stock Exchange on Dec. 11, 2026. " class="primary-image__image mntl-primary-image--blurry loaded" onload="(function(e){e.classList.add('loaded')})(this)">
+							</div>
+						</div>
+						<figcaption id="primary-image__figcap_1-0" class="comp primary-image__figcap mntl-figure-caption figure-article-caption">
+							<span class="figure-article-caption-text">Investors are eyeing the price of gold, Treasury yields and Oracle earnings today.</span>
+							<span class="figure-article-caption-owner">
+								<p>Michael Nagle / Bloomberg via Getty Images</p>
+							</span>
+						</figcaption>
+					</figure>
+				</div>
+				<div class="loc article-content">
+					<div id="article__broad-video--jw_1-0" class="comp article__broad-video--jw mntl-jwplayer-broad mntl-block is-hidden" data-pixel-depth="100">
+						<div id="mntl-jwplayer-broad__video_1-0" class="comp mntl-jwplayer-broad__video mntl-jwplayer mm-video lazyloadwait" data-bgset="" data-sizes="auto"></div>
+						<div id="mntl-jwplayer-broad__title_1-0" class="comp mntl-jwplayer-broad__title mntl-block">
+							<div id="mntl-jwplayer-broad__title--text_1-0" class="comp mntl-jwplayer-broad__title--text mntl-text-block text-utility-100"></div>
+							<button id="mntl-jwplayer-broad__title-icon--close_1-0" class="comp mntl-jwplayer-broad__title-icon--close mntl-block text-label-100" data-click-tracked="false">
+								<span id="mntl-text-block_1-0" class="comp mntl-text-block">Close</span>
+								<svg class="icon close-icon ">
+									<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#close-icon" href="#close-icon"></use>
+								</svg>
+							</button>
+						</div>
+					</div>
+					<div id="article-body_1-0" class="comp article-body mntl-block" data-contain-tooltips="true">
+						<div id="mntl-sc-page_1-0" class="comp mntl-sc-page mntl-block article-body-content" data-sc-sticky-offset="80" data-sc-ad-label-height="0" data-sc-ad-track-spacing="90" data-sc-min-track-height="250" data-sc-max-track-height="600" data-sc-breakpoint="50em" data-sc-load-immediate="1" data-sc-content-positions="[300, 1, 1, 1250, 1, 1, 1, 1]" data-bind-scroll-on-start="true">
+							<p id="mntl-sc-block_1-0" class="comp mntl-sc-block finance-sc-block-html mntl-sc-block-html">
+								Stocks could open in the green after a volatile stretch of trading
+								<a class="null" href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12112026-12366899" data-component="link" data-source="inlineLink" data-type="internalLink" data-ordinal="1" rel="null">last week</a>; despite that, some key tech assets are pointing lower this morning; the price of gold could extend a downward run; Treasury yields are a bit below Friday levels; and investors are eying Oracle earnings, set for after today’s close.
+							</p>
+							<div id="mntl-sc-block_2-0" class="comp mntl-sc-block mntl-sc-block-adslot mntl-block"></div>
+							<p id="mntl-sc-block_3-0" class="comp mntl-sc-block finance-sc-block-html mntl-sc-block-html">
+								Here’s what you need to know today.
+							</p>
+							<div id="mntl-sc-block_4-0" class="comp mntl-sc-block mntl-sc-block-adslot mntl-block"></div>
+							<span class="heading-toc" id="toc-markets-look-to-open-higher"></span>
+							<h2 id="mntl-sc-block_5-0" class="comp mntl-sc-block finance-sc-block-heading mntl-sc-block-heading">
+								<span class="mntl-sc-block-heading__text text-title-300">
+									Markets Look to Open Higher
+								</span>
+							</h2>
+							<p id="mntl-sc-block_6-0" class="comp mntl-sc-block finance-sc-block-html mntl-sc-block-html">
+								Stocks look poised for a higher open, with futures tied to the S&amp;P 500, Dow industrials and Nasdaq 100 all pointing upward this morning. Out in front is the blue-chip Dow, with futures tracking the index recently up a bit more than 0.4%. Some big tech assets are pointing lower, however. Treasury yields are a bit below Friday levels. Precious metals prices are falling this morning; though oil, which has been falling lately, was higher this morning, with both the U.S. and global benchmarks up about 1%. Bitcoin was lower, trading below $47,000. We have more on several of these topics below.
+							</p>
+							<div id="mntl-sc-block_7-0" class="comp mntl-sc-block mntl-sc-block-adslot mntl-block"></div>
+							<p id="mntl-sc-block_8-0" class="comp mntl-sc-block finance-sc-block-html mntl-sc-block-html">
+								Read our full coverage of
+								<a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12142026-12377605" data-component="link" data-source="inlineLink" data-type="internalLink" data-ordinal="1">today’s trading here</a>.
+							</p>
+							<div id="mntl-sc-block_9-0" class="comp mntl-sc-block mntl-sc-block-adslot mntl-block"></div>
+							<span class="heading-toc" id="toc-tech-stocks-could-cool-after-friday-gains"></span>
+							<h2 id="mntl-sc-block_10-0" class="comp mntl-sc-block finance-sc-block-heading mntl-sc-block-heading">
+								<span class="mntl-sc-block-heading__text text-title-300">
+									Tech Stocks Could Cool After Friday Gains
+								</span>
+							</h2>
+							<p id="mntl-sc-block_11-0" class="comp mntl-sc-block finance-sc-block-html mntl-sc-block-html">
+								Tech shares bounced Friday after a rough Thursday session, but what’s next is less clear today based on futures action and premarket trading in some big tech-linked assets. The iShares Semiconductor ETF (<a class="null" href="https://www.investopedia.com/markets/quote?tvwidgetsymbol=soxx" data-component="link" data-source="inlineLink" data-type="internalLink" data-ordinal="1" rel="null">SOXX</a>) was recently ticking lower, while the Roundhill Memory ETF (<a class="null" href="https://www.investopedia.com/markets/quote?tvwidgetsymbol=dram" data-component="link" data-source="inlineLink" data-type="internalLink" data-ordinal="2" rel="null">DRAM</a>) was off nearly 1%. Two of Friday’s gainers, Nvidia (<a class="null" href="https://www.investopedia.com/markets/quote?tvwidgetsymbol=nvda" data-component="link" data-source="inlineLink" data-type="internalLink" data-ordinal="3" rel="null">NVDA</a>) and Broadcom (<a class="null" href="https://www.investopedia.com/markets/quote?tvwidgetsymbol=AVGO" data-component="link" data-source="inlineLink" data-type="internalLink" data-ordinal="4" rel="null">AVGO</a>) were recently edging downward premarket. Investors are this week eyeing the expiration of post-IPO lock-up restrictions on Anthropic shares (<a class="null" href="https://www.investopedia.com/markets/quote?tvwidgetsymbol=ANT" data-component="link" data-source="inlineLink" data-type="internalLink" data-ordinal="5" rel="null">ANT</a>), which were off more than 3%. The Roundhill Magnificent Seven ETF (<a class="null" href="https://www.investopedia.com/markets/quote?tvwidgetsymbol=mags" data-component="link" data-source="inlineLink" data-type="internalLink" data-ordinal="6" rel="null">MAGS</a>) was 0.2% higher.
+							</p>
+							<div id="mntl-sc-block_12-0" class="comp mntl-sc-block mntl-sc-block-adslot mntl-block"></div>
+							<span class="heading-toc" id="toc-gold-precious-metals-prices-drop"></span>
+							<h2 id="mntl-sc-block_13-0" class="comp mntl-sc-block finance-sc-block-heading mntl-sc-block-heading">
+								<span class="mntl-sc-block-heading__text text-title-300">
+									Gold, Precious Metals Prices Drop
+								</span>
+							</h2>
+							<p id="mntl-sc-block_14-0" class="comp mntl-sc-block finance-sc-block-html mntl-sc-block-html">
+								The price of gold has fallen for months, dropping from late-summer highs around $4,700 a troy ounce to November lows closer to $3,500. It’s recovered a bit since, but it’s down today—recently down 0.9% to $3,712—alongside other precious metals prices. Some of it is likely a sustained reaction to a long and dramatic runup that ran through February, but lately the prospect of
+								<a class="null" href="https://www.investopedia.com/the-fed-signaled-more-interest-rate-hikes-are-coming-what-you-need-to-know-12361680" data-component="link" data-source="inlineLink" data-type="internalLink" data-ordinal="1" rel="null">higher interest rates</a>, which make non-interest-paying assets like gold less attractive, has added pressure.
+							</p>
+							<div id="mntl-sc-block_15-0" class="comp mntl-sc-block mntl-sc-block-adslot mntl-block"></div>
+							<span class="heading-toc" id="toc-treasury-yields-slip-to-start-week"></span>
+							<h2 id="mntl-sc-block_16-0" class="comp mntl-sc-block finance-sc-block-heading mntl-sc-block-heading">
+								<span class="mntl-sc-block-heading__text text-title-300">
+									Treasury Yields Slip to Start Week
+								</span>
+							</h2>
+							<p id="mntl-sc-block_17-0" class="comp mntl-sc-block finance-sc-block-html mntl-sc-block-html">
+								Speaking of rates, the benchmark 10-year U.S. Treasury yield was recently around 4.882%, down from roughly 4.9% seen late Friday in the wake of the Fed’s latest interest-rate hike
+								<a class="null" href="https://www.investopedia.com/federal-reserve-raises-interest-rates-fomc-december-2026-12356848" data-component="link" data-source="inlineLink" data-type="internalLink" data-ordinal="1" rel="null">last week</a>
+								and a re-evaluation of the path ahead for rates, which are seen rising next year. This week is comparatively quiet for Fed speakers, though Vice Chair for Supervision Michelle Bowman, a voting member of the rate-setting committee, has a few appearances scheduled that could bear watching.
+							</p>
+							<div id="mntl-sc-block_18-0" class="comp mntl-sc-block mntl-sc-block-adslot mntl-block">
+								<div id="mid-ad-table-group_1-0" class="comp mid-ad-table-group mid-brokertable mntl-block dynamic-inline" data-right-rail-index="3">
+									<div id="mid-brokertable--horizontal-cards_1-0" class="comp mid-brokertable--horizontal-cards mid-table--horizontal-cards finance-ad-table mm-ads-ad-table mntl-block" data-ad-table="mid-brokertable2-">
+										<div id="mm-ads-ad-table__heading_2-0" class="comp mm-ads-ad-table__heading mntl-text-block">Take the Next Step to Invest</div>
+										<div id="mm-ads-ad-table__disclosure_2-0" class="comp mm-ads-ad-table__disclosure mntl-block mm-ads-ad-table__disclosure--initialized" data-tracking-container="true">
+											<button id="mm-ads-ad-table__disclosure-label_2-0" class="comp mm-ads-ad-table__disclosure-label mntl-button">
+												Advertiser Disclosure
+											</button>
+											<div id="mm-ads-ad-table__disclosure-description_2-0" class="comp mm-ads-ad-table__disclosure-description mntl-block">
+												<button id="mm-ads-ad-table__disclosure-close_2-0" class="comp mm-ads-ad-table__disclosure-close mntl-button">
+													×
+												</button>
+												<div id="mm-ads-ad-table__disclosure-content_2-0" class="comp mm-ads-ad-table__disclosure-content mntl-text-block">The offers that appear in this table are from partnerships from which Investopedia receives compensation. This compensation may impact how and where listings appear. Investopedia does not include all offers available in the marketplace.</div>
+											</div>
+										</div>
+										<div id="mm-ads-ad-table__content_2-0" class="comp mm-ads-ad-table__content mntl-block">
+											<div id="mm-ads-ad-table-column_4-0" class="comp mm-ads-ad-table-column mm-ads-gpt-dynamic-adunit mm-ads-gpt-adunit gpt adtable dynamic">
+												<div id="mid-brokertable2-1" class="wrapper" data-type="adtable" data-pos="mid-brokertable2-1" data-priority="9" data-sizes="[&quot;fluid&quot;]" data-rtb="false" data-wait-for-third-party="false" data-targeting="{}"></div>
+											</div>
+											<div id="mm-ads-ad-table-column_5-0" class="comp mm-ads-ad-table-column mm-ads-gpt-dynamic-adunit mm-ads-gpt-adunit gpt adtable dynamic">
+												<div id="mid-brokertable2-2" class="wrapper" data-type="adtable" data-pos="mid-brokertable2-2" data-priority="9" data-sizes="[&quot;fluid&quot;]" data-rtb="false" data-wait-for-third-party="false" data-targeting="{}"></div>
+											</div>
+											<div id="mm-ads-ad-table-column_6-0" class="comp mm-ads-ad-table-column mm-ads-gpt-dynamic-adunit mm-ads-gpt-adunit gpt adtable dynamic">
+												<div id="mid-brokertable2-3" class="wrapper" data-type="adtable" data-pos="mid-brokertable2-3" data-priority="9" data-sizes="[&quot;fluid&quot;]" data-rtb="false" data-wait-for-third-party="false" data-targeting="{}"></div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<span class="heading-toc" id="toc-oracle-stock-rises-ahead-of-earnings"></span>
+							<h2 id="mntl-sc-block_19-0" class="comp mntl-sc-block finance-sc-block-heading mntl-sc-block-heading">
+								<span class="mntl-sc-block-heading__text text-title-300">
+									Oracle Stock Rises Ahead of Earnings
+								</span>
+							</h2>
+							<p id="mntl-sc-block_20-0" class="comp mntl-sc-block finance-sc-block-html mntl-sc-block-html">
+								Shares of Oracle (<a class="null" href="https://www.investopedia.com/markets/quote?tvwidgetsymbol=orcl" data-component="link" data-source="inlineLink" data-type="internalLink" data-ordinal="1" rel="null">ORCL</a>) were at year-to-date highs this summer. But they’ve dropped since, and are now looking at a 2026 pullback of about 50% as investors have worried about the company’s exposure to potential weakness in the AI buildout that has powered growth in its cloud infrastructure business. Oracle offered
+								<a class="null" href="https://www.investopedia.com/oracle-stock-jumps-11-percent-on-rosy-long-term-targets-orcl-ai-12199219" data-component="link" data-source="inlineLink" data-type="internalLink" data-ordinal="2" rel="null">upbeat long-term targets</a>
+								this fall, and another big data point is due after today’s close, when the company is set to report quarterly results.<span class="mntl-inline-citation mntl-dynamic-tooltip--trigger wrapped" data-id="#citation-1" tabindex="0">
+									<span>1</span>
+								</span>
+								Wall Street is looking for revenue of $21.31 billion and net income of $4.65 billion, according to the mean of analysts surveyed by Visible Alpha. Oracle’s shares were recently up 2% premarket.
+							</p>
+							<div id="mntl-sc-block_21-0" class="comp mntl-sc-block mntl-sc-block-adslot mntl-block"></div>
+							<div id="mntl-sc-block_22-0" class="comp mntl-sc-block finance-sc-block-callout mntl-sc-block-universal-callout theme-summarylist finance-sc-block-callout--generic" data-tracking-id="mntl-sc-block-callout" data-tracking-container="true">
+								<div class="mntl-sc-block-universal-callout__body">
+									<p>Go beyond the day’s market moves with
+										<em>Investopedia’s</em>
+										<strong>Value Add</strong>, where you’ll find sharp analysis, investing ideas, and practical guidance on what today’s biggest financial stories could mean for your money.
+										<a class="null" href="https://investopedia.substack.com/" data-component="link" data-source="inlineLink" data-type="externalLink" data-ordinal="1" rel="noopener" target="_blank">Explore Value Add and subscribe on Substack</a>.</p>
+								</div>
+								<div id="finance-sc-block-callout__icon-container_1-0" class="comp finance-sc-block-callout__icon-container mntl-block"></div>
+							</div>
+							<div id="news-tip_1-0" class="comp news-tip mntl-block">
+								<div id="news-tip__text_1-0" class="comp news-tip__text mntl-text-block">Do you have a news tip for Investopedia reporters? Please email us at</div>
+								<a href="mailto:tips@investopedia.com" target="_blank" rel="noopener nofollow nocaes" class="news-tip__email mntl-text-link " id="news-tip__email_1-0" data-tracking-container="true">
+									<span class="link__wrapper">tips@investopedia.com</span>
+								</a>
+							</div>
+						</div>
+						<div id="mm-ads-textnote_1-0" class="comp mm-ads-textnote mm-ads-gpt-adunit textnote-placeholder gpt textnote ">
+							<div id="textnote" class="wrapper"></div>
+						</div>
+					</div>
+				</div>
+				<div class="loc article-post-content">
+					<div id="article-sources_1-0" class="comp article-sources mntl-article-sources mntl-expandable-block" data-scroll-offset="100">
+						<div class="loc toggle-content">
+							<div id="mntl-article-sources__wrapper_1-0" class="comp mntl-article-sources__wrapper mntl-block article-sources__wrapper" data-click-tracked="true">
+								<div id="mntl-article-sources__heading_1-0" class="comp mntl-article-sources__heading mntl-text-block article-sources__heading">Article Sources</div>
+								<div id="mntl-article-sources__icon-wrapper_1-0" class="comp mntl-article-sources__icon-wrapper mntl-block article-sources__icon-wrapper">
+									<div id="article-sources__show-icon_1-0" class="comp article-sources__show-icon mntl-block"></div>
+									<div id="article-sources__hide-icon_1-0" class="comp article-sources__hide-icon mntl-block"></div>
+								</div>
+							</div>
+						</div>
+						<div class="loc expandable-content">
+							<div id="article-sources__disclaimer_1-0" class="comp article-sources__disclaimer mntl-block">Investopedia requires writers to use primary sources to support their work. These include white papers, government data, original reporting, and interviews with industry experts. We also reference original research from other reputable publishers where appropriate. You can learn more about the standards we follow in producing accurate, unbiased content in our
+								<a href="https://www.investopedia.com/legal-4768893#EditorialPolicy" rel="nocaes" class="article-sources__disclaimer-text-link mntl-text-link " id="article-sources__disclaimer-text-link_1-0" data-tracking-container="true">
+									<span class="link__wrapper">editorial policy.</span>
+								</a>
+							</div>
+							<div id="mntl-article-sources__citation-sources-1_1-0" class="comp mntl-article-sources__citation-sources-1 mntl-citation-sources mntl-sources" data-tracking-container="true">
+								<ol class="mntl-sources__content">
+									<li class="mntl-sources__source" id="citation-1">
+										<p>Oracle. “<a href="https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx" data-component="link" data-source="inlineLink" data-type="externalLink" data-ordinal="1" rel="nofollow noopener" class="wrapped" target="_blank">
+												<span>Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement</span>
+											</a>.”</p>
+									</li>
+								</ol>
+							</div>
+						</div>
+					</div>
+					<div id="performance-marketing_1-0" class="comp performance-marketing mntl-block ">
+						<div id="gam-ad-table_1-0" class="comp gam-ad-table ad-table mntl-block">
+							<div id="brokertable--v2_1-0" class="comp brokertable--v2 brokertable finance-ad-table mm-ads-ad-table mntl-block ad-table--v2" data-ad-table="brokertable2-">
+								<div id="mm-ads-ad-table__heading_1-0" class="comp mm-ads-ad-table__heading mntl-text-block">Compare Accounts</div>
+								<div id="mm-ads-ad-table__disclosure_1-0" class="comp mm-ads-ad-table__disclosure mntl-block mm-ads-ad-table__disclosure--initialized" data-tracking-container="true">
+									<button id="mm-ads-ad-table__disclosure-label_1-0" class="comp mm-ads-ad-table__disclosure-label mntl-button">
+										Advertiser Disclosure
+									</button>
+									<div id="mm-ads-ad-table__disclosure-description_1-0" class="comp mm-ads-ad-table__disclosure-description mntl-block">
+										<button id="mm-ads-ad-table__disclosure-close_1-0" class="comp mm-ads-ad-table__disclosure-close mntl-button">
+											×
+										</button>
+										<div id="mm-ads-ad-table__disclosure-content_1-0" class="comp mm-ads-ad-table__disclosure-content mntl-text-block">The offers that appear in this table are from partnerships from which Investopedia receives compensation. This compensation may impact how and where listings appear. Investopedia does not include all offers available in the marketplace.</div>
+									</div>
+								</div>
+								<div id="mm-ads-ad-table__content_1-0" class="comp mm-ads-ad-table__content mntl-block">
+									<div id="mm-ads-ad-table-column_1-0" class="comp mm-ads-ad-table-column mm-ads-gpt-dynamic-adunit mm-ads-gpt-adunit gpt adtable dynamic">
+										<div id="brokertable2-1" class="wrapper" data-type="adtable" data-pos="brokertable2-1" data-priority="9" data-sizes="[&quot;fluid&quot;]" data-rtb="false" data-wait-for-third-party="false" data-targeting="{}"></div>
+									</div>
+									<div id="mm-ads-ad-table-column_2-0" class="comp mm-ads-ad-table-column mm-ads-gpt-dynamic-adunit mm-ads-gpt-adunit gpt adtable dynamic">
+										<div id="brokertable2-2" class="wrapper" data-type="adtable" data-pos="brokertable2-2" data-priority="9" data-sizes="[&quot;fluid&quot;]" data-rtb="false" data-wait-for-third-party="false" data-targeting="{}"></div>
+									</div>
+									<div id="mm-ads-ad-table-column_3-0" class="comp mm-ads-ad-table-column mm-ads-gpt-dynamic-adunit mm-ads-gpt-adunit gpt adtable dynamic">
+										<div id="brokertable2-3" class="wrapper" data-type="adtable" data-pos="brokertable2-3" data-priority="9" data-sizes="[&quot;fluid&quot;]" data-rtb="false" data-wait-for-third-party="false" data-targeting="{}"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div id="breadcrumbs--chips_1-0" class="comp breadcrumbs--chips mntl-universal-breadcrumbs--chips mntl-block">
+						<div id="mntl-breadcrumbs__read-more_1-0" class="comp mntl-breadcrumbs__read-more mntl-text-block text-title-100">Read more</div>
+						<ul id="mntl-universal-breadcrumbs_1-0" class="comp mntl-universal-breadcrumbs mntl-block text-label-300 breadcrumbs" data-tracking-container="true">
+							<li id="mntl-breadcrumbs__item_1-0" class="comp mntl-breadcrumbs__item mntl-block text-utility-200">
+								<a href="https://www.investopedia.com/news-4427706" rel="nocaes" class="mntl-text-link mntl-breadcrumbs__link" id="mntl-text-link_9-0" data-tracking-container="true">
+									<span class="link__wrapper">News</span>
+								</a>
+							</li>
+							<li id="mntl-breadcrumbs__item_2-0" class="comp mntl-breadcrumbs__item mntl-block text-utility-200">
+								<a href="https://www.investopedia.com/markets-news-4427704" rel="nocaes" class="mntl-text-link mntl-breadcrumbs__link" id="mntl-text-link_10-0" data-tracking-container="true">
+									<span class="link__wrapper">Markets News</span>
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div id="button-ads-partnerlinks_1-0" class="comp button-ads-partnerlinks mntl-block">
+						<div id="mm-ads-partnerlinks_1-0" class="comp mm-ads-partnerlinks mntl-block">
+							<div id="mm-ads-partnerlinks__heading_1-0" class="comp mm-ads-partnerlinks__heading mntl-text-block">Partner Links</div>
+							<div id="mm-ads-partnerlinks1_1-0" class="comp mm-ads-partnerlinks1 mm-ads-partnerlink mm-ads-gpt-adunit gpt partnerlinks ">
+								<div id="partnerlinks1" class="wrapper"></div>
+							</div>
+							<div id="mm-ads-partnerlinks2_1-0" class="comp mm-ads-partnerlinks2 mm-ads-partnerlink mm-ads-gpt-adunit gpt partnerlinks ">
+								<div id="partnerlinks2" class="wrapper"></div>
+							</div>
+							<div id="mm-ads-partnerlinks3_1-0" class="comp mm-ads-partnerlinks3 mm-ads-partnerlink mm-ads-gpt-adunit gpt partnerlinks ">
+								<div id="partnerlinks3" class="wrapper"></div>
+							</div>
+							<div id="mm-ads-partnerlinks4_1-0" class="comp mm-ads-partnerlinks4 mm-ads-partnerlink mm-ads-gpt-adunit gpt partnerlinks ">
+								<div id="partnerlinks4" class="wrapper"></div>
+							</div>
+						</div>
+						<div id="mm-ads-button-ads_1-0" class="comp mm-ads-button-ads mntl-block">
+							<div id="mm-ads-button1_1-0" class="comp mm-ads-button1 mm-ads-button-ad mm-ads-gpt-adunit gpt button ">
+								<div id="button1" class="wrapper" data-timed-refresh="28000" data-timeout-refresh-once-only="true"></div>
+							</div>
+							<div id="mm-ads-button2_1-0" class="comp mm-ads-button2 mm-ads-button-ad mm-ads-gpt-adunit gpt button ">
+								<div id="button2" class="wrapper" data-timed-refresh="28000" data-timeout-refresh-once-only="true"></div>
+							</div>
+							<div id="mm-ads-button3_1-0" class="comp mm-ads-button3 mm-ads-button-ad mm-ads-gpt-adunit gpt button ">
+								<div id="button3" class="wrapper"></div>
+							</div>
+							<div id="mm-ads-button4_1-0" class="comp mm-ads-button4 mm-ads-button-ad mm-ads-gpt-adunit gpt button ">
+								<div id="button4" class="wrapper"></div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="loc article-right-rail">
+					<div id="mm-ads-right-rail_1-0" class="comp mm-ads-right-rail mntl-block">
+						<div id="sc-billboard-group_1-0" class="comp sc-billboard-group mntl-block js-scads-inline-content">
+							<div id="mntl-block_2-0" class="comp mntl-block">
+								<div id="fin-billboard1-sticky-dynamic_1-0" class="comp fin-billboard1-sticky-dynamic mm-ads-sc-sticky-square scads-to-load right-rail__item rightrail-ad-placed" data-height="1050">
+									<div id="mm-ads-sc-sticky-square-ad_1-0" class="comp mm-ads-sc-sticky-square-ad billboard1-dynamic mm-ads-dynamic-square mm-ads-gpt-dynamic-adunit mm-ads-gpt-adunit mm-ads-square gpt square js-immediate-ad js-immediate-ad-loaded">
+										<div id="square-flex-1" class="wrapper" data-timed-refresh="30000" data-type="square" data-pos="atf" data-priority="2" data-sizes="[[300, 250],[300, 600],[300, 1050],[160, 600]]" data-rtb="true" data-wait-for-third-party="false" data-targeting="{}"></div>
+									</div>
+								</div>
+							</div>
+							<div id="mntl-block_3-0" class="comp mntl-block">
+								<div id="fin-billboard2-sticky-dynamic_1-0" class="comp fin-billboard2-sticky-dynamic mm-ads-sc-sticky-square scads-to-load right-rail__item rightrail-ad-placed" data-height="600">
+									<div id="mm-ads-sc-sticky-square-ad_2-0" class="comp mm-ads-sc-sticky-square-ad billboard2-dynamic mm-ads-dynamic-square mm-ads-gpt-dynamic-adunit mm-ads-gpt-adunit mm-ads-square gpt square js-lazy-ad">
+										<div id="square-flex-2" class="wrapper" data-timed-refresh="30000" data-type="square" data-pos="btf1" data-priority="3" data-sizes="[[300, 250],[300, 600],[300, 601],[160, 600], &quot;fluid&quot;]" data-rtb="true" data-wait-for-third-party="false" data-targeting="{}"></div>
+									</div>
+								</div>
+							</div>
+							<div id="mntl-block_4-0" class="comp mntl-block">
+								<div id="fin-billboard3-sticky-dynamic_1-0" class="comp fin-billboard3-sticky-dynamic mm-ads-sc-sticky-square scads-to-load right-rail__item rightrail-ad-placed" data-height="600">
+									<div id="mm-ads-sc-sticky-square-ad_3-0" class="comp mm-ads-sc-sticky-square-ad billboard3-dynamic mm-ads-dynamic-square mm-ads-gpt-dynamic-adunit mm-ads-gpt-adunit mm-ads-square gpt square js-lazy-ad">
+										<div id="square-fixed-1" class="wrapper gpt-ignore-incrementor" data-timed-refresh="30000" data-type="square" data-pos="btf2" data-priority="5" data-sizes="[[300, 250],&quot;fluid&quot;]" data-rtb="true" data-wait-for-third-party="false" data-targeting="{}"></div>
+									</div>
+								</div>
+							</div>
+							<div id="mntl-block_5-0" class="comp mntl-block mm-ads-inline-ad-removed"></div>
+							<div id="mntl-block_6-0" class="comp mntl-block">
+								<div id="fin-billboard4-sticky-dynamic_1-0" class="comp fin-billboard4-sticky-dynamic mm-ads-sc-sticky-square scads-to-load right-rail__item rightrail-ad-placed" data-height="600" data-no-sticky="">
+									<div id="mm-ads-sc-sticky-square-ad_4-0" class="comp mm-ads-sc-sticky-square-ad billboard4-dynamic mm-ads-dynamic-square mm-ads-gpt-dynamic-adunit mm-ads-gpt-adunit mm-ads-square gpt square js-lazy-ad">
+										<div id="square-fixed-2" class="wrapper gpt-ignore-incrementor" data-timed-refresh="30000" data-type="square" data-pos="btf3" data-priority="6" data-sizes="[[300,250],&quot;fluid&quot;]" data-rtb="true" data-wait-for-third-party="false" data-targeting="{}"></div>
+									</div>
+								</div>
+							</div>
+							<div id="mntl-block_7-0" class="comp mntl-block"></div>
+							<div id="mntl-block_8-0" class="comp mntl-block"></div>
+							<div id="mntl-block_9-0" class="comp mntl-block"></div>
+							<div id="mntl-block_10-0" class="comp mntl-block"></div>
+							<div id="mntl-block_11-0" class="comp mntl-block"></div>
+							<div id="mntl-block_12-0" class="comp mntl-block"></div>
+						</div>
+					</div>
+				</div>
+			</article>
+			<div id="recirc_1-0" class="comp recirc recirc-section mntl-recirc-section mntl-block js-recirc-section" data-granular-impressions-enabled="false" data-tracking-container="true">
+				<h2 id="mntl-recirc-section__header_1-0" class="comp mntl-recirc-section__header mntl-text-block text-title-300">Related Articles</h2>
+				<div id="mntl-recirc-section__content_1-0" class="comp mntl-recirc-section__content mntl-block">
+					<div id="mntl-recirc-section__block-1_1-0" class="comp mntl-recirc-section__block-1 mntl-universal-card-list mntl-document-card-list mntl-card-list mntl-block" data-chunk="36">
+						<a id="mntl-card-list-items_1-0" class="comp mntl-card-list-items mntl-universal-card mntl-document-card mntl-card card card--no-image" data-tracking-subtype="Card #1" data-doc-id="12356734" data-tracking-target-url="https://www.investopedia.com/5-things-to-know-stock-market-december-09-2026-12356734" data-tax-levels="" href="https://www.investopedia.com/5-things-to-know-stock-market-december-09-2026-12356734" data-tracking-subcategory="Related Articles" data-ordinal="1" data-tracking-container="true" data-tracking-category="Recirc">
+							<div class="loc card__top">
+								<div class="card__media mntl-image card__media universal-image__container">
+									<div class="img-placeholder">
+										<img data-src="https://www.investopedia.com/thmb/LDBN3O_2UCKnEBFAD5FfUHuc2IE=/282x188/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-2308164610-29277ef8d012419da0e2a36acf864ea2.jpg" width="282" height="188" alt="Traders work on the floor of the New York Stock Exchange on December 7, 2026. " class=" card__img universal-image__image lazyloadwait" data-expand="300">
+									</div>
+								</div>
+							</div>
+							<div class="card__content " data-tag="Markets News">
+								<div class="card__header"></div>
+								<span class="card__title">
+									<span class="card__title-text ">5 Things Investors Need to Know About Wednesday’s Markets</span>
+								</span>
+								<div class="card__byline mntl-card__byline " data-byline="By Sarina Trangle"></div>
+							</div>
+						</a>
+						<a id="mntl-card-list-items_2-0" class="comp mntl-card-list-items mntl-universal-card mntl-document-card mntl-card card card--no-image" data-tracking-subtype="Card #2" data-doc-id="12351715" data-tracking-target-url="https://www.investopedia.com/5-things-to-know-stock-market-december-08-2026-12351715" data-tax-levels="" href="https://www.investopedia.com/5-things-to-know-stock-market-december-08-2026-12351715" data-tracking-subcategory="Related Articles" data-ordinal="2" data-tracking-container="true" data-tracking-category="Recirc">
+							<div class="loc card__top">
+								<div class="card__media mntl-image card__media universal-image__container">
+									<div class="img-placeholder">
+										<img data-src="https://www.investopedia.com/thmb/d8Io0duisWaeIjqnteq7edTK14U=/282x188/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-2308164792-d27f778c7b344fdbb917363c2900f76f.jpg" width="282" height="188" alt="Traders work on the floor of the New York Stock Exchange on Dec. 7, 2026. " class=" card__img universal-image__image lazyloadwait" data-expand="300">
+									</div>
+								</div>
+							</div>
+							<div class="card__content " data-tag="Markets News">
+								<div class="card__header"></div>
+								<span class="card__title">
+									<span class="card__title-text ">5 Things Investors Need to Know About Tuesday’s Markets</span>
+								</span>
+								<div class="card__byline mntl-card__byline " data-byline="By Sarina Trangle and David Marino-Nachison"></div>
+							</div>
+						</a>
+						<a id="mntl-card-list-items_3-0" class="comp mntl-card-list-items mntl-universal-card mntl-document-card mntl-card card card--no-image" data-tracking-subtype="Card #3" data-doc-id="12294159" data-tracking-target-url="https://www.investopedia.com/5-things-to-know-stock-market-december-03-2026-12294159" data-tax-levels="" href="https://www.investopedia.com/5-things-to-know-stock-market-december-03-2026-12294159" data-tracking-subcategory="Related Articles" data-ordinal="3" data-tracking-container="true" data-tracking-category="Recirc">
+							<div class="loc card__top">
+								<div class="card__media mntl-image card__media universal-image__container">
+									<div class="img-placeholder">
+										<img data-src="https://www.investopedia.com/thmb/ed6zi3OjUA4dOaSfjOdndTkVOks=/282x188/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-2303016269-430bccb09c6a4aeea8891b0381bfa970.jpg" width="282" height="188" alt="Traders work on the floor of the New York Stock Exchange on November 4, 2026. " class=" card__img universal-image__image lazyloadwait" data-expand="300">
+									</div>
+								</div>
+							</div>
+							<div class="card__content " data-tag="Markets News">
+								<div class="card__header"></div>
+								<span class="card__title">
+									<span class="card__title-text ">5 Things Investors Need to Know About Thursday’s Markets</span>
+								</span>
+								<div class="card__byline mntl-card__byline " data-byline="By Sarina Trangle"></div>
+							</div>
+						</a>
+						<a id="mntl-card-list-items_4-0" class="comp mntl-card-list-items mntl-universal-card mntl-document-card mntl-card card card--no-image" data-tracking-subtype="Card #4" data-doc-id="12274106" data-tracking-target-url="https://www.investopedia.com/5-things-to-know-stock-market-november-23-2026-12274106" data-tax-levels="" href="https://www.investopedia.com/5-things-to-know-stock-market-november-23-2026-12274106" data-tracking-subcategory="Related Articles" data-ordinal="4" data-tracking-container="true" data-tracking-category="Recirc">
+							<div class="loc card__top">
+								<div class="card__media mntl-image card__media universal-image__container">
+									<div class="img-placeholder">
+										<img data-src="https://www.investopedia.com/thmb/pMHIYE5OCgATVxXH9ghTpOfRXAM=/282x188/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-2305538378-0d611e408d504d98aaeda7bcb6fd8388.jpg" width="282" height="188" alt="Traders work the floor of the New York Stock Exchange on Nov. 20, 2026. " class=" card__img universal-image__image lazyloadwait" data-expand="300">
+									</div>
+								</div>
+							</div>
+							<div class="card__content " data-tag="Markets News">
+								<div class="card__header"></div>
+								<span class="card__title">
+									<span class="card__title-text ">5 Things Investors Need to Know About Monday’s Markets</span>
+								</span>
+								<div class="card__byline mntl-card__byline " data-byline="By David Marino-Nachison"></div>
+							</div>
+						</a>
+						<a id="mntl-card-list-items_5-0" class="comp mntl-card-list-items mntl-universal-card mntl-document-card mntl-card card card--no-image" data-tracking-subtype="Card #5" data-doc-id="12360138" data-tracking-target-url="https://www.investopedia.com/5-things-to-know-stock-market-december-10-2026-12360138" data-tax-levels="" href="https://www.investopedia.com/5-things-to-know-stock-market-december-10-2026-12360138" data-tracking-subcategory="Related Articles" data-ordinal="5" data-tracking-container="true" data-tracking-category="Recirc">
+							<div class="loc card__top">
+								<div class="card__media mntl-image card__media universal-image__container">
+									<div class="img-placeholder">
+										<img data-src="https://www.investopedia.com/thmb/AfM7b47Sq4cBPefC0IWN3O-9lgw=/282x188/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-2309059428-11bf2368d7fa47a6b298f0f79ff47cb6.jpg" width="282" height="188" alt="Traders work on the floor of the New York Stock Exchange on Dec. 9, 2026. " class=" card__img universal-image__image lazyloadwait" data-expand="300">
+									</div>
+								</div>
+							</div>
+							<div class="card__content " data-tag="Markets News">
+								<div class="card__header"></div>
+								<span class="card__title">
+									<span class="card__title-text ">5 Things Investors Need to Know About Thursday’s Markets</span>
+								</span>
+								<div class="card__byline mntl-card__byline " data-byline="By Sarina Trangle"></div>
+							</div>
+						</a>
+						<a id="mntl-card-list-items_6-0" class="comp mntl-card-list-items mntl-universal-card mntl-document-card mntl-card card card--no-image" data-tracking-subtype="Card #6" data-doc-id="12288905" data-tracking-target-url="https://www.investopedia.com/5-things-to-know-stock-market-december-01-2026-12288905" data-tax-levels="" href="https://www.investopedia.com/5-things-to-know-stock-market-december-01-2026-12288905" data-tracking-subcategory="Related Articles" data-ordinal="6" data-tracking-container="true" data-tracking-category="Recirc">
+							<div class="loc card__top">
+								<div class="card__media mntl-image card__media universal-image__container">
+									<div class="img-placeholder">
+										<img data-src="https://www.investopedia.com/thmb/aB2FAztsPnFjItageNIg9DgaTyc=/282x188/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-2297774940-242a4daafe8d4b6dabd8ed057d82c720.jpg" width="282" height="188" alt="President Donald Trump, right, and Nvidia's Jensen Huang in Washington, D.C., in September 2026. " class=" card__img universal-image__image lazyloadwait" data-expand="300">
+									</div>
+								</div>
+							</div>
+							<div class="card__content " data-tag="Markets News">
+								<div class="card__header"></div>
+								<span class="card__title">
+									<span class="card__title-text ">5 Things You Need to Know About Tuesday’s Markets</span>
+								</span>
+								<div class="card__byline mntl-card__byline " data-byline="By Staff Author"></div>
+							</div>
+						</a>
+						<a id="mntl-card-list-items_7-0" class="comp mntl-card-list-items mntl-universal-card mntl-document-card mntl-card card card--no-image" data-tracking-subtype="Card #7" data-doc-id="12316005" data-tracking-target-url="https://www.investopedia.com/5-things-to-know-stock-market-december-04-2026-12316005" data-tax-levels="" href="https://www.investopedia.com/5-things-to-know-stock-market-december-04-2026-12316005" data-tracking-subcategory="Related Articles" data-ordinal="7" data-tracking-container="true" data-tracking-category="Recirc">
+							<div class="loc card__top">
+								<div class="card__media mntl-image card__media universal-image__container">
+									<div class="img-placeholder">
+										<img data-src="https://www.investopedia.com/thmb/0368qYb4jFVi8FvHRa9rOkiujVw=/282x188/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-2304957059-d4a1679310b44779862bf17769f39391.jpg" width="282" height="188" alt="OpenAI CEO Sam Altman in California on Nov. 16, 2026. " class=" card__img universal-image__image lazyloadwait" data-expand="300">
+									</div>
+								</div>
+							</div>
+							<div class="card__content " data-tag="Markets News">
+								<div class="card__header"></div>
+								<span class="card__title">
+									<span class="card__title-text ">5 Things You Need to Know About Friday’s Markets</span>
+								</span>
+								<div class="card__byline mntl-card__byline " data-byline="By Sarina Trangle"></div>
+							</div>
+						</a>
+						<a id="mntl-card-list-items_8-0" class="comp mntl-card-list-items mntl-universal-card mntl-document-card mntl-card card card--no-image" data-tracking-subtype="Card #8" data-doc-id="12337034" data-tracking-target-url="https://www.investopedia.com/5-things-to-know-stock-market-december-07-2026-12337034" data-tax-levels="" href="https://www.investopedia.com/5-things-to-know-stock-market-december-07-2026-12337034" data-tracking-subcategory="Related Articles" data-ordinal="8" data-tracking-container="true" data-tracking-category="Recirc">
+							<div class="loc card__top">
+								<div class="card__media mntl-image card__media universal-image__container">
+									<div class="img-placeholder">
+										<img data-src="https://www.investopedia.com/thmb/dgFa0OdMhG5Wubwh_tV1FVQOdU0=/282x188/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-2307322582-e48122a697dc47ecbb65962732634288.jpg" width="282" height="188" alt="Traders work the floor of the New York Stock Exchange on Dec. 2, 2026. " class=" card__img universal-image__image lazyloadwait" data-expand="300">
+									</div>
+								</div>
+							</div>
+							<div class="card__content " data-tag="Markets News">
+								<div class="card__header"></div>
+								<span class="card__title">
+									<span class="card__title-text ">5 Things Investors Need to Know About Monday’s Markets</span>
+								</span>
+								<div class="card__byline mntl-card__byline " data-byline="By David Marino-Nachison"></div>
+							</div>
+						</a>
+					</div>
+					<div id="mm-ads-leaderboardfooter-flex-1-lazy_1-0" class="comp mm-ads-leaderboardfooter-flex-1-lazy mm-ads-flexible-leaderboard-lazy mm-ads-flexible-leaderboard mm-ads-flexible-ad mm-ads-gpt-adunit js-lazy-ad has-right-label leaderboard gpt leaderboard dynamic js-lazy-ad">
+						<div id="leaderboardfooter-flex-1" class="wrapper" data-timed-refresh="30000" data-type="leaderboard" data-pos="atf" data-priority="1" data-sizes="[[728, 90], [970, 250], &quot;fluid&quot;]" data-rtb="true" data-wait-for-third-party="false" data-targeting="{}"></div>
+					</div>
+					<div id="mntl-recirc-section__block-2_1-0" class="comp mntl-recirc-section__block-2 mntl-universal-card-list mntl-document-card-list mntl-card-list mntl-block" data-chunk="36">
+						<a id="mntl-card-list-items_9-0" class="comp mntl-card-list-items mntl-universal-card mntl-document-card mntl-card card card--no-image" data-tracking-subtype="Card #9" data-doc-id="12279377" data-tracking-target-url="https://www.investopedia.com/5-things-to-know-stock-market-november-30-2026-12279377" data-tax-levels="" href="https://www.investopedia.com/5-things-to-know-stock-market-november-30-2026-12279377" data-tracking-subcategory="Related Articles" data-ordinal="1" data-tracking-container="true" data-tracking-category="Recirc">
+							<div class="loc card__top">
+								<div class="card__media mntl-image card__media universal-image__container">
+									<div class="img-placeholder">
+										<img data-src="https://www.investopedia.com/thmb/mg3FM1o64zP3OohQvnRs54LO57Q=/282x188/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-2306969910-9fb10ca461884257af13ec8a1f730586.jpg" width="282" height="188" alt="Nvidia logo is seen displayed on a phone screen in this illustration photo taken in Krakow, Poland on November 29, 2026. " class=" card__img universal-image__image lazyloadwait" data-expand="300">
+									</div>
+								</div>
+							</div>
+							<div class="card__content " data-tag="Markets News">
+								<div class="card__header"></div>
+								<span class="card__title">
+									<span class="card__title-text ">5 Things You Need to Know About Monday’s Markets</span>
+								</span>
+								<div class="card__byline mntl-card__byline " data-byline="By David Marino-Nachison"></div>
+							</div>
+						</a>
+						<a id="mntl-card-list-items_10-0" class="comp mntl-card-list-items mntl-universal-card mntl-document-card mntl-card card card--no-image" data-tracking-subtype="Card #10" data-doc-id="12252523" data-tracking-target-url="https://www.investopedia.com/5-things-to-know-stock-market-november-16-2026-12252523" data-tax-levels="" href="https://www.investopedia.com/5-things-to-know-stock-market-november-16-2026-12252523" data-tracking-subcategory="Related Articles" data-ordinal="2" data-tracking-container="true" data-tracking-category="Recirc">
+							<div class="loc card__top">
+								<div class="card__media mntl-image card__media universal-image__container">
+									<div class="img-placeholder">
+										<img data-src="https://www.investopedia.com/thmb/p7QziTSS_dq3dRfANYEFNDZN12I=/282x188/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-2304020105-420a1c0b451a42fa9f1a731dfa82c4e7.jpg" width="282" height="188" alt="A trader works at his desk on the floor of the New York Stock Exchange (NYSE) in New York City on November 10, 2026. " class=" card__img universal-image__image lazyloadwait" data-expand="300">
+									</div>
+								</div>
+							</div>
+							<div class="card__content " data-tag="Markets News">
+								<div class="card__header"></div>
+								<span class="card__title">
+									<span class="card__title-text ">5 Things Investors Need to Know About Monday’s Markets</span>
+								</span>
+								<div class="card__byline mntl-card__byline " data-byline="By David Marino-Nachison"></div>
+							</div>
+						</a>
+						<a id="mntl-card-list-items_11-0" class="comp mntl-card-list-items mntl-universal-card mntl-document-card mntl-card card card--no-image" data-tracking-subtype="Card #11" data-doc-id="12363267" data-tracking-target-url="https://www.investopedia.com/5-things-to-know-stock-market-december-11-2026-12363267" data-tax-levels="" href="https://www.investopedia.com/5-things-to-know-stock-market-december-11-2026-12363267" data-tracking-subcategory="Related Articles" data-ordinal="3" data-tracking-container="true" data-tracking-category="Recirc">
+							<div class="loc card__top">
+								<div class="card__media mntl-image card__media universal-image__container">
+									<div class="img-placeholder">
+										<img data-src="https://www.investopedia.com/thmb/xVEYWI-fXVQvG6-dWLVRVMoRSbs=/282x188/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-2308490246-692d6694422042d880de9fbcec0bba63.jpg" width="282" height="188" alt="Traders work on the floor of the New York Stock Exchange on Dec. 9, 2026. " class=" card__img universal-image__image lazyloadwait" data-expand="300">
+									</div>
+								</div>
+							</div>
+							<div class="card__content " data-tag="Markets News">
+								<div class="card__header"></div>
+								<span class="card__title">
+									<span class="card__title-text ">5 Things Investors Need to Know About Friday’s Markets</span>
+								</span>
+								<div class="card__byline mntl-card__byline " data-byline="By Sarina Trangle"></div>
+							</div>
+						</a>
+						<a id="mntl-card-list-items_12-0" class="comp mntl-card-list-items mntl-universal-card mntl-document-card mntl-card card card--no-image" data-tracking-subtype="Card #12" data-doc-id="12291484" data-tracking-target-url="https://www.investopedia.com/5-things-to-know-stock-market-december-02-2026-12291484" data-tax-levels="" href="https://www.investopedia.com/5-things-to-know-stock-market-december-02-2026-12291484" data-tracking-subcategory="Related Articles" data-ordinal="4" data-tracking-container="true" data-tracking-category="Recirc">
+							<div class="loc card__top">
+								<div class="card__media mntl-image card__media universal-image__container">
+									<div class="img-placeholder">
+										<img data-src="https://www.investopedia.com/thmb/REDSXi3EI9byJFQAP0oZ5syx1ro=/282x188/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-2307526670-ee1eb7980ced4eafbe8738a2314e897e.jpg" width="282" height="188" alt=" Traders work on the floor of the New York Stock Exchange on November 30, 2026." class=" card__img universal-image__image lazyloadwait" data-expand="300">
+									</div>
+								</div>
+							</div>
+							<div class="card__content " data-tag="Markets News">
+								<div class="card__header"></div>
+								<span class="card__title">
+									<span class="card__title-text ">5 Things You Need to Know About Wednesday’s Markets</span>
+								</span>
+								<div class="card__byline mntl-card__byline " data-byline="By Sarina Trangle"></div>
+							</div>
+						</a>
+						<a id="mntl-card-list-items_13-0" class="comp mntl-card-list-items mntl-universal-card mntl-document-card mntl-card card card--no-image" data-tracking-subtype="Card #13" data-doc-id="12274196" data-tracking-target-url="https://www.investopedia.com/5-things-to-know-stock-market-november-24-2026-12274196" data-tax-levels="" href="https://www.investopedia.com/5-things-to-know-stock-market-november-24-2026-12274196" data-tracking-subcategory="Related Articles" data-ordinal="5" data-tracking-container="true" data-tracking-category="Recirc">
+							<div class="loc card__top">
+								<div class="card__media mntl-image card__media universal-image__container">
+									<div class="img-placeholder">
+										<img data-src="https://www.investopedia.com/thmb/grkxvdyGFs0A-kNVpq-OiFLi0Y4=/282x188/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-2306041264-8fdd58070ea04e378932643f4096aa12.jpg" width="282" height="188" alt="A trader works the floor of the New York Stock Exchange on Nov. 23, 2026. " class=" card__img universal-image__image lazyloadwait" data-expand="300">
+									</div>
+								</div>
+							</div>
+							<div class="card__content " data-tag="Markets News">
+								<div class="card__header"></div>
+								<span class="card__title">
+									<span class="card__title-text ">5 Things Investors Need to Know About Tuesday’s Markets</span>
+								</span>
+								<div class="card__byline mntl-card__byline " data-byline="By David Marino-Nachison"></div>
+							</div>
+						</a>
+						<a id="mntl-card-list-items_14-0" class="comp mntl-card-list-items mntl-universal-card mntl-document-card mntl-card card card--no-image" data-tracking-subtype="Card #14" data-doc-id="12250347" data-tracking-target-url="https://www.investopedia.com/5-things-to-know-stock-market-november-13-2026-12250347" data-tax-levels="" href="https://www.investopedia.com/5-things-to-know-stock-market-november-13-2026-12250347" data-tracking-subcategory="Related Articles" data-ordinal="6" data-tracking-container="true" data-tracking-category="Recirc">
+							<div class="loc card__top">
+								<div class="card__media mntl-image card__media universal-image__container">
+									<div class="img-placeholder">
+										<img data-src="https://www.investopedia.com/thmb/rSNjRsJefHpeMEOUhdhgzAWZxhM=/282x188/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-2304263485-0776f4d732a744a39d28fae100c6c004.jpg" width="282" height="188" alt="A trader works on the floor of the New York Stock Exchange on Thursday, Nov. 12, 2026. " class=" card__img universal-image__image lazyloadwait" data-expand="300">
+									</div>
+								</div>
+							</div>
+							<div class="card__content " data-tag="Markets News">
+								<div class="card__header"></div>
+								<span class="card__title">
+									<span class="card__title-text ">5 Things Investors Need to Know About Friday’s Markets</span>
+								</span>
+								<div class="card__byline mntl-card__byline " data-byline="By Sarina Trangle"></div>
+							</div>
+						</a>
+						<a id="mntl-card-list-items_15-0" class="comp mntl-card-list-items mntl-universal-card mntl-document-card mntl-card card card--no-image" data-tracking-subtype="Card #15" data-doc-id="12239900" data-tracking-target-url="https://www.investopedia.com/5-things-to-know-stock-market-november-09-2026-12239900" data-tax-levels="" href="https://www.investopedia.com/5-things-to-know-stock-market-november-09-2026-12239900" data-tracking-subcategory="Related Articles" data-ordinal="7" data-tracking-container="true" data-tracking-category="Recirc">
+							<div class="loc card__top">
+								<div class="card__media mntl-image card__media universal-image__container">
+									<div class="img-placeholder">
+										<img data-src="https://www.investopedia.com/thmb/NIWEZvAFnETLXuBpH_qQh5GPO20=/282x188/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-2301620492-fc909e4cfef94fe6a07ac6a0dcb77a5c.jpg" width="282" height="188" alt="Nvidia CEO Jensen Huang in Berlin in October 2026. " class=" card__img universal-image__image lazyloadwait" data-expand="300">
+									</div>
+								</div>
+							</div>
+							<div class="card__content " data-tag="Markets News">
+								<div class="card__header"></div>
+								<span class="card__title">
+									<span class="card__title-text ">5 Things Investors Need to Know About Monday’s Markets</span>
+								</span>
+								<div class="card__byline mntl-card__byline " data-byline="By David Marino-Nachison"></div>
+							</div>
+						</a>
+						<a id="mntl-card-list-items_16-0" class="comp mntl-card-list-items mntl-universal-card mntl-document-card mntl-card card card--no-image" data-tracking-subtype="Card #16" data-doc-id="12260055" data-tracking-target-url="https://www.investopedia.com/5-things-to-know-stock-market-november-17-2026-12260055" data-tax-levels="" href="https://www.investopedia.com/5-things-to-know-stock-market-november-17-2026-12260055" data-tracking-subcategory="Related Articles" data-ordinal="8" data-tracking-container="true" data-tracking-category="Recirc">
+							<div class="loc card__top">
+								<div class="card__media mntl-image card__media universal-image__container">
+									<div class="img-placeholder">
+										<img data-src="https://www.investopedia.com/thmb/Asdas4pSzUl1ofQ_UFtmwXRp-eg=/282x188/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-2302624529-8547ff17338f40c28bbf61a348eadf47.jpg" width="282" height="188" alt="A shopper checks out pre-cooked meals October 25, 2026 at a Healthy Living Market in South Burlington, Vermont." class=" card__img universal-image__image lazyloadwait" data-expand="300">
+									</div>
+								</div>
+							</div>
+							<div class="card__content " data-tag="Markets News">
+								<div class="card__header"></div>
+								<span class="card__title">
+									<span class="card__title-text ">5 Things Investors Need to Know About Tuesday’s Markets</span>
+								</span>
+								<div class="card__byline mntl-card__byline " data-byline="By Sarina Trangle"></div>
+							</div>
+						</a>
+					</div>
+					<div id="mm-ads-leaderboardfooter-flex-2-lazy_1-0" class="comp mm-ads-leaderboardfooter-flex-2-lazy mm-ads-flexible-leaderboard-lazy mm-ads-flexible-leaderboard mm-ads-flexible-ad mm-ads-gpt-adunit js-lazy-ad has-right-label leaderboard gpt leaderboard dynamic js-lazy-ad">
+						<div id="leaderboardfooter-flex-2" class="wrapper" data-timed-refresh="30000" data-type="leaderboard" data-pos="atf" data-priority="1" data-sizes="[[728, 90], [970, 250], &quot;fluid&quot;]" data-rtb="true" data-wait-for-third-party="false" data-targeting="{}"></div>
+					</div>
+				</div>
+			</div>
+		</main>
+		<footer id="footer_1-0" class="comp footer mntl-footer" role="contentinfo" data-tracking-container="true">
+			<div class="mntl-footer__inner">
+				<div class="mntl-footer__primary">
+					<div class="mntl-footer__logo">
+						<a href="/" rel="home nocaes" id="mntl-logo_1-0" aria-label="Visit Investopedia's homepage">
+							<div class="is-screenreader-only">Investopedia</div>
+							<svg class="icon icon-logo-inverted ">
+								<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-logo-inverted" href="#icon-logo-inverted"></use>
+							</svg>
+						</a>
+					</div>
+					<div class="loc newsletter-link-wrapper mntl-footer__newsletter">
+						<a href="#" rel="nocaes" data-tracking-metadata-location="footer" data-a11y-dialog-show="newsletter-dialog-footer" role="button" data-tracking-subtype="Signup CTA" data-tracking-target-url="null" data-tracking-metadata-auth="false" id="mntl-newsletter-dialog--footer-link_1-0" class="mntl-newsletter-dialog--footer-link dialog-link mntl-text-link mntl-footer__newsletter-link" data-tracking-category="Newsletters" data-tracking-container="true">
+							<span class="link__wrapper">Newsletter Sign Up</span>
+						</a>
+					</div>
+					<div class="mntl-footer__social">
+						<div id="mntl-footer-social_1-0" class="comp mntl-footer-social finance-social-nav mntl-social-nav" data-tracking-container="true">
+							<div class="social-nav__title">Follow Us</div>
+							<ul class="social-nav__list">
+								<li class="social-nav__item social-nav__item--facebook">
+									<a href="https://www.facebook.com/Investopedia/" target="_blank" rel="noopener nocaes" class="social-nav__link social-nav__link--facebook" aria-label="Visit Investopedia's Facebook">
+										<svg class="icon icon-facebook social-nav__icon">
+											<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-facebook" href="#icon-facebook"></use>
+										</svg>
+									</a>
+								</li>
+								<li class="social-nav__item social-nav__item--instagram">
+									<a href="https://www.instagram.com/investopedia" target="_blank" rel="noopener nocaes" class="social-nav__link social-nav__link--instagram" aria-label="Visit Investopedia's Instagram">
+										<svg class="icon icon-instagram social-nav__icon">
+											<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-instagram" href="#icon-instagram"></use>
+										</svg>
+									</a>
+								</li>
+								<li class="social-nav__item social-nav__item--linkedin">
+									<a href="https://www.linkedin.com/company/investopedia-ulc" target="_blank" rel="noopener nocaes" class="social-nav__link social-nav__link--linkedin" aria-label="Visit Investopedia's LinkedIn">
+										<svg class="icon icon-linkedin social-nav__icon">
+											<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-linkedin" href="#icon-linkedin"></use>
+										</svg>
+									</a>
+								</li>
+								<li class="social-nav__item social-nav__item--tiktok">
+									<a href="https://www.tiktok.com/@investopedia" target="_blank" rel="noopener nocaes" class="social-nav__link social-nav__link--tiktok" aria-label="Visit Investopedia's TikTok">
+										<svg class="icon icon-tiktok social-nav__icon">
+											<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-tiktok" href="#icon-tiktok"></use>
+										</svg>
+									</a>
+								</li>
+								<li class="social-nav__item social-nav__item--youtube">
+									<a href="https://www.youtube.com/investopedia" target="_blank" rel="noopener nocaes" class="social-nav__link social-nav__link--youtube" aria-label="Visit Investopedia's YouTube">
+										<svg class="icon icon-youtube social-nav__icon">
+											<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-youtube" href="#icon-youtube"></use>
+										</svg>
+									</a>
+								</li>
+								<li class="social-nav__item social-nav__item--googleprofile">
+									<a href="https://profile.google.com/@investopedia" target="_blank" rel="noopener nocaes" class="social-nav__link social-nav__link--googleprofile" aria-label="Visit Investopedia's Google profile">
+										<svg class="icon icon-googleprofile social-nav__icon">
+											<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-googleprofile" href="#icon-googleprofile"></use>
+										</svg>
+									</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="mntl-footer__secondary">
+					<nav id="mntl-footer-nav_1-0" class="comp mntl-footer-nav mntl-block" aria-label="Footer">
+						<ul id="mntl-block_1-0" class="comp mntl-block mntl-footer-nav__list">
+							<li id="mntl-footer-nav__list-item_1-0" class="comp mntl-footer-nav__list-item mntl-block">
+								<a href="https://www.investopedia.com/news-4427706" rel="nocaes" class="mntl-text-link text-label-300 global-link" id="mntl-text-link_1-0" data-tracking-container="true">
+									<span class="link__wrapper">News</span>
+								</a>
+							</li>
+							<li id="mntl-footer-nav__list-item_2-0" class="comp mntl-footer-nav__list-item mntl-block">
+								<a href="https://www.investopedia.com/investing-4427685" rel="nocaes" class="mntl-text-link text-label-300 global-link" id="mntl-text-link_2-0" data-tracking-container="true">
+									<span class="link__wrapper">Investing</span>
+								</a>
+							</li>
+							<li id="mntl-footer-nav__list-item_3-0" class="comp mntl-footer-nav__list-item mntl-block">
+								<a href="https://www.investopedia.com/simulator/?inv_to_sim=global_nav" rel="nocaes" class="mntl-text-link text-label-300 global-link" id="mntl-text-link_3-0" data-tracking-container="true">
+									<span class="link__wrapper">Simulator</span>
+								</a>
+							</li>
+							<li id="mntl-footer-nav__list-item_4-0" class="comp mntl-footer-nav__list-item mntl-block">
+								<a href="https://www.investopedia.com/banking-4427754" rel="nocaes" class="mntl-text-link text-label-300 global-link" id="mntl-text-link_4-0" data-tracking-container="true">
+									<span class="link__wrapper">Banking</span>
+								</a>
+							</li>
+							<li id="mntl-footer-nav__list-item_5-0" class="comp mntl-footer-nav__list-item mntl-block">
+								<a href="https://www.investopedia.com/personal-finance-4427760" rel="nocaes" class="mntl-text-link text-label-300 global-link" id="mntl-text-link_5-0" data-tracking-container="true">
+									<span class="link__wrapper">Personal Finance</span>
+								</a>
+							</li>
+							<li id="mntl-footer-nav__list-item_6-0" class="comp mntl-footer-nav__list-item mntl-block">
+								<a href="https://www.investopedia.com/economy-4689801" rel="nocaes" class="mntl-text-link text-label-300 global-link" id="mntl-text-link_6-0" data-tracking-container="true">
+									<span class="link__wrapper">Economy</span>
+								</a>
+							</li>
+							<li id="mntl-footer-nav__list-item_7-0" class="comp mntl-footer-nav__list-item mntl-block">
+								<a href="https://www.investopedia.com/financial-product-reviews-7110783" rel="nocaes" class="mntl-text-link text-label-300 global-link" id="mntl-text-link_7-0" data-tracking-container="true">
+									<span class="link__wrapper">Reviews</span>
+								</a>
+							</li>
+							<li id="mntl-footer-nav__list-item_8-0" class="comp mntl-footer-nav__list-item mntl-block">
+								<a href="https://www.investopedia.com/financial-term-dictionary-4769738" rel="nocaes" class="mntl-text-link text-label-300 global-link" id="mntl-text-link_8-0" data-tracking-container="true">
+									<span class="link__wrapper">Dictionary</span>
+								</a>
+							</li>
+						</ul>
+					</nav>
+					<ul id="mntl-footer-links_1-0" class="comp mntl-footer-links finance-footer-links">
+						<li class="mntl-footer-links__item ">
+							<a href="/about-us-5093223" rel="nocaes" data-type="ourStory" data-ordinal="1" class="mntl-footer-links__link text-utility-200 global-link" data-component="footerLinks" data-source="footerLinks">
+								About Us
+							</a>
+						</li>
+						<li class="mntl-footer-links__item ">
+							<a href="/legal-4768893#toc-editorial-policy" rel="nocaes" data-type="editorialGuidelines" data-ordinal="1" class="mntl-footer-links__link text-utility-200 global-link" data-component="footerLinks" data-source="footerLinks">
+								Editorial Process
+							</a>
+						</li>
+						<li class="mntl-footer-links__item ">
+							<a href="https://www.people.inc/careers" target="_blank" rel="noopener nofollow nocaes" data-type="careersAtDotDashMeredith" data-ordinal="1" class="mntl-footer-links__link text-utility-200 global-link" data-component="footerLinks" data-source="footerLinks">
+								Careers
+							</a>
+						</li>
+						<li class="mntl-footer-links__item js-open-in-newtab">
+							<a href="https://support.investopedia.com/contactus" rel="nocaes noopener" data-type="contact" data-ordinal="1" class="mntl-footer-links__link text-utility-200 global-link" data-component="footerLinks" data-source="footerLinks" target="_blank">
+								Contact Us
+							</a>
+						</li>
+						<li class="mntl-footer-links__item ">
+							<a href="https://www.people.inc/brands-privacy" target="_blank" rel="noopener nofollow nocaes" data-type="privacyPolicy" data-ordinal="1" class="mntl-footer-links__link text-utility-200 global-link" data-component="footerLinks" data-source="footerLinks">
+								Privacy Policy
+							</a>
+						</li>
+						<li class="mntl-footer-links__item ">
+							<a href="https://www.people.inc/brands-termsofservice" target="_blank" rel="noopener nofollow nocaes" data-type="termsOfService" data-ordinal="1" class="mntl-footer-links__link text-utility-200 global-link" data-component="footerLinks" data-source="footerLinks">
+								Terms of Service
+							</a>
+						</li>
+						<li class="mntl-footer-links__item ">
+							<a href="https://www.people.inc/advertising" target="_blank" rel="noopener nofollow nocaes" data-type="advertise" data-ordinal="1" class="mntl-footer-links__link text-utility-200 global-link" data-component="footerLinks" data-source="footerLinks">
+								Advertise
+							</a>
+						</li>
+						<li class="mntl-footer-links__item ot-pref-trigger">
+							<button class="mntl-footer-links__link mntl-footer-links__privacy text-utility-200 global-link" type="button" data-component="footerLinks" data-type="cmpFooterLink" safelist="true" href="#" data-ordinal="1" data-source="footerLinks" forcenosponsored="true">
+								<span class="link-wrapper">EU Privacy</span>
+							</button>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<div class="loc footer-bottom">
+				<div id="terms-bar_1-0" class="comp terms-bar mntl-block terms-bar--footer" data-tracking-container="true">
+					<ul id="terms-bar__list_1-0" class="comp terms-bar__list mntl-block">
+						<li id="terms-bar__item_1-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-1">
+							<a href="https://www.investopedia.com/terms-beginning-with-num-4769350" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_1-0" data-tracking-container="true">
+								<span class="link__wrapper">#</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_2-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-a">
+							<a href="https://www.investopedia.com/terms-beginning-with-a-4769351" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_2-0" data-tracking-container="true">
+								<span class="link__wrapper">A</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_3-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-b">
+							<a href="https://www.investopedia.com/terms-beginning-with-b-4769352" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_3-0" data-tracking-container="true">
+								<span class="link__wrapper">B</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_4-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-c">
+							<a href="https://www.investopedia.com/terms-beginning-with-c-4769353" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_4-0" data-tracking-container="true">
+								<span class="link__wrapper">C</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_5-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-d">
+							<a href="https://www.investopedia.com/terms-beginning-with-d-4769354" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_5-0" data-tracking-container="true">
+								<span class="link__wrapper">D</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_6-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-e">
+							<a href="https://www.investopedia.com/terms-beginning-with-e-4769355" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_6-0" data-tracking-container="true">
+								<span class="link__wrapper">E</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_7-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-f">
+							<a href="https://www.investopedia.com/terms-beginning-with-f-4769356" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_7-0" data-tracking-container="true">
+								<span class="link__wrapper">F</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_8-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-g">
+							<a href="https://www.investopedia.com/terms-beginning-with-g-4769357" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_8-0" data-tracking-container="true">
+								<span class="link__wrapper">G</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_9-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-h">
+							<a href="https://www.investopedia.com/terms-beginning-with-h-4769358" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_9-0" data-tracking-container="true">
+								<span class="link__wrapper">H</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_10-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-i">
+							<a href="https://www.investopedia.com/terms-beginning-with-i-4769359" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_10-0" data-tracking-container="true">
+								<span class="link__wrapper">I</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_11-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-j">
+							<a href="https://www.investopedia.com/terms-beginning-with-j-4769360" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_11-0" data-tracking-container="true">
+								<span class="link__wrapper">J</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_12-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-k">
+							<a href="https://www.investopedia.com/terms-beginning-with-k-4769361" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_12-0" data-tracking-container="true">
+								<span class="link__wrapper">K</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_13-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-l">
+							<a href="https://www.investopedia.com/terms-beginning-with-l-4769362" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_13-0" data-tracking-container="true">
+								<span class="link__wrapper">L</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_14-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-m">
+							<a href="https://www.investopedia.com/terms-beginning-with-m-4769363" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_14-0" data-tracking-container="true">
+								<span class="link__wrapper">M</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_15-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-n">
+							<a href="https://www.investopedia.com/terms-beginning-with-n-4769364" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_15-0" data-tracking-container="true">
+								<span class="link__wrapper">N</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_16-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-o">
+							<a href="https://www.investopedia.com/terms-beginning-with-o-4769365" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_16-0" data-tracking-container="true">
+								<span class="link__wrapper">O</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_17-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-p">
+							<a href="https://www.investopedia.com/terms-beginning-with-p-4769366" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_17-0" data-tracking-container="true">
+								<span class="link__wrapper">P</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_18-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-q">
+							<a href="https://www.investopedia.com/terms-beginning-with-q-4769367" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_18-0" data-tracking-container="true">
+								<span class="link__wrapper">Q</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_19-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-r">
+							<a href="https://www.investopedia.com/terms-beginning-with-r-4769368" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_19-0" data-tracking-container="true">
+								<span class="link__wrapper">R</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_20-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-s">
+							<a href="https://www.investopedia.com/terms-beginning-with-s-4769369" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_20-0" data-tracking-container="true">
+								<span class="link__wrapper">S</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_21-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-t">
+							<a href="https://www.investopedia.com/terms-beginning-with-t-4769370" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_21-0" data-tracking-container="true">
+								<span class="link__wrapper">T</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_22-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-u">
+							<a href="https://www.investopedia.com/terms-beginning-with-u-4769371" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_22-0" data-tracking-container="true">
+								<span class="link__wrapper">U</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_23-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-v">
+							<a href="https://www.investopedia.com/terms-beginning-with-v-4769372" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_23-0" data-tracking-container="true">
+								<span class="link__wrapper">V</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_24-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-w">
+							<a href="https://www.investopedia.com/terms-beginning-with-w-4769373" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_24-0" data-tracking-container="true">
+								<span class="link__wrapper">W</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_25-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-x">
+							<a href="https://www.investopedia.com/terms-beginning-with-x-4769374" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_25-0" data-tracking-container="true">
+								<span class="link__wrapper">X</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_26-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-y">
+							<a href="https://www.investopedia.com/terms-beginning-with-y-4769375" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_26-0" data-tracking-container="true">
+								<span class="link__wrapper">Y</span>
+							</a>
+						</li>
+						<li id="terms-bar__item_27-0" class="comp terms-bar__item mntl-block" data-target-el=".letter-z">
+							<a href="https://www.investopedia.com/terms-beginning-with-z-4769376" rel="nocaes" class="terms-bar__link mntl-text-link " id="terms-bar__link_27-0" data-tracking-container="true">
+								<span class="link__wrapper">Z</span>
+							</a>
+						</li>
+					</ul>
+				</div>
+				<div id="mntl-dotdash-universal-nav_1-0" class="comp mntl-dotdash-universal-nav mntl-carbon-dotdash-universal-nav" data-tracking-container="true">
+					<div class="mntl-dotdash-universal-nav__content">
+						<svg class="icon mntl-dotdash-universal-nav__logo ">
+							<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#mntl-dotdash-universal-nav__logo" href="#mntl-dotdash-universal-nav__logo"></use>
+						</svg>
+						<div class="mntl-dotdash-universal-nav__wrapper">
+							<div class="mntl-dotdash-universal-nav__text">
+								Investopedia is part of the
+								<a href="https://www.people.inc" target="_blank" rel="noopener nofollow nocaes" class="mntl-dotdash-universal-nav__text--link">People Inc.</a>&nbsp;publishing&nbsp;family.
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+		<div id="newsletter-dialog-footer_1-0" class="comp newsletter-dialog-footer mntl-newsletter-dialog--footer mntl-newsletter-dialog mntl-dialog dialog " data-a11y-dialog="newsletter-dialog-footer" aria-hidden="true" aria-modal="true" tabindex="-1" role="dialog">
+			<div class="dialog__overlay" tabindex="-1" data-a11y-dialog-hide=""></div>
+			<div role="dialog" class="dialog__content" aria-labelledby="newsletter-dialog-footer_1-0-title">
+				<div class="dialog__heading">
+					<span id="newsletter-dialog-footer_1-0-title" class="dialog__title text-title-100">Newsletter Sign Up</span>
+					<button data-a11y-dialog-hide="" class="dialog__close" data-click-tracked="true" aria-label="Close this dialog window">
+						<svg class="icon icon-close ">
+							<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-close" href="#icon-close"></use>
+						</svg>
+					</button>
+				</div>
+				<div class="loc content dialog__main">
+					<div id="mntl-newsletter_1-0" class="comp mntl-newsletter" data-defer="loadDialogContent"></div>
+				</div>
+			</div>
+		</div>
+		<div id="newsletter-dialog-header_1-0" class="comp newsletter-dialog-header mntl-newsletter-dialog--header mntl-newsletter-dialog mntl-dialog dialog " data-a11y-dialog="newsletter-dialog-header" aria-hidden="true" aria-modal="true" tabindex="-1" role="dialog">
+			<div class="dialog__overlay" tabindex="-1" data-a11y-dialog-hide=""></div>
+			<div role="dialog" class="dialog__content" aria-labelledby="newsletter-dialog-header_1-0-title">
+				<div class="dialog__heading">
+					<span id="newsletter-dialog-header_1-0-title" class="dialog__title text-title-100">Newsletter Sign Up</span>
+					<button data-a11y-dialog-hide="" class="dialog__close" data-click-tracked="true" aria-label="Close this dialog window">
+						<svg class="icon icon-close ">
+							<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-close" href="#icon-close"></use>
+						</svg>
+					</button>
+				</div>
+				<div class="loc content dialog__main">
+					<div id="mntl-newsletter_2-0" class="comp mntl-newsletter" data-defer="loadDialogContent"></div>
+				</div>
+			</div>
+		</div>
+		<svg class="is-hidden">
+			<defs>
+				<symbol id="mntl-sc-block-starrating-icon">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+					</svg>
+				</symbol>
+			</defs>
+		</svg>
+		<div id="onetrust-consent-sdk" class="show-banner" data-tracking-container="true">
+			<div id="onetrust-banner-sdk" class="otFlat ot-iab-2 bottom" tabindex="0">
+				<div role="dialog" aria-modal="true" aria-label="We Care About Your Privacy">
+					<div class="ot-sdk-container">
+						<div class="ot-sdk-row">
+							<div id="onetrust-group-container" class="ot-sdk-columns ot-sdk-nine">
+								<div class="banner_logo"></div>
+								<div id="onetrust-policy">
+									<h2 id="onetrust-policy-title">We Care About Your Privacy</h2>
+									<div id="onetrust-policy-text">We and our 100 partners store and/or access information on a device, such as unique IDs in cookies to process personal data. You may accept or manage your choices by clicking below, including your right to object where legitimate interest is used, or at any time in the privacy policy page. These choices will be signaled to our partners and will not affect browsing data.</div>
+									<div class="ot-dpd-container">
+										<h3 class="ot-dpd-title">We and our partners process data to provide:</h3>
+										<div class="ot-dpd-content">
+											<p class="ot-dpd-desc">Store and/or access information on a device. Use limited data to select advertising. Create profiles for personalised advertising. Use profiles to select personalised advertising. Create profiles to personalise content. Use profiles to select personalised content. Measure advertising performance. Measure content performance. Understand audiences through statistics or combinations of data from different sources. Develop and improve services. Use limited data to select content.
+												<button class="ot-link-btn onetrust-vendors-list-handler">
+													List of Partners (vendors)
+												</button>
+											</p>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div id="onetrust-button-group-parent" class="ot-sdk-three ot-sdk-columns has-reject-all-button">
+								<div id="onetrust-button-group">
+									<button id="onetrust-accept-btn-handler">Accept All</button>
+									<button id="onetrust-reject-all-handler">Reject All</button>
+									<button id="onetrust-pc-btn-handler" aria-label="Show Purposes, Opens the preference center dialog">Show Purposes</button>
+								</div>
+							</div>
+						</div>
+					</div>
+					<!-- Close Button -->
+					<div id="onetrust-close-btn-container">
+						<button class="onetrust-close-btn-handler onetrust-close-btn-ui banner-close-button ot-close-icon" aria-label="Close"></button>
+					</div>
+					<!-- Close Button END-->
+				</div>
+			</div>
+		</div>
+		<div id="mntl-dynamic-tooltip" class="mntl-dynamic-tooltip" data-tracking-container="true" role="tooltip"></div>
+</body></html>

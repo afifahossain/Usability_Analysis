@@ -1,0 +1,40 @@
+{
+  "page_id": "0002",
+  "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-14-2026-12368312#toc-markets-look-to-open-higher",
+  "model_key": "ollama-text",
+  "modality": "dom",
+  "overall_score": 0.0,
+  "overall_confidence": 0.5,
+  "heuristics": [
+    {
+      "id": "missing_svg_paths",
+      "name": "Missing SVG Paths",
+      "score": 0,
+      "confidence": 0.5,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.5,
+          "evidence_source": "dom_structure",
+          "element": "svg#icon-menu",
+          "evidence": "SVG symbol has no path data (empty <svg> tag)",
+          "recommendation": "Add SVG path data to icon symbols for proper rendering"
+        }
+      ]
+    }
+  ],
+  "summary": "The provided HTML contains SVG symbols with empty path data, which will not render any icons. The last link in the 'Investing' menu is cut off with a typo ('/n /think'). These issues need to be addressed for proper functionality and visual display.",
+  "runtime_metrics": {
+    "model_id": "qwen3:8b",
+    "provider": "ollama",
+    "latency_sec": 15.477,
+    "usage": {
+      "prompt_tokens": 2050,
+      "completion_tokens": 617,
+      "total_tokens": 2667
+    },
+    "dom_chars_original": 150881,
+    "dom_chars_sent": 12000,
+    "dom_truncated": true
+  }
+}

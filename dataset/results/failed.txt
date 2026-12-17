@@ -1,0 +1,13 @@
+llm	ollama-text	0001	Connection error.
+vlm	ollama-image	0001	Expecting value: line 1 column 1 (char 0)
+vlm	ollama-image	0002	Expecting value: line 1 column 1 (char 0)
+vlm	ollama-image	0003	Expecting value: line 1 column 1 (char 0)
+vlm	ollama-image	0001	Model 'qwen3-vl:8b' returned empty or unparseable output across all attempts (last error: Expecting value: line 1 column 1 (char 0))
+vlm	ollama-image	0002	Model 'qwen3-vl:8b' returned empty or unparseable output across all attempts (last error: Expecting value: line 1 column 1 (char 0))
+vlm	ollama-image	0003	Model 'qwen3-vl:8b' returned empty or unparseable output across all attempts (last error: Expecting value: line 1 column 1 (char 0))
+llm	ollama-text	0001	Model 'qwen3-text-usability' returned empty or unparseable output across all attempts (last error: Error code: 404 - model 'qwen3-text-usability' not found)
+llm	ollama-text	0002	Model 'qwen3-text-usability' returned empty or unparseable output across all attempts (last error: Error code: 404 - model 'qwen3-text-usability' not found)
+llm	ollama-text	0003	Model 'qwen3-text-usability' returned empty or unparseable output across all attempts (last error: Error code: 404 - model 'qwen3-text-usability' not found)
+llm	ollama-text	0001	name 'score' is not defined
+llm	ollama-text	0002	name 'score' is not defined
+llm	ollama-text	0003	name 'score' is not defined

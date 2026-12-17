@@ -1,0 +1,579 @@
+<html class="custom-scrollbars no-reduce-motion" data-color-scheme="light" data-contrast="default" data-system-theme="true" data-theme-color="indigo" lang="en"><head>
+		<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport">
+		<title>Explore - Mastodon.social</title>
+		<meta content="The original server of Mastodon, operated by Mastodon GmbH for the common good.
+" name="description">
+		<meta content="Mastodon.social" property="og:title">
+		<meta content="The original server of Mastodon, operated by Mastodon GmbH for the common good.
+" property="og:description">
+	</head>
+	<body class="app-body layout-single-column">
+		<div class="notranslate app-holder" data-props="{&quot;locale&quot;:&quot;en&quot;}" id="mastodon">
+			<div tabindex="-1">
+				<div class="ui">
+					<div class="_comp_skip_links_skip_links__list">
+						<div class="_comp_skip_links_skip_links__listItem">
+							<a href="#skip-link-target-content-1" aria-describedby="_r_0_">Skip to main content</a>
+							<span id="_r_0_" class="_comp_skip_links_skip_links__hotkeyHint">
+								<span class="sr-only">Hotkey</span>
+								2</span>
+						</div>
+					</div>
+					<div class="_comp_columns_area__root" data-collapsed="false">
+						<div class="_comp_columns_area__navigationWrapper">
+							<nav class="_feat_navigation_panel__root" data-mode="static" data-scrollable="false" aria-label="Main">
+								<div class="_hooks_usescrollsensor__sensor" data-placement="top"></div>
+								<header class="_feat_navigation_panel_header__root" data-stuck="false">
+									<div class="_feat_navigation_panel_header__logoLockupWrapper">
+										<a class="_feat_navigation_panel_header__lockupLink" id="skip-link-target-nav" href="/">
+											<span class="_feat_navigation_panel_header__lockupContent">
+												<span class="_feat_navigation_panel_header__lockupName">Mastodon.social</span>
+												<span class="_feat_navigation_panel_header__lockupPoweredBy">powered by
+													<svg xmlns="http://www.w3.org/2000/svg" width="79" height="79" viewBox="0 0 79 79" class="logo logo--icon" role="presentation">
+													</svg>Mastodon</span>
+											</span>
+										</a>
+									</div>
+								</header>
+								<ul class="_feat_navigation_panel__list">
+									<li class="_feat_navigation_panel_navigation_link__wrapper">
+										<a class="_feat_navigation_panel_navigation_link__link" href="/about">
+											<span class="_feat_navigation_panel_navigation_link__icon">
+												<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+												</svg>
+											</span>
+											<span class="_feat_navigation_panel_navigation_link__label">About</span>
+										</a>
+									</li>
+									<li class="_feat_navigation_panel_navigation_link__wrapper">
+										<a aria-current="page" class="_feat_navigation_panel_navigation_link__link active" href="/explore">
+											<span class="_feat_navigation_panel_navigation_link__icon">
+												<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+												</svg>
+											</span>
+											<span class="_feat_navigation_panel_navigation_link__label">Explore</span>
+										</a>
+									</li>
+								</ul>
+								<div class="_feat_navigation_panel__loggedOutContent">
+									<div class="_feat_navigation_panel_logged_out_info__description">
+										<p>The original server of Mastodon, operated by Mastodon GmbH for the common good.
+										</p>
+										<dl class="_feat_navigation_panel_logged_out_info__meta">
+											<div>
+												<dt>Administered by:</dt>
+												<dd>
+													<div class="_comp_lockup__wrapper _feat_navigation_panel_logged_out_info__adminLink">
+														<span class="account__avatar">
+															<img alt="" src="https://files.mastodon.social/accounts/avatars/000/013/179/original/b4ceb19c9c54ec7e.png">
+														</span>
+														<div class="_comp_lockup__main">
+															<span class="_comp_lockup__title">
+																<a class="focusable" data-hover-card-account="13179" href="/@Mastodon">
+																	<bdi>
+																		<span>Mastodon</span>
+																	</bdi>
+																</a>
+															</span>
+														</div>
+													</div>
+												</dd>
+											</div>
+											<div>
+												<dt>Active users</dt>
+												<dd>293K</dd>
+											</div>
+										</dl>
+									</div>
+									<div class="_feat_navigation_panel_logged_out_info__buttons">
+										<a type="button" href="/auth/sign_up" class="_comp_button__base _comp_button__md _comp_button__accent _comp_button__solid">
+											<span class="_comp_button__label">Create an account</span>
+										</a>
+										<a type="button" href="/auth/sign_in" class="_comp_button__base _comp_button__md _comp_button__accent _comp_button__tonal">
+											<span class="_comp_button__label">Log in</span>
+										</a>
+									</div>
+								</div>
+								<footer class="_feat_navigation_panel__footer">
+									<div class="_feat_navigation_panel_footer_links__root">
+										<section>
+											<h2 class="_feat_navigation_panel_footer_links__heading">Mastodon.social</h2>
+											<ul class="_feat_navigation_panel_footer_links__list">
+												<li>
+													<a href="/about">About</a>
+												</li>
+												<li>
+													<a rel="terms-of-service" href="/terms-of-service">Terms</a>
+												</li>
+												<li>
+													<a rel="privacy-policy" href="/privacy-policy">Privacy</a>
+												</li>
+												<li>
+													<a href="https://status.mastodon.social" target="_blank" rel="noopener">Status</a>
+												</li>
+												<li>
+													<a href="/directory">Directory</a>
+												</li>
+											</ul>
+										</section>
+										<section>
+											<h2 class="_feat_navigation_panel_footer_links__heading">Mastodon v5.0.1</h2>
+											<ul class="_feat_navigation_panel_footer_links__list">
+												<li>
+													<a href="https://github.com/mastodon/mastodon" rel="noopener" target="_blank">Source Code</a>
+												</li>
+												<li>
+													<a href="https://joinmastodon.org/apps" target="_blank" rel="noopener">Apps</a>
+												</li>
+												<li>
+													<a href="https://help.joinmastodon.org/" target="_blank" rel="noopener">Help</a>
+												</li>
+												<li>
+													<a href="https://community.joinmastodon.org/" target="_blank" rel="noopener">Feedback</a>
+												</li>
+											</ul>
+										</section>
+									</div>
+								</footer>
+								<div class="_feat_navigation_panel__bottomScrollFade" data-stuck="false"></div>
+								<div class="_hooks_usescrollsensor__sensor" data-placement="bottom"></div>
+							</nav>
+						</div>
+						<main class="_comp_columns_area__main">
+							<div role="region" class="_comp_column__root" data-column-root="true" aria-label="Trending">
+								<div class="_hooks_usescrollsensor__sensor" data-placement="top"></div>
+								<header class="_comp_column_header__root">
+									<div class="_comp_column_header__layout">
+										<h1 class="_comp_column_header__title" id="skip-link-target-content-1" tabindex="-1">Explore</h1>
+									</div>
+								</header>
+								<div class="explore__search-header">
+									<form role="search" class="search">
+										<input inputmode="search" data-main-search="true" class="_comp_search__search" placeholder="Search" aria-label="Search" type="text" value="">
+										<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 256 256" class="icon icon-search _comp_search__searchIcon" title="" aria-hidden="true">
+										</svg>
+										<div class="search__popout" role="dialog" tabindex="-1" aria-labelledby="_r_2_">
+											<h4>Recent searches</h4>
+											<div class="search__popout__menu">
+												<div class="search__popout__menu__message">No recent searches</div>
+											</div>
+											<h4 id="_r_2_">Search options</h4>
+											<div class="search__popout__menu__message">Only available when logged in.</div>
+										</div>
+									</form>
+								</div>
+								<div class="account__section-headline">
+									<a aria-current="page" class="active" href="/explore">
+										<div>Posts</div>
+									</a>
+									<a href="/explore/tags">
+										<div>Hashtags</div>
+									</a>
+									<a href="/explore/links">
+										<div>News</div>
+									</a>
+								</div>
+								<div class="scrollable scrollable--flex _comp_scrollable_list__withComposerPadding">
+									<div role="feed" class="item-list">
+										<article class="" tabindex="-1" aria-posinset="1" aria-setsize="20" data-id="117784227272069487">
+											<article data-id="117784227272069487" data-variant="feed" class="_comp_status__root _comp_status__variantFeed focusable" tabindex="-1" aria-label="Mat Ricardo,  yep yep yep please, Dec 14, 10:37 AM, matricardo@mas.to">
+												<header class="_comp_status_header__root">
+													<a title="@matricardo@mas.to" data-id="109302849688848049" data-hover-card-account="109302849688848049" data-hover-card-reference="status" role="presentation" tabindex="-1" class="_comp_status_header__avatar" href="/@matricardo@mas.to">
+														<span class="account__avatar">
+															<img alt="" src="https://files.mastodon.social/cache/accounts/avatars/109/302/849/688/848/049/original/6ba7e772a1131f28.jpg">
+														</span>
+													</a>
+													<div class="_comp_status_header__accountWrapper">
+														<p class="_comp_status_header__name">
+															<a title="@matricardo@mas.to" data-id="109302849688848049" data-hover-card-account="109302849688848049" data-hover-card-reference="status" class="_comp_status_header__nameLink" aria-describedby="_r_4_" data-main-account-link="true" href="/@matricardo@mas.to">
+																<span class="display-name">
+																	<bdi>
+																		<strong class="display-name__html">Mat Ricardo</strong>
+																	</bdi>
+																</span>
+															</a>
+															<span aria-hidden="true">•</span>
+															<a class="_comp_status_header__date" href="/@matricardo@mas.to/117784227272069487">
+																<time datetime="2026-12-14T10:37:57.000Z" title="Dec 14, 2026, 10:37 AM">5h</time>
+															</a>
+														</p>
+														<p class="_comp_status_header__handle">
+															<a title="@matricardo@mas.to" data-id="109302849688848049" data-hover-card-account="109302849688848049" data-hover-card-reference="status" role="presentation" tabindex="-1" id="_r_4_" data-main-account-link="true" href="/@matricardo@mas.to">@matricardo@mas.to</a>
+														</p>
+													</div>
+												</header>
+												<div class="_comp_status__mainWrapper">
+													<div class="_comp_status__contentWrapper _comp_status__contentWarningBlur" id="_r_3_">
+														<div class="_comp_status_content__root">
+															<div lang="en" class="_comp_status_content__text">
+																<p>yep yep yep please</p>
+															</div>
+															<div>
+																<div data-color-scheme="dark" class="_comp_status_attachments__galleryWrapper _comp_status_attachments__galleryWrapperAspectForce">
+																	<div class="_comp_status__contentWarningBlur">
+																		<div class="media-gallery media-gallery--layout-1">
+																			<div class="media-gallery__item standalone media-gallery__item--tall media-gallery__item--wide">
+																				<canvas class="media-gallery__preview media-gallery__preview--hidden" width="32" height="32"></canvas>
+																				<a class="media-gallery__item-thumbnail" href="https://media.mas.to/media_attachments/files/117/784/227/125/587/353/original/a32e51a99781591d.webp" target="_blank" rel="noopener">
+																					<img alt="photo of adorable christmas lights designed by children - an xmas tree and a reindeer. text reads &quot;good news - in a world increasingly dominated by AI, Prague turned drawings by local kindergarten children into real life christmas lights that now brighten its streets&quot;" lang="en" srcset="https://files.mastodon.social/cache/media_attachments/files/117/784/227/237/231/202/original/2d34796cff6ddacd.webp 1080w, https://files.mastodon.social/cache/media_attachments/files/117/784/227/237/231/202/small/2d34796cff6ddacd.webp 474w" src="https://files.mastodon.social/cache/media_attachments/files/117/784/227/237/231/202/small/2d34796cff6ddacd.webp" sizes="518px">
+																				</a>
+																				<button type="button" aria-expanded="false" aria-controls="_r_8p_-popover" aria-haspopup="dialog" aria-describedby="_r_8q_" class="media-gallery__alt__label _comp_button__base _comp_button__xs _comp_button__media _comp_button__tonal _comp_button__expandHitArea">
+																					<span class="_comp_button__label">ALT</span>
+																				</button>
+																				<span hidden="" id="_r_8q_">Image description</span>
+																				<div class="media-gallery__item__badges"></div>
+																			</div>
+																		</div>
+																		<button type="button" class="_comp_status_attachments__gallerySpoilerButton _comp_button__iconOnly _comp_button__base _comp_button__xs _comp_button__media _comp_button__tonal _comp_button__expandHitArea">
+																			<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 256 256" class="icon icon-icon _comp_button__icon" title="" aria-hidden="true">
+																			</svg>
+																			<span class="sr-only">Hide</span>
+																		</button>
+																	</div>
+																</div>
+															</div>
+														</div>
+													</div>
+													<footer>
+														<div class="_comp_status__actions">
+															<button type="button" aria-labelledby="_r_6_" class="_comp_button__base _comp_button__sm _comp_button__neutral _comp_button__ghost _comp_button__clipPadding">
+																<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 256 256" class="icon icon-leading _comp_button__icon" title="" aria-hidden="true">
+																</svg>
+																<span class="_comp_button__label">
+																	<span class="animated-number">
+																		<span>10</span>
+																	</span>
+																</span>
+															</button>
+															<span hidden="" id="_r_6_">Reply</span>
+															<button type="button" aria-pressed="false" id="_r_7_-trigger" aria-haspopup="menu" aria-expanded="false" aria-labelledby="_r_8_" class="_comp_button__toggle _comp_button__base _comp_button__sm _comp_button__neutral _comp_button__ghost">
+																<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 256 256" class="icon icon-leading _comp_button__icon" title="" aria-hidden="true">
+																</svg>
+																<span class="_comp_button__label">
+																	<span class="animated-number">
+																		<span>427</span>
+																	</span>
+																</span>
+															</button>
+															<span hidden="" id="_r_8_">Boost or quote</span>
+															<button type="button" aria-pressed="false" aria-labelledby="_r_9_" class="_comp_status__actionsButtonGap _comp_button__toggle _comp_button__base _comp_button__sm _comp_button__neutral _comp_button__ghost">
+																<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 256 256" title="" aria-hidden="true" class="icon icon-leading _comp_button__icon _comp_status_like_burst_icon__likeBurstIcon">
+																	<circle class="_comp_status_like_burst_icon__ring" cx="128" cy="136" r="123" fill="none" stroke="currentColor" stroke-width="16"></circle>
+																	<g class="_comp_status_like_burst_icon__confetti">
+																		<circle cx="328" cy="74" r="14" fill="#ff8ac5"></circle>
+																		<circle cx="248" cy="307" r="14" fill="#66c8f5"></circle>
+																		<circle cx="3" cy="303" r="14" fill="#f5c542"></circle>
+																		<circle cx="-70" cy="69" r="14" fill="#71d4c2"></circle>
+																		<circle cx="131" cy="-73" r="14" fill="#cc8ef5"></circle>
+																	</g>
+																	<g class="_comp_status_like_burst_icon__confetti">
+																		<circle cx="379" cy="156" r="9" fill="#9b8af5"></circle>
+																		<circle cx="186" cy="381" r="9" fill="#7ed9c3"></circle>
+																		<circle cx="-87" cy="267" r="9" fill="#f59ec5"></circle>
+																		<circle cx="-63" cy="-28" r="9" fill="#66c8f5"></circle>
+																		<circle cx="225" cy="-97" r="9" fill="#ffb347"></circle>
+																	</g>
+																</svg>
+																<span class="_comp_button__label">
+																	<span class="animated-number">
+																		<span>658</span>
+																	</span>
+																</span>
+															</button>
+															<span hidden="" id="_r_9_">Like</span>
+															<button type="button" class="_comp_button__iconOnly _comp_button__base _comp_button__sm _comp_button__neutral _comp_button__ghost">
+																<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 256 256" class="icon icon-icon _comp_button__icon" title="" aria-hidden="true">
+																</svg>
+																<span class="sr-only">Share</span>
+															</button>
+															<button type="button" aria-pressed="false" class="_comp_button__toggle _comp_button__iconOnly _comp_button__base _comp_button__sm _comp_button__neutral _comp_button__ghost">
+																<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 256 256" class="icon icon-icon _comp_button__icon" title="" aria-hidden="true">
+																</svg>
+																<span class="sr-only">Save post</span>
+															</button>
+															<button type="button" id="_r_d_-trigger" aria-haspopup="menu" aria-expanded="false" class="_comp_button__iconOnly _comp_button__base _comp_button__sm _comp_button__neutral _comp_button__ghost">
+																<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 256 256" class="icon icon-icon _comp_button__icon" title="" aria-hidden="true">
+																</svg>
+																<span class="sr-only">More</span>
+															</button>
+														</div>
+													</footer>
+												</div>
+											</article>
+										</article>
+										<article class="" tabindex="-1" aria-posinset="2" aria-setsize="20" data-id="117785030064993144">
+											<article data-id="117785030064993144" data-variant="feed" class="_comp_status__root _comp_status__variantFeed focusable" tabindex="-1" aria-label="Mark A. Rayner,  Holiday version of the distracted boyfriend meme. #cat #cats #christmas #christmastree #bad #Photoshop, Dec 14, 02:02 PM, markarayner@mas.to">
+												<header class="_comp_status_header__root">
+													<a title="@markarayner@mas.to" data-id="109359853574825629" data-hover-card-account="109359853574825629" data-hover-card-reference="status" role="presentation" tabindex="-1" class="_comp_status_header__avatar" href="/@markarayner@mas.to">
+														<span class="account__avatar">
+															<img alt="" src="https://files.mastodon.social/cache/accounts/avatars/109/359/853/574/825/629/original/8f8e07f052f043dd.png">
+														</span>
+													</a>
+													<div class="_comp_status_header__accountWrapper">
+														<p class="_comp_status_header__name">
+															<a title="@markarayner@mas.to" data-id="109359853574825629" data-hover-card-account="109359853574825629" data-hover-card-reference="status" class="_comp_status_header__nameLink" aria-describedby="_r_g_" data-main-account-link="true" href="/@markarayner@mas.to">
+																<span class="display-name">
+																	<bdi>
+																		<strong class="display-name__html">Mark A. Rayner</strong>
+																	</bdi>
+																</span>
+															</a>
+															<span aria-hidden="true">•</span>
+															<a class="_comp_status_header__date" href="/@markarayner@mas.to/117785030064993144">
+																<time datetime="2026-12-14T14:02:06.000Z" title="Dec 14, 2026, 02:02 PM">2h</time>
+															</a>
+														</p>
+														<p class="_comp_status_header__handle">
+															<a title="@markarayner@mas.to" data-id="109359853574825629" data-hover-card-account="109359853574825629" data-hover-card-reference="status" role="presentation" tabindex="-1" id="_r_g_" data-main-account-link="true" href="/@markarayner@mas.to">@markarayner@mas.to</a>
+														</p>
+													</div>
+												</header>
+												<div class="_comp_status__mainWrapper">
+													<div class="_comp_status__contentWrapper _comp_status__contentWarningBlur" id="_r_f_">
+														<div class="_comp_status_content__root">
+															<div lang="en" class="_comp_status_content__text">
+																<p>Holiday version of the distracted boyfriend meme.
+																</p>
+															</div>
+															<div>
+																<div data-color-scheme="dark" class="_comp_status_attachments__galleryWrapper _comp_status_attachments__galleryWrapperAspectForce">
+																	<div class="_comp_status__contentWarningBlur">
+																		<div class="media-gallery media-gallery--layout-1">
+																			<div class="media-gallery__item standalone media-gallery__item--tall media-gallery__item--wide">
+																				<canvas class="media-gallery__preview media-gallery__preview--hidden" width="32" height="32"></canvas>
+																				<a class="media-gallery__item-thumbnail" href="https://media.mas.to/media_attachments/files/117/785/029/831/796/565/original/08396a91fa112f7e.jpeg" target="_blank" rel="noopener">
+																					<img alt="The distracted boyfriend meme, except the woman with the red dress is a chrismtas tree, the man is a cat and the girlfirend is a cat play station" lang="en" srcset="https://files.mastodon.social/cache/media_attachments/files/117/785/030/008/720/630/original/8b0d83b90a300f64.jpeg 898w, https://files.mastodon.social/cache/media_attachments/files/117/785/030/008/720/630/small/8b0d83b90a300f64.jpeg 411w" src="https://files.mastodon.social/cache/media_attachments/files/117/785/030/008/720/630/small/8b0d83b90a300f64.jpeg" sizes="415px">
+																				</a>
+																				<button type="button" aria-expanded="false" aria-controls="_r_8r_-popover" aria-haspopup="dialog" aria-describedby="_r_8s_" class="media-gallery__alt__label _comp_button__base _comp_button__xs _comp_button__media _comp_button__tonal _comp_button__expandHitArea">
+																					<span class="_comp_button__label">ALT</span>
+																				</button>
+																				<span hidden="" id="_r_8s_">Image description</span>
+																				<div class="media-gallery__item__badges"></div>
+																			</div>
+																		</div>
+																		<button type="button" class="_comp_status_attachments__gallerySpoilerButton _comp_button__iconOnly _comp_button__base _comp_button__xs _comp_button__media _comp_button__tonal _comp_button__expandHitArea">
+																			<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 256 256" class="icon icon-icon _comp_button__icon" title="" aria-hidden="true">
+																			</svg>
+																			<span class="sr-only">Hide</span>
+																		</button>
+																	</div>
+																</div>
+															</div>
+														</div>
+														<div class="_comp_status__hashtagsWrapper">
+															<div class="_comp_status__hashtags">
+																<button type="button" id="_r_i_-trigger" aria-haspopup="menu" aria-expanded="false" class="_comp_button__base _comp_button__xs _comp_button__neutral _comp_button__tonal">
+																	<span class="_comp_button__label">#cat</span>
+																</button>
+																<button type="button" id="_r_j_-trigger" aria-haspopup="menu" aria-expanded="false" class="_comp_button__base _comp_button__xs _comp_button__neutral _comp_button__tonal">
+																	<span class="_comp_button__label">#cats</span>
+																</button>
+																<button type="button" id="_r_k_-trigger" aria-haspopup="menu" aria-expanded="false" class="_comp_button__base _comp_button__xs _comp_button__neutral _comp_button__tonal">
+																	<span class="_comp_button__label">#christmas</span>
+																</button>
+																<button type="button" id="_r_l_-trigger" aria-haspopup="menu" aria-expanded="false" class="_comp_button__base _comp_button__xs _comp_button__neutral _comp_button__tonal">
+																	<span class="_comp_button__label">#christmastree</span>
+																</button>
+																<button type="button" id="_r_m_-trigger" aria-haspopup="menu" aria-expanded="false" class="_comp_button__base _comp_button__xs _comp_button__neutral _comp_button__tonal">
+																	<span class="_comp_button__label">#bad</span>
+																</button>
+																<button type="button" id="_r_n_-trigger" aria-haspopup="menu" aria-expanded="false" class="_comp_button__base _comp_button__xs _comp_button__neutral _comp_button__tonal">
+																	<span class="_comp_button__label">#Photoshop</span>
+																</button>
+															</div>
+														</div>
+													</div>
+													<footer>
+														<div class="_comp_status__actions">
+															<button type="button" aria-labelledby="_r_o_" class="_comp_button__base _comp_button__sm _comp_button__neutral _comp_button__ghost _comp_button__clipPadding">
+																<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 256 256" class="icon icon-leading _comp_button__icon" title="" aria-hidden="true">
+																</svg>
+																<span class="_comp_button__label">
+																	<span class="animated-number">
+																		<span>3</span>
+																	</span>
+																</span>
+															</button>
+															<span hidden="" id="_r_o_">Reply</span>
+															<button type="button" aria-pressed="false" id="_r_p_-trigger" aria-haspopup="menu" aria-expanded="false" aria-labelledby="_r_q_" class="_comp_button__toggle _comp_button__base _comp_button__sm _comp_button__neutral _comp_button__ghost">
+																<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 256 256" class="icon icon-leading _comp_button__icon" title="" aria-hidden="true">
+																</svg>
+																<span class="_comp_button__label">
+																	<span class="animated-number">
+																		<span>142</span>
+																	</span>
+																</span>
+															</button>
+															<span hidden="" id="_r_q_">Boost or quote</span>
+															<button type="button" aria-pressed="false" aria-labelledby="_r_r_" class="_comp_status__actionsButtonGap _comp_button__toggle _comp_button__base _comp_button__sm _comp_button__neutral _comp_button__ghost">
+																<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 256 256" title="" aria-hidden="true" class="icon icon-leading _comp_button__icon _comp_status_like_burst_icon__likeBurstIcon">
+																	<circle class="_comp_status_like_burst_icon__ring" cx="128" cy="136" r="123" fill="none" stroke="currentColor" stroke-width="16"></circle>
+																	<g class="_comp_status_like_burst_icon__confetti">
+																		<circle cx="328" cy="74" r="14" fill="#ff8ac5"></circle>
+																		<circle cx="248" cy="307" r="14" fill="#66c8f5"></circle>
+																		<circle cx="3" cy="303" r="14" fill="#f5c542"></circle>
+																		<circle cx="-70" cy="69" r="14" fill="#71d4c2"></circle>
+																		<circle cx="131" cy="-73" r="14" fill="#cc8ef5"></circle>
+																	</g>
+																	<g class="_comp_status_like_burst_icon__confetti">
+																		<circle cx="379" cy="156" r="9" fill="#9b8af5"></circle>
+																		<circle cx="186" cy="381" r="9" fill="#7ed9c3"></circle>
+																		<circle cx="-87" cy="267" r="9" fill="#f59ec5"></circle>
+																		<circle cx="-63" cy="-28" r="9" fill="#66c8f5"></circle>
+																		<circle cx="225" cy="-97" r="9" fill="#ffb347"></circle>
+																	</g>
+																</svg>
+																<span class="_comp_button__label">
+																	<span class="animated-number">
+																		<span>209</span>
+																	</span>
+																</span>
+															</button>
+															<span hidden="" id="_r_r_">Like</span>
+															<button type="button" class="_comp_button__iconOnly _comp_button__base _comp_button__sm _comp_button__neutral _comp_button__ghost">
+																<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 256 256" class="icon icon-icon _comp_button__icon" title="" aria-hidden="true">
+																</svg>
+																<span class="sr-only">Share</span>
+															</button>
+															<button type="button" aria-pressed="false" class="_comp_button__toggle _comp_button__iconOnly _comp_button__base _comp_button__sm _comp_button__neutral _comp_button__ghost">
+																<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 256 256" class="icon icon-icon _comp_button__icon" title="" aria-hidden="true">
+																</svg>
+																<span class="sr-only">Save post</span>
+															</button>
+															<button type="button" id="_r_v_-trigger" aria-haspopup="menu" aria-expanded="false" class="_comp_button__iconOnly _comp_button__base _comp_button__sm _comp_button__neutral _comp_button__ghost">
+																<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 256 256" class="icon icon-icon _comp_button__icon" title="" aria-hidden="true">
+																</svg>
+																<span class="sr-only">More</span>
+															</button>
+														</div>
+													</footer>
+												</div>
+											</article>
+										</article>
+										<article class="" tabindex="-1" aria-posinset="3" aria-setsize="20" data-id="117785316444234558">
+											<article data-id="117785316444234558" data-variant="feed" class="focusable" tabindex="-1">
+												<span>Cat 🐈🥗 (D.Burch)</span>
+												<span>&lt;p&gt;Captain Tuna has exactly one black toe bean&lt;/p&gt;&lt;p&gt;📸by &lt;a href="https://reddit.com/comments/1wpz2as" rel="nofollow noopener" target="_blank"&gt;hhhhhhd5&lt;/a&gt;&lt;/p&gt;</span>
+											</article>
+										</article>
+										<article class="" tabindex="-1" aria-posinset="4" aria-setsize="20" data-id="117784763904486807">
+											<article data-id="117784763904486807" data-variant="feed" class="focusable" tabindex="-1">
+												<span>abadidea</span>
+												<span>&lt;p&gt;You can always write down a task you already remembered to do on your todo list and immediately cross it off. It's always morally correct to give yourself credit&lt;/p&gt;</span>
+											</article>
+										</article>
+										<article class="" tabindex="-1" aria-posinset="5" aria-setsize="20" data-id="117784738244497436">
+											<article data-id="117784738244497436" data-variant="feed" class="focusable" tabindex="-1">
+												<span>Sheldon</span>
+												<span>&lt;p&gt;I can't believe someone is threatening me with a good time. &lt;/p&gt;&lt;p&gt;&lt;a href="https://sfba.social/tags/AI" class="mention hashtag" rel="nofollow noopener" target="_blank"&gt;#&lt;span&gt;AI&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;</span>
+											</article>
+										</article>
+										<article class="" tabindex="-1" aria-posinset="6" aria-setsize="20" data-id="117785098267200625">
+											<article data-id="117785098267200625" data-variant="feed" class="focusable" tabindex="-1">
+												<span>Prof. Sam Lawler</span>
+												<span>&lt;p&gt;Ooof, sending demanding, threatening letters about satellites to the people/organizations fighting the satellites is very much not helpful.  Please don&amp;#39;t do that.  I don&amp;#39;t have time to deal with that.  &lt;/p&gt;&lt;p&gt;Now I get to spend a bunch of time figuring out how to respond to a demanding, threatening letter from a random person to an organization I&amp;#39;m involved in, where the organization is 100% overworked volunteers who are trying to fight satellites and advocate for science. Shit.&lt;/p&gt;</span>
+											</article>
+										</article>
+										<article class="" tabindex="-1" aria-posinset="7" aria-setsize="20" data-id="117785357107869865">
+											<article data-id="117785357107869865" data-variant="feed" class="focusable" tabindex="-1">
+												<span>captain acab :antifa:🏳️‍🌈🇵🇸</span>
+												<span>&lt;p&gt;we wish Iraqi journalist Muntadhar al-Zaidi a very happy anniversary of the time he threw his shoes at George W Bush 🫡&lt;/p&gt;</span>
+											</article>
+										</article>
+										<article class="" tabindex="-1" aria-posinset="8" aria-setsize="20" data-id="117784125425963409">
+											<article data-id="117784125425963409" data-variant="feed" class="focusable" tabindex="-1">
+												<span>Laura :bongoCat:</span>
+												<span>&lt;p&gt;Found on twitter &lt;br /&gt;I like&lt;/p&gt;</span>
+											</article>
+										</article>
+										<article class="" tabindex="-1" aria-posinset="9" aria-setsize="20" data-id="117785165387093236">
+											<article data-id="117785165387093236" data-variant="feed" class="focusable" tabindex="-1">
+												<span>J. L. Westover</span>
+												<span>&lt;p&gt;Secret Panel HERE 🎁 &lt;a href="https://patreon.com/mrlovenstein/posts/passed-down-109646237" target="_blank" rel="nofollow noopener" translate="no"&gt;&lt;span class="invisible"&gt;https://&lt;/span&gt;&lt;span class="ellipsis"&gt;patreon.com/mrlovenstein/posts&lt;/span&gt;&lt;span class="invisible"&gt;/passed-down-109646237&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;</span>
+											</article>
+										</article>
+										<article class="" tabindex="-1" aria-posinset="10" aria-setsize="20" data-id="117784793090897193">
+											<article data-id="117784793090897193" data-variant="feed" class="focusable" tabindex="-1">
+												<span>🌈 ☯️Teresita🐧👭</span>
+												<span>&lt;p&gt;&lt;a href="https://techhub.social/tags/DickVanDyke" class="mention hashtag" rel="nofollow noopener" target="_blank"&gt;#&lt;span&gt;DickVanDyke&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;</span>
+											</article>
+										</article>
+										<article class="" tabindex="-1" aria-posinset="11" aria-setsize="20" data-id="117785025198848305">
+											<article data-id="117785025198848305" data-variant="feed" class="focusable" tabindex="-1">
+												<span>DJDarren</span>
+												<span>&lt;p&gt;Curse you, Ea-nāṣir!&lt;/p&gt;&lt;p&gt;&lt;a href="https://mendeddrum.org/tags/MesopotamianPoorQualityCopperScene" class="mention hashtag" rel="nofollow noopener" target="_blank"&gt;#&lt;span&gt;MesopotamianPoorQualityCopperScene&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;</span>
+											</article>
+										</article>
+										<article class="" tabindex="-1" aria-posinset="12" aria-setsize="20" data-id="117785232162535861">
+											<article data-id="117785232162535861" data-variant="feed" class="focusable" tabindex="-1">
+												<span>Nick</span>
+												<span>&lt;p&gt;“Picture AI being banned with no warning”&lt;/p&gt;</span>
+											</article>
+										</article>
+										<article class="" tabindex="-1" aria-posinset="13" aria-setsize="20" data-id="117785172316475984">
+											<article data-id="117785172316475984" data-variant="feed" class="focusable" tabindex="-1">
+												<span>Foxes in Love</span>
+												<span>&lt;p&gt;&lt;a href="https://social.neonpaws.digital/tags/foxesInLove" class="mention hashtag" rel="nofollow noopener" target="_blank"&gt;#&lt;span&gt;foxesInLove&lt;/span&gt;&lt;/a&gt; &lt;a href="https://social.neonpaws.digital/tags/comic" class="mention hashtag" rel="nofollow noopener" target="_blank"&gt;#&lt;span&gt;comic&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://bsky.app/profile/foxes-in-love.bsky.social/post/3n4n5rqc2t22w" rel="nofollow noopener" translate="no" target="_blank"&gt;&lt;span class="invisible"&gt;https://&lt;/span&gt;&lt;span class="ellipsis"&gt;bsky.app/profile/foxes-in-love&lt;/span&gt;&lt;span class="invisible"&gt;.bsky.social/post/3n4n5rqc2t22w&lt;/span&gt;&lt;/a&gt;&lt;br&gt;Copyright: &lt;a href="https://foxesinlove.net" rel="nofollow noopener" translate="no" target="_blank"&gt;&lt;span class="invisible"&gt;https://&lt;/span&gt;&lt;span class=""&gt;foxesinlove.net&lt;/span&gt;&lt;span class="invisible"&gt;&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;</span>
+											</article>
+										</article>
+										<article class="" tabindex="-1" aria-posinset="14" aria-setsize="20" data-id="117784720821345875">
+											<article data-id="117784720821345875" data-variant="feed" class="focusable" tabindex="-1">
+												<span>J. Nathan Matias 🦣</span>
+												<span>&lt;p&gt;These nurses joined together to discover that the app for getting work was offering them different pay for the same job. Then the company started shutting down their accounts and sending legal threats.&lt;/p&gt;&lt;p&gt;Astonishing report by More Perfect Union &amp;amp; the AI Now Institute about algorithmic wage discrimination. &lt;/p&gt;&lt;p&gt;cc &lt;span class="h-card" translate="no"&gt;&lt;a href="https://mamot.fr/@pluralistic" class="u-url mention" rel="nofollow noopener" target="_blank"&gt;@&lt;span&gt;pluralistic&lt;/span&gt;&lt;/a&gt;&lt;/span&gt; &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=yup6xlPWilU" rel="nofollow noopener" translate="no" target="_blank"&gt;&lt;span class="invisible"&gt;https://www.&lt;/span&gt;&lt;span class=""&gt;youtube.com/watch?v=yup6xlPWilU&lt;/span&gt;&lt;span class="invisible"&gt;&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;</span>
+											</article>
+										</article>
+										<article class="" tabindex="-1" aria-posinset="15" aria-setsize="20" data-id="117784321139504118">
+											<article data-id="117784321139504118" data-variant="feed" class="focusable" tabindex="-1">
+												<span>Greenpeace International</span>
+												<span>&lt;p&gt;Up to a MILLION Musk data centre satellites, approved by the US regulator with no environmental review. Potential catastrophic consequences for astronomical research worldwide.&lt;/p&gt;&lt;p&gt;Space is a global COMMONS. Nobody should get to clutter it for PROFIT.&lt;/p&gt;&lt;p&gt;Billionaires and Big Tech are out of control.&lt;/p&gt;&lt;p&gt;&lt;a href="https://mastodon.social/tags/space" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;space&lt;/span&gt;&lt;/a&gt; &lt;a href="https://mastodon.social/tags/spaceX" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;spaceX&lt;/span&gt;&lt;/a&gt; &lt;a href="https://mastodon.social/tags/astronomy" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;astronomy&lt;/span&gt;&lt;/a&gt; &lt;a href="https://mastodon.social/tags/datacentres" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;datacentres&lt;/span&gt;&lt;/a&gt; &lt;a href="https://mastodon.social/tags/tech" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;tech&lt;/span&gt;&lt;/a&gt; &lt;a href="https://mastodon.social/tags/ai" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;ai&lt;/span&gt;&lt;/a&gt; &lt;a href="https://mastodon.social/tags/musk" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;musk&lt;/span&gt;&lt;/a&gt; &lt;a href="https://mastodon.social/tags/fcc" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;fcc&lt;/span&gt;&lt;/a&gt; &lt;a href="https://mastodon.social/tags/bigtech" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;bigtech&lt;/span&gt;&lt;/a&gt; &lt;a href="https://mastodon.social/tags/timetoresist" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;timetoresist&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;</span>
+											</article>
+										</article>
+										<article class="" tabindex="-1" aria-posinset="16" aria-setsize="20" data-id="117785050809089629">
+											<article data-id="117785050809089629" data-variant="feed" class="focusable" tabindex="-1">
+												<span>LibreOffice</span>
+												<span>&lt;p&gt;Why we have already won, whatever happens&lt;br&gt;&lt;a href="https://blog.documentfoundation.org/blog/2026/12/14/why-we-have-already-won-whatever-happens/" rel="nofollow noopener" translate="no" target="_blank"&gt;&lt;span class="invisible"&gt;https://&lt;/span&gt;&lt;span class="ellipsis"&gt;blog.documentfoundation.org/bl&lt;/span&gt;&lt;span class="invisible"&gt;og/2026/12/14/why-we-have-already-won-whatever-happens/&lt;/span&gt;&lt;/a&gt;&lt;br&gt;&lt;a href="https://fosstodon.org/tags/libreoffice" class="mention hashtag" rel="nofollow noopener" target="_blank"&gt;#&lt;span&gt;libreoffice&lt;/span&gt;&lt;/a&gt; &lt;a href="https://fosstodon.org/tags/tdforg" class="mention hashtag" rel="nofollow noopener" target="_blank"&gt;#&lt;span&gt;tdforg&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;</span>
+											</article>
+										</article>
+										<article class="" tabindex="-1" aria-posinset="17" aria-setsize="20" data-id="117785143762441380">
+											<article data-id="117785143762441380" data-variant="feed" class="focusable" tabindex="-1">
+												<span>ProPublica</span>
+												<span>&lt;p&gt;NEW: Doug Wilson, a prominent Christian nationalist, has gained influence with the ascent of Donald Trump and Pete Hegseth, who counts him as a spiritual adviser. &lt;/p&gt;&lt;p&gt;Many women say they left his denomination because of how it handled domestic violence and abuse. &lt;br&gt;&lt;a href="https://www.propublica.org/article/doug-wilson-crec-church-abuse?utm_source=mastodon&amp;amp;utm_medium=social&amp;amp;utm_campaign=mastodon-post" rel="nofollow noopener" translate="no" target="_blank"&gt;&lt;span class="invisible"&gt;https://www.&lt;/span&gt;&lt;span class="ellipsis"&gt;propublica.org/article/doug-wi&lt;/span&gt;&lt;span class="invisible"&gt;lson-crec-church-abuse?utm_source=mastodon&amp;amp;utm_medium=social&amp;amp;utm_campaign=mastodon-post&lt;/span&gt;&lt;/a&gt; &lt;/p&gt;&lt;p&gt;&lt;a href="https://newsie.social/tags/News" class="mention hashtag" rel="nofollow noopener" target="_blank"&gt;#&lt;span&gt;News&lt;/span&gt;&lt;/a&gt; &lt;a href="https://newsie.social/tags/Christianity" class="mention hashtag" rel="nofollow noopener" target="_blank"&gt;#&lt;span&gt;Christianity&lt;/span&gt;&lt;/a&gt; &lt;a href="https://newsie.social/tags/Religion" class="mention hashtag" rel="nofollow noopener" target="_blank"&gt;#&lt;span&gt;Religion&lt;/span&gt;&lt;/a&gt; &lt;a href="https://newsie.social/tags/Trump" class="mention hashtag" rel="nofollow noopener" target="_blank"&gt;#&lt;span&gt;Trump&lt;/span&gt;&lt;/a&gt; &lt;a href="https://newsie.social/tags/PeteHegseth" class="mention hashtag" rel="nofollow noopener" target="_blank"&gt;#&lt;span&gt;PeteHegseth&lt;/span&gt;&lt;/a&gt; &lt;a href="https://newsie.social/tags/Women" class="mention hashtag" rel="nofollow noopener" target="_blank"&gt;#&lt;span&gt;Women&lt;/span&gt;&lt;/a&gt; &lt;a href="https://newsie.social/tags/Church" class="mention hashtag" rel="nofollow noopener" target="_blank"&gt;#&lt;span&gt;Church&lt;/span&gt;&lt;/a&gt; &lt;a href="https://newsie.social/tags/Abuse" class="mention hashtag" rel="nofollow noopener" target="_blank"&gt;#&lt;span&gt;Abuse&lt;/span&gt;&lt;/a&gt; &lt;a href="https://newsie.social/tags/DomesticViolence" class="mention hashtag" rel="nofollow noopener" target="_blank"&gt;#&lt;span&gt;DomesticViolence&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;</span>
+											</article>
+										</article>
+										<article class="" tabindex="-1" aria-posinset="18" aria-setsize="20" data-id="117784786544667939">
+											<article data-id="117784786544667939" data-variant="feed" class="focusable" tabindex="-1">
+												<span>geekysteven</span>
+												<span></span>
+											</article>
+										</article>
+										<article class="" tabindex="-1" aria-posinset="19" aria-setsize="20" data-id="117783889635184262">
+											<article data-id="117783889635184262" data-variant="feed" class="focusable" tabindex="-1">
+												<span>Women of Open Source</span>
+												<span>&lt;p&gt;Hello fediverse! 👋 Wow, over 500 of you found us in our first week, thank you so much! A few folks asked for an &lt;a href="https://hachyderm.io/tags/introduction" class="mention hashtag" rel="nofollow noopener" target="_blank"&gt;#&lt;span&gt;introduction&lt;/span&gt;&lt;/a&gt;, so here goes 💜&lt;/p&gt;&lt;p&gt;We're Women of Open Source, a global community supporting, celebrating and amplifying women, non-binary and gender non-conforming people in open source, whether you're a seasoned maintainer or just finding your way in.&lt;/p&gt;&lt;p&gt;🧵 1/3&lt;/p&gt;</span>
+											</article>
+										</article>
+										<article class="" tabindex="-1" aria-posinset="20" aria-setsize="20" data-id="117785453160893429">
+											<article data-id="117785453160893429" data-variant="feed" class="focusable" tabindex="-1">
+												<span>Jack Daniel (often offline)</span>
+												<span>&lt;p&gt;As proof that I am a true cybersecurity visionary, I got the fuck out.&lt;/p&gt;</span>
+											</article>
+										</article>
+										<button type="button" class="load-more">Load more</button>
+									</div>
+								</div>
+							</div>
+						</main>
+					</div>
+					<div role="status" aria-live="polite" class="notification-list"></div>
+					<div></div>
+					<div class="modal-root"></div>
+					<div class="upload-area">
+						<div class="upload-area__drop">
+							<div class="upload-area__background"></div>
+							<div class="upload-area__content">Drag &amp; drop to upload</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+</body></html>

@@ -1,0 +1,184 @@
+{
+  "page_id": "0004",
+  "url": "https://www.prothomalo.com/business/corporate/1axxinu5uy",
+  "model_key": "ollama-text",
+  "modality": "dom",
+  "overall_score": 3.0,
+  "overall_confidence": 0.7,
+  "heuristics": [
+    {
+      "id": "H1",
+      "name": "System Status",
+      "score": 3,
+      "confidence": 0.8,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.8,
+          "evidence_source": "dom_structure",
+          "element": "GDPR notice",
+          "evidence": "GDPR notice is present but lacks loading status indicators",
+          "recommendation": "Add loading indicators for dynamic content"
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "User Control and Freedom",
+      "score": 2,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.7,
+          "evidence_source": "dom_structure",
+          "element": "login button",
+          "evidence": "Login button lacks cancel functionality",
+          "recommendation": "Add cancel option for login form"
+        }
+      ]
+    },
+    {
+      "id": "H3",
+      "name": "Consistency and Standards",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.9,
+          "evidence_source": "dom_structure",
+          "element": "navigation menu",
+          "evidence": "Navigation menu has inconsistent icon labeling",
+          "recommendation": "Standardize icon labels with text alternatives"
+        }
+      ]
+    },
+    {
+      "id": "H4",
+      "name": "Error Prevention",
+      "score": 2,
+      "confidence": 0.6,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.6,
+          "evidence_source": "dom_structure",
+          "element": "login form",
+          "evidence": "Login form is not visible in truncated DOM",
+          "recommendation": "Ensure error prevention mechanisms are visible"
+        }
+      ]
+    },
+    {
+      "id": "H5",
+      "name": "Recognition Over Recall",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.9,
+          "evidence_source": "dom_structure",
+          "element": "navigation menu",
+          "evidence": "Navigation menu uses consistent labels",
+          "recommendation": "Maintain consistent labeling for recognition"
+        }
+      ]
+    },
+    {
+      "id": "H6",
+      "name": "Flexibility and Efficiency",
+      "score": 3,
+      "confidence": 0.8,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.8,
+          "evidence_source": "dom_structure",
+          "element": "search bar",
+          "evidence": "Search bar is present but lacks keyboard shortcuts",
+          "recommendation": "Add keyboard shortcuts for efficient navigation"
+        }
+      ]
+    },
+    {
+      "id": "H7",
+      "name": "Aesthetic and Minimalist Design",
+      "score": 3,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.7,
+          "evidence_source": "dom_structure",
+          "element": "header",
+          "evidence": "Header contains multiple SVG icons which may clutter interface",
+          "recommendation": "Simplify header with fewer icons"
+        }
+      ]
+    },
+    {
+      "id": "H8",
+      "name": "Help and Documentation",
+      "score": 2,
+      "confidence": 0.6,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.6,
+          "evidence_source": "dom_structure",
+          "element": "privacy policy",
+          "evidence": "Only privacy policy link is present, no other help resources",
+          "recommendation": "Add FAQ or help center links"
+        }
+      ]
+    },
+    {
+      "id": "H9",
+      "name": "Documentation",
+      "score": 3,
+      "confidence": 0.8,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.8,
+          "evidence_source": "dom_structure",
+          "element": "privacy policy",
+          "evidence": "Privacy policy link is present but no other documentation",
+          "recommendation": "Add additional documentation resources"
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "name": "User Performance",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.9,
+          "evidence_source": "dom_structure",
+          "element": "search bar",
+          "evidence": "Search bar supports efficient task completion",
+          "recommendation": "Maintain search functionality for performance"
+        }
+      ]
+    }
+  ],
+  "summary": "The website has a clean layout with clear navigation and privacy policy, but lacks error prevention mechanisms, user control features, and comprehensive documentation. The truncated DOM limits visibility of potential issues, reducing confidence in some evaluations.",
+  "runtime_metrics": {
+    "model_id": "qwen3-text-usability",
+    "provider": "ollama",
+    "latency_sec": 233.61,
+    "usage": {
+      "prompt_tokens": 4985,
+      "completion_tokens": 2290,
+      "total_tokens": 7275
+    },
+    "dom_chars_original": 652155,
+    "dom_chars_sent": 12000,
+    "dom_truncated": true
+  }
+}

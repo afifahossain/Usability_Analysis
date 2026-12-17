@@ -1,0 +1,130 @@
+{
+  "page_id": "0003",
+  "url": "https://www.lonelyplanet.com/articles/norway-fjords",
+  "model_key": "ollama-text",
+  "modality": "dom",
+  "overall_score": 4.3,
+  "overall_confidence": 0.75,
+  "heuristics": [
+    {
+      "id": "H1",
+      "name": "System Status",
+      "score": 4,
+      "confidence": 0.6,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.6,
+          "evidence_source": "dom_structure",
+          "element": "no explicit loading indicators or error messages visible in the DOM",
+          "evidence": "The DOM does not show any explicit system status indicators or error messages, though the site may use JavaScript to handle these states.",
+          "recommendation": "Add visible indicators for loading states and error messages to improve user awareness."
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "Match Between System and Real World",
+      "score": 5,
+      "confidence": 0.9,
+      "issues": []
+    },
+    {
+      "id": "H3",
+      "name": "User Control and Freedom",
+      "score": 5,
+      "confidence": 0.9,
+      "issues": []
+    },
+    {
+      "id": "H4",
+      "name": "Consistency and Standards",
+      "score": 5,
+      "confidence": 0.9,
+      "issues": []
+    },
+    {
+      "id": "H5",
+      "name": "Error Prevention",
+      "score": 3,
+      "confidence": 0.5,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.5,
+          "evidence_source": "dom_structure",
+          "element": "no visible form elements or validation logic",
+          "evidence": "The DOM does not include any form elements or validation logic, making it impossible to assess error prevention mechanisms.",
+          "recommendation": "Implement form validation and error prevention strategies for interactive elements."
+        }
+      ]
+    },
+    {
+      "id": "H6",
+      "name": "Recognition Over Recall",
+      "score": 5,
+      "confidence": 0.9,
+      "issues": []
+    },
+    {
+      "id": "H7",
+      "name": "Flexibility and Efficiency",
+      "score": 5,
+      "confidence": 0.9,
+      "issues": []
+    },
+    {
+      "id": "H8",
+      "name": "Aesthetic and Minimalist Design",
+      "score": 5,
+      "confidence": 0.9,
+      "issues": []
+    },
+    {
+      "id": "H9",
+      "name": "Help and Documentation",
+      "score": 3,
+      "confidence": 0.5,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.5,
+          "evidence_source": "dom_structure",
+          "element": "no visible help documentation links",
+          "evidence": "The DOM does not include any visible help or documentation links, making it difficult for users to find assistance.",
+          "recommendation": "Add prominent help documentation links or tooltips for complex features."
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "name": "Documentation",
+      "score": 3,
+      "confidence": 0.5,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.5,
+          "evidence_source": "dom_structure",
+          "element": "no visible documentation links",
+          "evidence": "The DOM does not include any visible documentation links, which is critical for users needing guidance.",
+          "recommendation": "Include documentation links or a help section for complex features."
+        }
+      ]
+    }
+  ],
+  "summary": "The Lonely Planet website demonstrates strong usability in most areas, with a clean, consistent design and user control features. However, it lacks error prevention mechanisms and visible help/documentation links, which could hinder user experience for complex interactions. The truncated DOM limits the ability to fully assess certain aspects, particularly form validation and documentation availability. Improvements in these areas would enhance the site's usability for all users.",
+  "runtime_metrics": {
+    "model_id": "qwen3:8b",
+    "provider": "ollama",
+    "latency_sec": 31.696,
+    "usage": {
+      "prompt_tokens": 3831,
+      "completion_tokens": 1449,
+      "total_tokens": 5280
+    },
+    "dom_chars_original": 1516510,
+    "dom_chars_sent": 12000,
+    "dom_truncated": true
+  }
+}

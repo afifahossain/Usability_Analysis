@@ -1,0 +1,175 @@
+{
+  "page_id": "0010",
+  "url": "https://www.goodreads.com/en/book/show/61884832-all-the-sinners-bleed",
+  "model_key": "ollama-text",
+  "modality": "dom",
+  "overall_score": 3.2,
+  "overall_confidence": 0.6,
+  "heuristics": [
+    {
+      "id": "H1",
+      "name": "System Status",
+      "score": 3,
+      "confidence": 0.5,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.5,
+          "evidence_source": "dom_structure",
+          "element": "Loading state",
+          "evidence": "Loading state is present but no progress bar or error messages are visible in the truncated DOM",
+          "recommendation": "Display progress bar with percentage and error messages for failed operations"
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "Match Between System and Real World",
+      "score": 4,
+      "confidence": 0.6,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.6,
+          "evidence_source": "dom_structure",
+          "element": "Navigation labels",
+          "evidence": "Navigation labels like 'My Books' and 'Browse ▾' match real-world expectations",
+          "recommendation": "Maintain consistent terminology across all UI elements"
+        }
+      ]
+    },
+    {
+      "id": "H3",
+      "name": "User Control and Freedom",
+      "score": 3,
+      "confidence": 0.5,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.5,
+          "evidence_source": "dom_structure",
+          "element": "Navigation",
+          "evidence": "No visible 'Cancel' or 'Back' options for user navigation",
+          "recommendation": "Add clear 'Cancel' or 'Back' buttons for user control"
+        }
+      ]
+    },
+    {
+      "id": "H4",
+      "name": "Consistency and Standards",
+      "score": 5,
+      "confidence": 0.7,
+      "issues": []
+    },
+    {
+      "id": "H5",
+      "name": "Error Prevention",
+      "score": 2,
+      "confidence": 0.4,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.4,
+          "evidence_source": "dom_structure",
+          "element": "Form elements",
+          "evidence": "No visible form validation or error prevention mechanisms",
+          "recommendation": "Implement form validation and error prevention for user actions"
+        }
+      ]
+    },
+    {
+      "id": "H6",
+      "name": "Recognition Over Recall",
+      "score": 4,
+      "confidence": 0.6,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.6,
+          "evidence_source": "dom_structure",
+          "element": "Navigation",
+          "evidence": "Navigation labels are visible but no visual cues for hierarchy",
+          "recommendation": "Add visual cues for navigation hierarchy"
+        }
+      ]
+    },
+    {
+      "id": "H7",
+      "name": "Flexibility and Efficiency",
+      "score": 3,
+      "confidence": 0.5,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.5,
+          "evidence_source": "dom_structure",
+          "element": "Shortcuts",
+          "evidence": "No visible keyboard shortcuts for power users",
+          "recommendation": "Add keyboard shortcuts for advanced users"
+        }
+      ]
+    },
+    {
+      "id": "H8",
+      "name": "Aesthetic and Minimalist Design",
+      "score": 4,
+      "confidence": 0.6,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.6,
+          "evidence_source": "dom_structure",
+          "element": "Layout",
+          "evidence": "Layout is clean but may have visual clutter from multiple links",
+          "recommendation": "Simplify layout to reduce visual clutter"
+        }
+      ]
+    },
+    {
+      "id": "H9",
+      "name": "Help and Documentation",
+      "score": 2,
+      "confidence": 0.4,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.4,
+          "evidence_source": "dom_structure",
+          "element": "Help links",
+          "evidence": "No visible help or documentation links",
+          "recommendation": "Add help documentation and support links"
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "name": "Documentation",
+      "score": 2,
+      "confidence": 0.4,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.4,
+          "evidence_source": "dom_structure",
+          "element": "Documentation",
+          "evidence": "No visible documentation or help sections",
+          "recommendation": "Add documentation and support resources"
+        }
+      ]
+    }
+  ],
+  "summary": "The page has a loading state but lacks progress indicators and error messages. Navigation labels are consistent but lack visual cues. No user control options or error prevention mechanisms are present. The layout is clean but may have visual clutter. Help and documentation are missing entirely.",
+  "runtime_metrics": {
+    "model_id": "qwen3-text-usability",
+    "provider": "ollama",
+    "latency_sec": 174.703,
+    "usage": {
+      "prompt_tokens": 4504,
+      "completion_tokens": 1897,
+      "total_tokens": 6401
+    },
+    "dom_chars_original": 450278,
+    "dom_chars_sent": 12000,
+    "dom_truncated": true
+  }
+}

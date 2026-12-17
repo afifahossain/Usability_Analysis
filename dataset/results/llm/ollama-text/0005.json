@@ -1,0 +1,157 @@
+{
+  "page_id": "0005",
+  "url": "https://www.epicurious.com/recipes/food/views/ba-syn-sheet-pan-sausage-greens-croutons#intcid=a4e4d824-dd12-432e-8c64-0ab8a264a629",
+  "model_key": "ollama-text",
+  "modality": "dom",
+  "overall_score": 3.4,
+  "overall_confidence": 0.7,
+  "heuristics": [
+    {
+      "id": "H1",
+      "name": "System Status",
+      "score": 3,
+      "confidence": 0.6,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.6,
+          "evidence_source": "dom_structure",
+          "element": "fides-overlay",
+          "evidence": "The privacy consent modal is hidden by default and requires user interaction to view, which may obscure system status information.",
+          "recommendation": "Display essential system status information prominently without requiring user interaction."
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "Match Between System and Real World",
+      "score": 4,
+      "confidence": 0.8,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.8,
+          "evidence_source": "visible_ui",
+          "element": "crouton-image",
+          "evidence": "The crouton image is used to represent the recipe ingredient, which aligns with real-world objects.",
+          "recommendation": "Ensure all icons and symbols are clearly associated with their real-world counterparts."
+        }
+      ]
+    },
+    {
+      "id": "H3",
+      "name": "User Control and Freedom",
+      "score": 4,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.7,
+          "evidence_source": "dom_structure",
+          "element": "fides-close-button",
+          "evidence": "A close button exists for the privacy modal, but the modal's content may be mandatory to dismiss.",
+          "recommendation": "Allow users to close non-essential modals without requiring explicit consent."
+        }
+      ]
+    },
+    {
+      "id": "H4",
+      "name": "Consistency and Standards",
+      "score": 4,
+      "confidence": 0.8,
+      "issues": []
+    },
+    {
+      "id": "H5",
+      "name": "Error Prevention",
+      "score": 3,
+      "confidence": 0.6,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.6,
+          "evidence_source": "dom_structure",
+          "element": "fides-overlay",
+          "evidence": "The privacy consent modal may prevent users from proceeding without accepting terms, which could lead to errors.",
+          "recommendation": "Provide clear options to skip or defer non-essential modals."
+        }
+      ]
+    },
+    {
+      "id": "H6",
+      "name": "Recognition Over Recall",
+      "score": 4,
+      "confidence": 0.8,
+      "issues": []
+    },
+    {
+      "id": "H7",
+      "name": "Flexibility and Efficiency",
+      "score": 3,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.7,
+          "evidence_source": "dom_structure",
+          "element": "fides-overlay",
+          "evidence": "The privacy modal may interrupt user flow and reduce efficiency.",
+          "recommendation": "Prioritize essential content and minimize interruptions for core tasks."
+        }
+      ]
+    },
+    {
+      "id": "H8",
+      "name": "Aesthetic and Minimalist Design",
+      "score": 4,
+      "confidence": 0.8,
+      "issues": []
+    },
+    {
+      "id": "H9",
+      "name": "Help and Documentation",
+      "score": 2,
+      "confidence": 0.6,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.6,
+          "evidence_source": "dom_structure",
+          "element": "search-bar",
+          "evidence": "No explicit help documentation is provided for recipe navigation or content.",
+          "recommendation": "Include accessible help documentation or tooltips for complex interactions."
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "name": "Documentation",
+      "score": 3,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.7,
+          "evidence_source": "dom_structure",
+          "element": "meta-description",
+          "evidence": "Basic meta description is present but lacks detailed documentation for advanced features.",
+          "recommendation": "Provide comprehensive documentation for complex features and user interactions."
+        }
+      ]
+    }
+  ],
+  "summary": "The recipe page has a clean layout with clear content, but the mandatory privacy modal interrupts user flow and lacks clear documentation. The truncated DOM limits confidence in some assessments, particularly for system status and error prevention.",
+  "runtime_metrics": {
+    "model_id": "qwen3-text-usability",
+    "provider": "ollama",
+    "latency_sec": 195.435,
+    "usage": {
+      "prompt_tokens": 3409,
+      "completion_tokens": 1983,
+      "total_tokens": 5392
+    },
+    "dom_chars_original": 214633,
+    "dom_chars_sent": 12000,
+    "dom_truncated": true
+  }
+}

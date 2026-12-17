@@ -1,0 +1,148 @@
+{
+  "page_id": "0006",
+  "url": "https://www.entrepreneur.com/buying-a-franchise/restaurant-discounts-are-backfiring-with-gen-z-heres-why",
+  "model_key": "ollama-text",
+  "modality": "dom",
+  "overall_score": 4.2,
+  "overall_confidence": 0.75,
+  "heuristics": [
+    {
+      "id": "H1",
+      "name": "System Status",
+      "score": 3,
+      "confidence": 0.8,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.8,
+          "evidence_source": "visible_ui",
+          "element": "cookie_consent_banner",
+          "evidence": "Banner contains excessive text and lacks clear summary, making it hard to quickly grasp the system status.",
+          "recommendation": "Simplify the banner with a concise summary and clear action options to improve system status visibility."
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "Match Between System and Real World",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H3",
+      "name": "User Control and Freedom",
+      "score": 4,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.7,
+          "evidence_source": "visible_ui",
+          "element": "cookie_consent_banner",
+          "evidence": "Banner is persistent and may obscure content, though it includes a close button.",
+          "recommendation": "Allow users to dismiss the banner more easily without obstructing content."
+        }
+      ]
+    },
+    {
+      "id": "H4",
+      "name": "Consistency and Standards",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H5",
+      "name": "Error Prevention",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H6",
+      "name": "Recognition Over Recall",
+      "score": 4,
+      "confidence": 0.6,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.6,
+          "evidence_source": "visible_ui",
+          "element": "cookie_consent_banner",
+          "evidence": "Banner requires users to recall where to find settings, though a privacy policy link is present.",
+          "recommendation": "Provide more direct access to settings or a help section for cookie preferences."
+        }
+      ]
+    },
+    {
+      "id": "H7",
+      "name": "Flexibility and Efficiency",
+      "score": 5,
+      "confidence": 0.8,
+      "issues": []
+    },
+    {
+      "id": "H8",
+      "name": "Aesthetic and Minimalist Design",
+      "score": 3,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.7,
+          "evidence_source": "visible_ui",
+          "element": "cookie_consent_banner",
+          "evidence": "Banner is lengthy and may overwhelm users, reducing aesthetic appeal.",
+          "recommendation": "Shorten the banner content and prioritize key information to maintain a minimalist design."
+        }
+      ]
+    },
+    {
+      "id": "H9",
+      "name": "Help and Documentation",
+      "score": 4,
+      "confidence": 0.8,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.8,
+          "evidence_source": "visible_ui",
+          "element": "cookie_consent_banner",
+          "evidence": "Privacy policy link is present but not prominently displayed.",
+          "recommendation": "Make the privacy policy link more visible to ensure users can easily access documentation."
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "name": "Documentation",
+      "score": 4,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.7,
+          "evidence_source": "visible_ui",
+          "element": "cookie_consent_banner",
+          "evidence": "Documentation for cookie preferences is limited to a privacy policy link.",
+          "recommendation": "Include more detailed documentation or tooltips explaining cookie settings."
+        }
+      ]
+    }
+  ],
+  "summary": "The page has a persistent cookie consent banner that provides some user control but may overwhelm users with excessive text. The banner lacks clear summary and direct access to settings, affecting usability. The overall score is 4.3 with moderate confidence due to truncated DOM and limited visibility of main content.",
+  "runtime_metrics": {
+    "model_id": "qwen3-text-usability",
+    "provider": "ollama",
+    "latency_sec": 203.154,
+    "usage": {
+      "prompt_tokens": 4640,
+      "completion_tokens": 2033,
+      "total_tokens": 6673
+    },
+    "dom_chars_original": 48198,
+    "dom_chars_sent": 12000,
+    "dom_truncated": true
+  }
+}

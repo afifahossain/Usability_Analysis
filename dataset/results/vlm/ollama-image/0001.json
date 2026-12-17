@@ -1,0 +1,123 @@
+{
+  "page_id": "0001",
+  "url": "https://www.duolingo.com/lesson",
+  "model_key": "ollama-image",
+  "modality": "vision",
+  "overall_score": 4.2,
+  "overall_confidence": 0.9,
+  "heuristics": [
+    {
+      "id": "H1",
+      "name": "Visibility of system status",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 1.0,
+          "evidence_source": "inferred",
+          "element": "Login process",
+          "evidence": "The static page does not show any loading states or progress indicators for the login submission.",
+          "recommendation": "Ensure clear visual feedback (e.g., spinner, disabled button) is provided while the login request is being processed."
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "Match between system and the real world",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H3",
+      "name": "User control and freedom",
+      "score": 4,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H4",
+      "name": "Consistency and standards",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H5",
+      "name": "Error prevention",
+      "score": 3,
+      "confidence": 0.9,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 1.0,
+          "evidence_source": "visible_ui",
+          "element": "Password input field",
+          "evidence": "There are no visible constraints or hints (e.g., minimum length, required characters) to prevent users from entering weak or incomplete passwords.",
+          "recommendation": "Implement real-time input validation or display clear requirements for the password field before submission."
+        }
+      ]
+    },
+    {
+      "id": "H6",
+      "name": "Recognition rather than recall",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H7",
+      "name": "Flexibility and efficiency of use",
+      "score": 4,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H8",
+      "name": "Aesthetic and minimalist design",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H9",
+      "name": "Help users recognize, diagnose, and recover from errors",
+      "score": 3,
+      "confidence": 0.8,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.8,
+          "evidence_source": "inferred",
+          "element": "Login form",
+          "evidence": "No error states are visible. If the login fails (e.g., incorrect credentials), the system's ability to clearly diagnose and guide recovery is unverified.",
+          "recommendation": "Ensure that error messages are specific (e.g., 'Email not found' vs. 'Invalid password') and actionable, rather than generic."
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "name": "Help and documentation",
+      "score": 4,
+      "confidence": 1.0,
+      "issues": []
+    }
+  ],
+  "summary": "The login page is clean, highly consistent, and utilizes familiar patterns (H2, H4, H8). It effectively reduces recall burden by offering social sign-in options (H6). However, the page lacks visible mechanisms for error prevention (H5) and clear demonstration of error recovery (H9), which are critical for a successful login flow.",
+  "runtime_metrics": {
+    "model_id": "gemma4:e4b",
+    "provider": "ollama",
+    "latency_sec": 146.859,
+    "usage": {
+      "prompt_tokens": 590,
+      "completion_tokens": 1938,
+      "total_tokens": 2528
+    },
+    "orig_width": 1905,
+    "orig_height": 1093,
+    "sent_width": 1280,
+    "sent_height": 734,
+    "image_cropped": false
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "page_id": "0003",
+  "url": "https://www.lonelyplanet.com/articles/norway-fjords",
+  "model_key": "ollama-text",
+  "modality": "dom",
+  "overall_score": 3.3,
+  "overall_confidence": 0.65,
+  "heuristics": [
+    {
+      "id": "H1",
+      "name": "System Status",
+      "score": 3,
+      "confidence": 0.5,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.5,
+          "evidence_source": "dom_structure",
+          "element": "The DOM is truncated and lacks explicit loading indicators or error messages, making it unclear if the page is loading or has errors.",
+          "evidence": "The provided DOM is incomplete and does not include visible loading indicators or error messages.",
+          "recommendation": "Add visible loading indicators or error messages to inform users about the system status."
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "User Control and Freedom",
+      "score": 4,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.7,
+          "evidence_source": "dom_structure",
+          "element": "The skip-link is present but lacks keyboard focus indication, which could hinder accessibility for some users.",
+          "evidence": "The skip-link element lacks visible focus styling in the DOM.",
+          "recommendation": "Add keyboard focus styling to the skip-link to improve accessibility."
+        }
+      ]
+    },
+    {
+      "id": "H3",
+      "name": "Consistency and Standards",
+      "score": 4,
+      "confidence": 0.6,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.6,
+          "evidence_source": "dom_structure",
+          "element": "Navigation menus use inconsistent spacing and padding for different screen sizes, which may confuse users.",
+          "evidence": "The DOM shows varying padding values for different screen sizes in the navigation menu.",
+          "recommendation": "Standardize spacing and padding across all screen sizes for navigation elements."
+        }
+      ]
+    },
+    {
+      "id": "H4",
+      "name": "Error Prevention",
+      "score": 2,
+      "confidence": 0.4,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.4,
+          "evidence_source": "dom_structure",
+          "element": "No visible form elements or error prevention mechanisms are present in the provided DOM.",
+          "evidence": "The DOM does not include any form elements or error prevention features.",
+          "recommendation": "Add form validation and error prevention mechanisms if forms are present."
+        }
+      ]
+    },
+    {
+      "id": "H5",
+      "name": "Recognition Over Recall",
+      "score": 4,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.7,
+          "evidence_source": "dom_structure",
+          "element": "Navigation labels are clear, but the hierarchical structure could be more visually distinct.",
+          "evidence": "The DOM shows nested navigation sections but lacks visual hierarchy indicators.",
+          "recommendation": "Use visual indicators (e.g., indentation, icons) to distinguish hierarchical navigation sections."
+        }
+      ]
+    },
+    {
+      "id": "H6",
+      "name": "Flexibility and Efficiency",
+      "score": 4,
+      "confidence": 0.6,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.6,
+          "evidence_source": "dom_structure",
+          "element": "Keyboard navigation is not fully supported for the navigation menu, which may hinder power users.",
+          "evidence": "The DOM shows navigation menus with limited keyboard accessibility features.",
+          "recommendation": "Implement full keyboard navigation support for all interactive elements."
+        }
+      ]
+    },
+    {
+      "id": "H7",
+      "name": "Aesthetic and Minimalist Design",
+      "score": 4,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.7,
+          "evidence_source": "dom_structure",
+          "element": "The layout is clean, but the color contrast between text and background may not meet accessibility standards.",
+          "evidence": "The DOM does not include explicit color contrast values, which could indicate potential accessibility issues.",
+          "recommendation": "Ensure sufficient color contrast between text and background elements."
+        }
+      ]
+    },
+    {
+      "id": "H8",
+      "name": "Help and Documentation",
+      "score": 2,
+      "confidence": 0.3,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.3,
+          "evidence_source": "dom_structure",
+          "element": "No visible help or documentation links are present in the provided DOM.",
+          "evidence": "The DOM does not include any help or documentation links.",
+          "recommendation": "Add visible help or documentation links for users who need assistance."
+        }
+      ]
+    },
+    {
+      "id": "H9",
+      "name": "Documentation",
+      "score": 2,
+      "confidence": 0.3,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.3,
+          "evidence_source": "dom_structure",
+          "element": "No visible documentation or explanatory text is present in the provided DOM.",
+          "evidence": "The DOM does not include any documentation or explanatory text.",
+          "recommendation": "Add explanatory text or documentation for complex features or content."
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "name": "User Performance",
+      "score": 4,
+      "confidence": 0.6,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.6,
+          "evidence_source": "dom_structure",
+          "element": "The content is structured logically, but the lack of clear section headings may hinder skimming.",
+          "evidence": "The DOM does not include explicit section headings for the article content.",
+          "recommendation": "Add clear section headings to improve skimming and readability."
+        }
+      ]
+    }
+  ],
+  "summary": "The page has a clean layout with clear navigation, but lacks error prevention, help documentation, and accessibility features. The truncated DOM limits the ability to fully assess some elements, reducing confidence in certain areas.",
+  "runtime_metrics": {
+    "model_id": "qwen3-text-usability",
+    "provider": "ollama",
+    "latency_sec": 499.747,
+    "usage": {
+      "prompt_tokens": 3831,
+      "completion_tokens": 2165,
+      "total_tokens": 5996
+    },
+    "dom_chars_original": 1516510,
+    "dom_chars_sent": 12000,
+    "dom_truncated": true
+  }
+}

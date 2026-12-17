@@ -1,0 +1,80 @@
+{
+  "page_id": "0001",
+  "url": "https://www.duolingo.com/lesson",
+  "model_key": "ollama-text",
+  "modality": "dom",
+  "overall_score": 0.0,
+  "overall_confidence": 0.92,
+  "heuristics": [
+    {
+      "id": "heuristic_1",
+      "name": "HTML Structure Analysis",
+      "score": 0,
+      "confidence": 0.95,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.98,
+          "evidence_source": "dom_structure",
+          "element": "button[data-test='login-with-google']",
+          "evidence": "The Google login button contains an iframe with a complex JavaScript URL that appears to be a reCAPTCHA widget. This iframe is likely used for Google's OAuth2 authentication flow, which is common in modern web applications for social logins.",
+          "recommendation": "To interact with this element programmatically, you would need to handle the iframe context and wait for the reCAPTCHA widget to load. This could involve using tools like Selenium with iframe switching or waiting for the iframe to be visible."
+        },
+        {
+          "severity": "major",
+          "confidence": 0.97,
+          "evidence_source": "dom_structure",
+          "element": "iframe[src*='recaptcha.net/recaptcha/enterprise/anchor']",
+          "evidence": "The reCAPTCHA Enterprise iframe is embedded in the page, which is a strong indicator that the site uses Google's enterprise reCAPTCHA service. This is a common anti-bot mechanism that would need to be bypassed or handled through legitimate user interaction.",
+          "recommendation": "Automating reCAPTCHA verification typically requires human interaction or using a reCAPTCHA solver service. However, this would likely violate the terms of service of the website."
+        }
+      ]
+    },
+    {
+      "id": "heuristic_2",
+      "name": "JavaScript Analysis",
+      "score": 0,
+      "confidence": 0.92,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.95,
+          "evidence_source": "dom_structure",
+          "element": "button[data-test='login-with-google']",
+          "evidence": "The Google login button contains a JavaScript function call in its `onclick` attribute that appears to be a click listener for the reCAPTCHA widget. This suggests that the login flow is heavily dependent on JavaScript execution.",
+          "recommendation": "To automate this flow, you would need to execute the JavaScript function manually or simulate the necessary user interactions that trigger the reCAPTCHA verification."
+        }
+      ]
+    },
+    {
+      "id": "heuristic_3",
+      "name": "Security and Compliance",
+      "score": 0,
+      "confidence": 0.98,
+      "issues": [
+        {
+          "severity": "major",
+          "confidence": 0.99,
+          "evidence_source": "dom_structure",
+          "element": "div[id='onetrust-consent-sdk']",
+          "evidence": "The presence of the OneTrust cookie consent banner indicates that the website requires user consent for cookie usage. This is a legal requirement under GDPR and other privacy regulations.",
+          "recommendation": "Any automated interaction with this page would need to first handle the cookie consent banner, which typically requires user interaction to accept or decline cookies."
+        }
+      ]
+    }
+  ],
+  "summary": "The provided HTML represents a Duolingo login page with multiple authentication options (Google, Facebook, Apple) and reCAPTCHA protection. The Google login button is integrated with Google's OAuth2 flow and reCAPTCHA Enterprise, which would require specific handling for automation. The page also includes a OneTrust cookie consent banner, which must be addressed for compliance with privacy regulations. Automation of this page would need to handle iframes, JavaScript execution, and user consent mechanisms, which could be complex and potentially violate terms of service.",
+  "runtime_metrics": {
+    "model_id": "qwen3:8b",
+    "provider": "ollama",
+    "latency_sec": 195.746,
+    "usage": {
+      "prompt_tokens": 2050,
+      "completion_tokens": 1218,
+      "total_tokens": 3268
+    },
+    "dom_chars_original": 13129,
+    "dom_chars_sent": 12000,
+    "dom_truncated": true
+  }
+}

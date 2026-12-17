@@ -1,0 +1,123 @@
+{
+  "page_id": "0003",
+  "url": "https://www.lonelyplanet.com/articles/norway-fjords",
+  "model_key": "ollama-image",
+  "modality": "vision",
+  "overall_score": 3.9,
+  "overall_confidence": 0.8,
+  "heuristics": [
+    {
+      "id": "H1",
+      "name": "Visibility of System Status",
+      "score": 3,
+      "confidence": 0.8,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.9,
+          "evidence_source": "inferred",
+          "element": "Article Content",
+          "evidence": "No explicit progress bar or status indicator is visible while reading the article, which could leave the user uncertain if the content is fully loaded or if the page is frozen.",
+          "recommendation": "Ensure that if the article content is loading dynamically, a clear loading indicator (spinner or progress bar) is displayed to maintain user awareness."
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "Match between System and Real World",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H3",
+      "name": "User Control and Freedom",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": []
+    },
+    {
+      "id": "H4",
+      "name": "Consistency and Standards",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": []
+    },
+    {
+      "id": "H5",
+      "name": "Error Prevention",
+      "score": 4,
+      "confidence": 0.8,
+      "issues": []
+    },
+    {
+      "id": "H6",
+      "name": "Recognition rather than Recall",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H7",
+      "name": "Flexibility and Efficiency of Use",
+      "score": 3,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.7,
+          "evidence_source": "inferred",
+          "element": "Article Navigation",
+          "evidence": "No visible shortcuts or advanced navigation features (e.g., table of contents jump links, quick filters) are present to allow expert users to quickly navigate long-form content.",
+          "recommendation": "For long articles, implement a sticky table of contents or jump links to improve efficiency for returning or expert users."
+        }
+      ]
+    },
+    {
+      "id": "H8",
+      "name": "Aesthetic and Minimalist Design",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.8,
+          "evidence_source": "visible_ui",
+          "element": "Header Navigation",
+          "evidence": "The header contains many links (Destinations, Books, Trips, Travel Advice, Best in Travel, App) which, while necessary, contribute to a slightly cluttered appearance.",
+          "recommendation": "Consider grouping secondary navigation items under a single 'More' menu or simplifying the primary navigation to reduce cognitive load."
+        }
+      ]
+    },
+    {
+      "id": "H9",
+      "name": "Help Users Recognize, Diagnose, and Recover from Errors",
+      "score": 4,
+      "confidence": 0.8,
+      "issues": []
+    },
+    {
+      "id": "H10",
+      "name": "Help and Documentation",
+      "score": 3,
+      "confidence": 0.8,
+      "issues": []
+    }
+  ],
+  "summary": "The page adheres well to standard web conventions and is highly readable (H2, H6). The primary areas for improvement relate to enhancing user control and efficiency in long-form content (H7) and ensuring system status is always clear (H1). The vertical cropping limits a full assessment of the site's overall help structure (H10).",
+  "runtime_metrics": {
+    "model_id": "gemma4:e4b",
+    "provider": "ollama",
+    "latency_sec": 17.828,
+    "usage": {
+      "prompt_tokens": 593,
+      "completion_tokens": 1892,
+      "total_tokens": 2485
+    },
+    "orig_width": 1905,
+    "orig_height": 9847,
+    "sent_width": 1280,
+    "sent_height": 2000,
+    "image_cropped": true
+  }
+}

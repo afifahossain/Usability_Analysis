@@ -1,0 +1,132 @@
+{
+  "page_id": "0010",
+  "url": "https://www.goodreads.com/en/book/show/61884832-all-the-sinners-bleed",
+  "model_key": "ollama-image",
+  "modality": "vision",
+  "overall_score": 4.2,
+  "overall_confidence": 0.85,
+  "heuristics": [
+    {
+      "id": "H1",
+      "name": "Visibility of system status",
+      "score": 4,
+      "confidence": 0.8,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.8,
+          "evidence_source": "visible_ui",
+          "element": "General page interaction",
+          "evidence": "While the current state (viewing the book) is clear, dynamic status updates (e.g., confirmation of adding to shelf, loading progress) are not fully visible due to cropping.",
+          "recommendation": "Ensure clear, immediate feedback is provided when a user performs an action (e.g., rating, adding to shelf) to confirm the system status."
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "Match between system and the real world",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H3",
+      "name": "User control and freedom",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.9,
+          "evidence_source": "visible_ui",
+          "element": "Rating/Review submission",
+          "evidence": "The ability to rate the book is present, but the visibility of an 'undo' or 'clear' function after submitting a rating is not confirmed.",
+          "recommendation": "Provide clear mechanisms for users to modify or remove their ratings/reviews if they change their mind."
+        }
+      ]
+    },
+    {
+      "id": "H4",
+      "name": "Consistency and standards",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H5",
+      "name": "Error prevention",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": []
+    },
+    {
+      "id": "H6",
+      "name": "Recognition rather than recall",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H7",
+      "name": "Flexibility and efficiency of use",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.9,
+          "evidence_source": "visible_ui",
+          "element": "Review filtering",
+          "evidence": "The review section includes a 'Filters' button, which is good for efficiency, but the complexity of the filtering options is unknown.",
+          "recommendation": "Ensure that advanced filtering options are intuitive and clearly labeled to support both novice and expert users."
+        }
+      ]
+    },
+    {
+      "id": "H8",
+      "name": "Aesthetic and minimalist design",
+      "score": 4,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H9",
+      "name": "Help users recognize, diagnose, and recover from errors",
+      "score": 3,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.7,
+          "evidence_source": "inferred",
+          "element": "Form submission/Validation",
+          "evidence": "No explicit error messages or validation feedback are visible for forms (e.g., submitting a review).",
+          "recommendation": "Implement clear, inline error messages when a user fails to meet submission requirements (e.g., missing required fields) to aid recovery."
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "name": "Help and documentation",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": []
+    }
+  ],
+  "summary": "The page adheres well to standard web conventions and provides clear information (H2, H4, H6). The primary areas for improvement relate to ensuring robust feedback mechanisms (H1, H9) and providing clear control over user input and modifications (H3).",
+  "runtime_metrics": {
+    "model_id": "gemma4:e4b",
+    "provider": "ollama",
+    "latency_sec": 19.034,
+    "usage": {
+      "prompt_tokens": 609,
+      "completion_tokens": 2122,
+      "total_tokens": 2731
+    },
+    "orig_width": 1905,
+    "orig_height": 15873,
+    "sent_width": 1280,
+    "sent_height": 2000,
+    "image_cropped": true
+  }
+}

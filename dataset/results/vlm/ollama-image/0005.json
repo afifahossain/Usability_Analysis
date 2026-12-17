@@ -1,0 +1,123 @@
+{
+  "page_id": "0005",
+  "url": "https://www.epicurious.com/recipes/food/views/ba-syn-sheet-pan-sausage-greens-croutons#intcid=a4e4d824-dd12-432e-8c64-0ab8a264a629",
+  "model_key": "ollama-image",
+  "modality": "vision",
+  "overall_score": 3.8,
+  "overall_confidence": 0.75,
+  "heuristics": [
+    {
+      "id": "H1",
+      "name": "Visibility of system status",
+      "score": 3,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.7,
+          "evidence_source": "visible_ui",
+          "element": "Page loading/interaction status",
+          "evidence": "No visible indicators of system status (e.g., progress bars, loading spinners) are present, which is common for static recipe pages but limits visibility during dynamic interactions.",
+          "recommendation": "Ensure clear feedback is provided if the recipe content or related media (like videos) is loading asynchronously."
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "Match between system and the real world",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H3",
+      "name": "User control and freedom",
+      "score": 4,
+      "confidence": 0.8,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.8,
+          "evidence_source": "visible_ui",
+          "element": "Recipe flow",
+          "evidence": "While a 'Jump to Recipe' button exists, there is no visible mechanism (like a clear 'back to top' or step navigation) to easily reset or navigate backward within the detailed preparation instructions.",
+          "recommendation": "Consider adding a persistent navigation element or a 'Back to Ingredients' link within the preparation steps for better user control."
+        }
+      ]
+    },
+    {
+      "id": "H4",
+      "name": "Consistency and standards",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": []
+    },
+    {
+      "id": "H5",
+      "name": "Error prevention",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": []
+    },
+    {
+      "id": "H6",
+      "name": "Recognition rather than recall",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H7",
+      "name": "Flexibility and efficiency of use",
+      "score": 3,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.7,
+          "evidence_source": "visible_ui",
+          "element": "Recipe functionality",
+          "evidence": "The page lacks visible advanced features (e.g., recipe scaling, unit conversion, batch cooking options) that would improve efficiency for experienced users.",
+          "recommendation": "Implement features allowing users to easily adjust ingredient quantities (scaling) based on the number of servings required."
+        }
+      ]
+    },
+    {
+      "id": "H8",
+      "name": "Aesthetic and minimalist design",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": []
+    },
+    {
+      "id": "H9",
+      "name": "Help users recognize, diagnose, and recover from errors",
+      "score": 3,
+      "confidence": 0.7,
+      "issues": []
+    },
+    {
+      "id": "H10",
+      "name": "Help and documentation",
+      "score": 3,
+      "confidence": 0.7,
+      "issues": []
+    }
+  ],
+  "summary": "The page is highly effective in presenting the core recipe information (H2, H6). However, due to the limited view and the nature of the content, usability is slightly hampered by a lack of advanced user controls (H7) and clear system status feedback (H1). The design is clean and adheres to standard web practices.",
+  "runtime_metrics": {
+    "model_id": "gemma4:e4b",
+    "provider": "ollama",
+    "latency_sec": 17.913,
+    "usage": {
+      "prompt_tokens": 645,
+      "completion_tokens": 2044,
+      "total_tokens": 2689
+    },
+    "orig_width": 1905,
+    "orig_height": 5393,
+    "sent_width": 1280,
+    "sent_height": 2000,
+    "image_cropped": true
+  }
+}

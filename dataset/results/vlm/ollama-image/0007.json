@@ -1,0 +1,123 @@
+{
+  "page_id": "0007",
+  "url": "https://onlineservices.mayoclinic.org/NewAppointments/?v=int",
+  "model_key": "ollama-image",
+  "modality": "vision",
+  "overall_score": 4.2,
+  "overall_confidence": 0.9,
+  "heuristics": [
+    {
+      "id": "H1",
+      "name": "Visibility of system status",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.8,
+          "evidence_source": "visible_ui",
+          "element": "Cookie Consent Modal",
+          "evidence": "The modal clearly informs the user about the cookie usage and the purpose of the consent process.",
+          "recommendation": "Ensure that the system provides clear feedback (e.g., a confirmation message) after the user accepts or rejects the cookies."
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "Match between system and the real world",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H3",
+      "name": "User control and freedom",
+      "score": 4,
+      "confidence": 0.8,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.9,
+          "evidence_source": "visible_ui",
+          "element": "Cookie Consent Modal",
+          "evidence": "The user must make a decision (Accept, Reject, Customize) to proceed, and there is no visible 'Cancel' or 'Dismiss' option to postpone the decision.",
+          "recommendation": "Provide a clear 'Dismiss' or 'Continue without making a choice' option, if legally permissible, to give the user greater control over the interaction flow."
+        }
+      ]
+    },
+    {
+      "id": "H4",
+      "name": "Consistency and standards",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H5",
+      "name": "Error prevention",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": []
+    },
+    {
+      "id": "H6",
+      "name": "Recognition rather than recall",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H7",
+      "name": "Flexibility and efficiency of use",
+      "score": 4,
+      "confidence": 0.9,
+      "issues": []
+    },
+    {
+      "id": "H8",
+      "name": "Aesthetic and minimalist design",
+      "score": 5,
+      "confidence": 1.0,
+      "issues": []
+    },
+    {
+      "id": "H9",
+      "name": "Help users recognize, diagnose, and recover from errors",
+      "score": 3,
+      "confidence": 0.7,
+      "issues": []
+    },
+    {
+      "id": "H10",
+      "name": "Help and documentation",
+      "score": 3,
+      "confidence": 0.7,
+      "issues": [
+        {
+          "severity": "minor",
+          "confidence": 0.8,
+          "evidence_source": "visible_ui",
+          "element": "Cookie Consent Modal",
+          "evidence": "While 'Customize cookie preferences' is present, there is no direct, visible link to a comprehensive Privacy Policy or detailed documentation.",
+          "recommendation": "Include a clear link to the full Privacy Policy or Cookie Policy within the modal to provide users with complete documentation."
+        }
+      ]
+    }
+  ],
+  "summary": "The cookie consent modal is generally well-designed, adhering to standards and providing clear options (H2, H4, H6, H8). However, it lacks full user control (H3) and direct access to comprehensive help documentation (H10).",
+  "runtime_metrics": {
+    "model_id": "gemma4:e4b",
+    "provider": "ollama",
+    "latency_sec": 18.423,
+    "usage": {
+      "prompt_tokens": 585,
+      "completion_tokens": 2060,
+      "total_tokens": 2645
+    },
+    "orig_width": 1920,
+    "orig_height": 937,
+    "sent_width": 1280,
+    "sent_height": 624,
+    "image_cropped": false
+  }
+}
